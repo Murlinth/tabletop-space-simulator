@@ -29,7 +29,9 @@
     display: block;
     background: #000;
     touch-action: none;
+    cursor: grab;
   }
+  #space.panning { cursor: grabbing; }
 
   /* Bottom inventory: 3 circles. */
   #inventory {
@@ -262,7 +264,7 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body upgrades to a higher state, its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body upgrades to a higher state, its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -280,7 +282,7 @@
         <circle cx="12" cy="15.5" r="1.4" fill="currentColor" stroke="none"></circle>
       </svg>
     </button>
-    <button class="menu-btn" id="menu-freeze" type="button" aria-label="Freeze in its current state" aria-pressed="false" title="Freeze in its current state">
+    <button class="menu-btn" id="menu-freeze" type="button" aria-label="Freeze in its current state and turn off its gravitational pull" aria-pressed="false" title="Freeze in its current state and turn off its gravitational pull">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
         <path d="M12 3v18"></path>
         <path d="M4.2 7.5l15.6 9"></path>
@@ -1104,11 +1106,15 @@
     restoreMusicAfterRebirth();
   }
 
-  // ---- Camera (pinch to zoom) --------------------------------------------
+  // ---- Camera (two fingers to move, pinch to zoom) ---------------------
   // Bodies live in world coordinates; the screen shows them through this
-  // camera: screen = world * viewScale + (viewX, viewY). Pinching zooms
-  // around the pinch point. The inventory and menu buttons are DOM and
-  // stay fixed at their normal size whatever the zoom.
+  // camera: screen = world * viewScale + (viewX, viewY). Moving around
+  // takes two fingers: sliding both together pans the view, and
+  // pinching zooms around the pinch point. One finger on the black
+  // empty space does nothing. On a computer, where there are no two
+  // fingers, dragging the empty space with the mouse pans instead.
+  // The inventory and menu
+  // buttons are DOM and stay fixed at their normal size whatever the zoom.
   var viewScale = 1, viewX = 0, viewY = 0;
   var MIN_ZOOM = 0.35, MAX_ZOOM = 4;
   function screenToWorldX(x) { return (x - viewX) / viewScale; }
@@ -1177,7 +1183,10 @@
 
   // How hard a body pulls on other things. Stars pull with their full
   // merged-star count; a black hole's pull grows only slightly past a
-  // supergiant's and then stops at the cap.
+  // supergiant's and then stops at the cap. A frozen body exerts none
+  // of this pull on free bodies (see the gravity loop in step), but
+  // its mass still sets the circling speed of anything already locked
+  // in orbit around it, so those orbits keep turning as before.
   function gravityMass(body) {
     if (body.isBlackHole) {
       return Math.min(BLACK_HOLE_PULL_CAP, 24 + body.mass * 0.1);
@@ -2174,8 +2183,8 @@
     freezeBtn.classList.toggle("active", selected.frozen);
     freezeBtn.setAttribute("aria-pressed", selected.frozen ? "true" : "false");
     var freezeLabel = selected.frozen
-      ? "Unfreeze so it can change again"
-      : "Freeze in its current state";
+      ? "Unfreeze so it can change and pull again"
+      : "Freeze in its current state and turn off its gravitational pull";
     freezeBtn.setAttribute("aria-label", freezeLabel);
     freezeBtn.title = freezeLabel;
   }
@@ -2305,9 +2314,13 @@
     closeMenu();
   });
 
-  // ---- Moving placed bodies ----------------------------------------------
-  // Hold and drag a placed star, planet, or black hole to move it; a plain tap
-  // opens its menu.
+  // ---- Moving placed bodies, and moving around ---------------------------
+  // Hold and drag a placed star, planet, or black hole to move it; a plain
+  // tap opens its menu. Moving the camera around takes two fingers
+  // (slide both to pan, pinch to zoom — see startPinch below); one
+  // finger dragging the black empty space does nothing, though a
+  // mouse drag there still pans on a computer. A plain tap on empty
+  // space still just closes the menu.
   var grab = null; // { pointerId, body, startX, startY, offsetX, offsetY, moved }
 
   // x, y are world coordinates. The generous finger targets are sized in
@@ -2478,7 +2491,8 @@
       restoreOrbitSnapshot(grab.body, grab.placementSnapshot);
       orbitPlacementBody = null;
     }
-    grab = null; // a pinch is not a drag or a tap
+    grab = null; // a pinch is not a drag, a pan, or a tap
+    canvas.classList.remove("panning");
   }
 
   function updatePinch() {
@@ -2498,14 +2512,19 @@
     try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
     var count = canvasPointerList().length;
     if (count === 2) { startPinch(); return; }
-    if (count > 2) { clearHoldTimer(grab); grab = null; return; }
+    if (count > 2) {
+      clearHoldTimer(grab); grab = null;
+      canvas.classList.remove("panning");
+      return;
+    }
     var wx = screenToWorldX(e.clientX), wy = screenToWorldY(e.clientY);
     // During the quasar event nothing can be grabbed, dragged, or
     // menued — not the quasar, and not anything being sucked into it,
-    // so nothing escapes. Pinching to zoom still works.
+    // so nothing escapes. Panning and pinching to zoom still work.
     var body = quasar ? null : bodyAt(wx, wy);
     grab = {
       pointerId: e.pointerId,
+      pointerType: e.pointerType, // only a mouse drag pans empty space
       body: body,
       startX: e.clientX,
       startY: e.clientY,
@@ -2521,6 +2540,8 @@
         ? orbitSnapshot(body) : null,
       holdTimer: null,      // holding still arms orbit placement
       holdPlacement: false, // this grab armed it by holding
+      panLastX: e.clientX,  // last cursor spot, for mouse panning
+      panLastY: e.clientY,
       lastX: e.clientX,
       lastY: e.clientY,
       lastTime: e.timeStamp || 0,
@@ -2572,8 +2593,14 @@
       grab.moved = true;
       clearHoldTimer(grab); // dragging right away is just a drag
       // Dragging some other body abandons a placement that was armed.
-      if (orbitPlacementBody && grab.body !== orbitPlacementBody) {
+      // Panning the empty space does not: the player may be moving
+      // the view to find the body they want to orbit.
+      if (orbitPlacementBody && grab.body &&
+          grab.body !== orbitPlacementBody) {
         orbitPlacementBody = null;
+      }
+      if (!grab.body && grab.pointerType === "mouse") {
+        canvas.classList.add("panning");
       }
       // Grab it where it is now, so it doesn't jump to the finger.
       if (grab.body) {
@@ -2612,6 +2639,24 @@
         grab.lastTime = e.timeStamp || 0;
       }
     }
+    if (grab.moved && !grab.body && grab.pointerType === "mouse") {
+      // A mouse drag on the black empty space moves the view with
+      // the cursor, so the world spot grabbed stays under it.
+      // (Touch moving around is two fingers — see updatePinch —
+      // and one finger here does nothing.) Panning away lets go
+      // of any lock-on follow, which would otherwise snap the
+      // view straight back to its body.
+      if (cameraTarget) {
+        cameraTarget = null;
+        if (selected) updateMenu();
+      }
+      viewX += e.clientX - grab.panLastX;
+      viewY += e.clientY - grab.panLastY;
+    }
+    // Tracked every move, even before the drag threshold, so the
+    // view never jumps when a pan starts.
+    grab.panLastX = e.clientX;
+    grab.panLastY = e.clientY;
   });
 
   function endGrab(e, tapped) {
@@ -2624,6 +2669,7 @@
     var holdPlacement = grab.holdPlacement;
     clearHoldTimer(grab);
     grab = null;
+    canvas.classList.remove("panning");
     if (body && body === orbitPlacementBody) {
       if (wasDrag && tapped) {
         // Letting go ends placement: the ring disappears and the
@@ -2684,8 +2730,11 @@
       }
       // A plain tap on it instead of a drag cancels placement.
       orbitPlacementBody = null;
-    } else if (orbitPlacementBody && (wasTap || wasDrag)) {
-      // Tapping or dragging anything else abandons the placement.
+    } else if (orbitPlacementBody && (wasTap || (wasDrag && body))) {
+      // Tapping, or dragging some other body, abandons the
+      // placement. Panning the empty space to look around does
+      // not, and neither does it close the menu (below, only a
+      // plain tap on empty space does that).
       orbitPlacementBody = null;
     }
     if (!wasTap) return;
@@ -2706,6 +2755,7 @@
         pinch = null;
         clearHoldTimer(grab);
         grab = null;
+        canvas.classList.remove("panning");
       }
       return;
     }
@@ -3333,6 +3383,7 @@
     }
     closeMenu();
     grab = null;
+    canvas.classList.remove("panning");
     orbitPlacementBody = null;
     // A lock-on on either black hole rides along with the quasar.
     if (cameraTarget === a || cameraTarget === b) cameraTarget = quasar;
@@ -3520,6 +3571,7 @@
     selected = null;
     menu.hidden = true;
     grab = null;
+    canvas.classList.remove("panning");
     orbitPlacementBody = null;
     cancelInventoryDrag();
     cameraTarget = null;
@@ -5309,6 +5361,12 @@
 
     // Slight gravitational pull of every body on every other body.
     // Locked and held bodies don't move, but they still pull on the rest.
+    // A frozen body is the exception: freezing turns its gravitational
+    // pull off, so nothing free gets pulled toward it (and an empire's
+    // negative-gravity push from a frozen member stops too). Anything
+    // already locked in orbit around a frozen body stays locked and
+    // keeps circling it — locked orbits are placed around their target
+    // below, not held by this pull — but nothing new is drawn in.
     // A body locked in orbit ignores other gravity entirely, so nothing
     // pulls it out of orbit; a body drifting back after a supernova
     // steers itself home instead. The bigger a body is, the less gravity
@@ -5405,8 +5463,11 @@
       if (a.orbitTarget) continue;
       // A frozen body drifting back after a supernova is not steered
       // home while frozen; gravity alone moves it, and the trip back
-      // resumes when it is unfrozen.
-      if (a.returnTarget && !a.frozen) {
+      // resumes when it is unfrozen. The same goes for a body whose
+      // home is frozen: a frozen body has no pull, so nothing is
+      // drawn back toward it until it is unfrozen — only bodies
+      // already locked in orbit around it stay with it.
+      if (a.returnTarget && !a.frozen && !a.returnTarget.frozen) {
         if (!isAlive(a.returnTarget)) {
           if (a.returnTarget.isNebula && a.returnTarget.blackHole &&
               blackHoles.indexOf(a.returnTarget.blackHole) !== -1) {
@@ -5453,6 +5514,12 @@
         // around; see the ancestors note above.
         if (ancestors[j].indexOf(a) !== -1) continue;
         b = bodies[j];
+        // A frozen body has no gravitational pull: it neither draws
+        // free bodies toward it nor pushes them away with an
+        // empire's negative gravity. Bodies already locked in orbit
+        // around it are unaffected — they never reach this loop, and
+        // their locked orbit keeps placing them around it below.
+        if (b.frozen) continue;
         dx = b.x - a.x;
         dy = b.y - a.y;
         // Black holes pull only with their capped pull, so nearby bodies
@@ -5476,7 +5543,7 @@
         ax += dx * force;
         ay += dy * force;
       }
-      // A very close pass by something huge (a frozen supergiant, a
+      // A very close pass by something huge (a supergiant, a
       // giant merged planet) cannot yank a body to runaway speed:
       // the total pull is capped well above anything ordinary.
       var accelMag = Math.sqrt(ax * ax + ay * ay);
@@ -5628,7 +5695,10 @@
     // is close to its old distance and moving with the ring.
     for (i = 0; i < bodies.length; i++) {
       a = bodies[i];
-      if (!a.returnTarget || a === held || a.frozen || a.returnAge < 1.4) continue;
+      // Nor does it settle into a new locked orbit around a frozen
+      // home while that home has no pull; it waits for the unfreeze.
+      if (!a.returnTarget || a === held || a.frozen ||
+          a.returnTarget.frozen || a.returnAge < 1.4) continue;
       dx = a.x - a.returnTarget.x;
       dy = a.y - a.returnTarget.y;
       dist = Math.sqrt(dx * dx + dy * dy);
@@ -5732,6 +5802,11 @@
       for (j = 0; j < targets.length; j++) {
         b = targets[j];
         if (b === a || gravityMass(b) <= gravityMass(a)) continue;
+        // A frozen body has no gravitational pull, so it captures
+        // nothing new either — only a body already locked in orbit
+        // around it before it froze stays in orbit. Skipping it here
+        // also lets a smaller unfrozen body capture instead.
+        if (b.frozen) continue;
         // A star is never naturally captured by another star; it falls
         // in and is absorbed instead. A black hole can still capture it.
         if (starOrbitingStar(a, b)) continue;
