@@ -577,8 +577,13 @@
   var MUSIC_ARP_PATTERN = [0, 1, 2, 3, 4, 5, 4, 3,
                            2, 3, 4, 5, 4, 3, 2, 1];
   var MUSIC_TENSION_PATTERN = [0, 0, 0, 12, 0, 0, 7, 0];
-  // How loud each layer is in each stage (index 1-4 above).
-  var MUSIC_STAGE_GAINS = [null,
+  // How loud each layer is in each stage (index 1-4 above). Stage 0
+  // is silence, used while the quasar rebirth song plays so the
+  // background loop — the Interdimensional tension included — never
+  // overlaps it.
+  var MUSIC_STAGE_GAINS = [
+    { padMajor: 0, padMinor: 0, sparkle: 0,    bass: 0,
+      melody: 0,    arp: 0, tension: 0 },
     { padMajor: 1, padMinor: 0, sparkle: 1,    bass: 0,
       melody: 0,    arp: 0, tension: 0 },
     { padMajor: 1, padMinor: 0, sparkle: 0.55, bass: 1,
@@ -641,6 +646,7 @@
       if (!Object.prototype.hasOwnProperty.call(musicLayers, key)) continue;
       var gain = musicLayers[key].gain;
       if (immediate) {
+        gain.cancelScheduledValues(now);
         gain.setValueAtTime(targets[key], now);
       } else {
         gain.setTargetAtTime(targets[key], now, 0.9);
@@ -748,10 +754,16 @@
   // watch for the highest life level crossing into a new stage.
   function scheduleMusic() {
     if (!musicStarted) return;
-    var stage = musicStageForLevel(highestLifeLevel());
-    if (stage !== musicStage) {
-      musicStage = stage;
-      applyMusicStage(stage, false);
+    // While the quasar rebirth song plays, the background loop stays
+    // silent (stage 0, set by duckMusicForRebirth) no matter what
+    // life is still being devoured, so the two songs never overlap.
+    // Stage tracking resumes once the song hands back.
+    if (!rebirth) {
+      var stage = musicStageForLevel(highestLifeLevel());
+      if (stage !== musicStage) {
+        musicStage = stage;
+        applyMusicStage(stage, false);
+      }
     }
     // If the tab was hidden and the timer fell behind, pick the loop
     // up from now instead of bursting out a backlog of past notes.
@@ -824,7 +836,10 @@
       musicLayers[name] = layer;
     }
 
-    musicStage = musicStageForLevel(highestLifeLevel());
+    // Starting mid-quasar: stay silent under the rebirth song; it
+    // hands back to the peaceful loop when it finishes.
+    musicStage = rebirth ? 0
+                         : musicStageForLevel(highestLifeLevel());
     applyMusicStage(musicStage, true);
     musicStep = 0;
     musicNextTime = audioCtx.currentTime + 0.08;
@@ -850,17 +865,50 @@
   // mute toggle covers it too, and unmuting mid-event rejoins it.
   var rebirth = null; // the song's state while a quasar is happening
 
+  // Hold a gain at whatever value it has reached right now, so a
+  // new ramp starts from there instead of jumping.
+  function holdGain(param, now) {
+    if (param.cancelAndHoldAtTime) {
+      param.cancelAndHoldAtTime(now);
+    } else {
+      param.cancelScheduledValues(now);
+      param.setValueAtTime(param.value, now);
+    }
+  }
+
+  // The rebirth song takes over completely: every background layer
+  // — the Interdimensional tension pulse included — fades out in a
+  // tenth of a second and stays silent (stage 0) for the whole
+  // event, so the explosion music never overlaps the background
+  // music. A slow duck left the tension pulse audible under the
+  // song's opening, out of step with its own accelerating pulse.
   function duckMusicForRebirth() {
     if (!musicStarted || !musicGain) return;
     var now = audioCtx.currentTime;
-    musicGain.gain.cancelScheduledValues(now);
-    musicGain.gain.setTargetAtTime(0.0001, now, 0.45);
+    holdGain(musicGain.gain, now);
+    musicGain.gain.linearRampToValueAtTime(0.0001, now + 0.12);
+    musicStage = 0;
+    for (var key in musicLayers) {
+      if (!Object.prototype.hasOwnProperty.call(musicLayers, key)) {
+        continue;
+      }
+      var gain = musicLayers[key].gain;
+      holdGain(gain, now);
+      gain.linearRampToValueAtTime(0, now + 0.1);
+    }
   }
 
+  // The song hands back to the peaceful base loop. The layers snap
+  // straight to stage 1 — never back to the Interdimensional stage,
+  // whatever was being devoured — while the overall gain fades in
+  // slowly underneath the song's last sparkles, so the return is
+  // gentle and the minor layers cannot bleed back in.
   function restoreMusicAfterRebirth() {
     if (!musicStarted || !musicGain) return;
     var now = audioCtx.currentTime;
-    musicGain.gain.cancelScheduledValues(now);
+    musicStage = 1;
+    applyMusicStage(1, true);
+    holdGain(musicGain.gain, now);
     musicGain.gain.setTargetAtTime(0.9, now, 1.2);
   }
 
