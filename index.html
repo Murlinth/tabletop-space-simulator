@@ -22,6 +22,19 @@
     -webkit-user-select: none;
   }
 
+  /* Screen-reader-only text: the game itself is blank empty space. */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
   /* The whole screen is blank empty space. */
   #space {
     position: fixed;
@@ -264,7 +277,9 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body updates — an age increases, a planet gets hot or gets cold, or any other state change — its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. If that happens while you have panned away, the update waits instead of playing unseen: when you pan back, everything that changed while you were gone fades its current state in over it the same way, then fades out. A planet a war starts on says At War, and a planet taken over in a war says Conquered followed by whatever age it is at, both right away and on the return if it happened while you were away. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
+  <h1 class="sr-only">Space Age</h1>
+  <p class="sr-only">A space sandbox. Drag a red dwarf star, a gray moon planet, or a banded gas giant from the inventory into the empty space to place it, then watch gravity, orbits, life, and colonies unfold. Move with two fingers and pinch to zoom, or on a computer drag the empty space and use the scroll wheel. Zooming out goes past the normal stop as far as everything has spread, stopping where the whole universe fits on screen at once with buffer room around it.</p>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around and use the scroll wheel to zoom. Zooming out goes past the normal stop as far as everything has spread, stopping where the whole universe fits on screen at once with buffer room around it; past the normal stop the smallest things — ships, impact bursts, age pulses, and nebula dust — stop showing, and bodies only a few pixels across become simple dots, so it does not get laggy, while every star, planet, gas giant, black hole, and nebula stays visible. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body updates — an age increases, a planet gets hot or gets cold, or any other state change — its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. If that happens while you have panned away, the update waits instead of playing unseen: when you pan back, everything that changed while you were gone fades its current state in over it the same way, then fades out. A planet a war starts on says At War, and a planet taken over in a war says Conquered followed by whatever age it is at, both right away and on the return if it happened while you were away. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -1112,15 +1127,129 @@
   // takes two fingers: sliding both together pans the view, and
   // pinching zooms around the pinch point. One finger on the black
   // empty space does nothing. On a computer, where there are no two
-  // fingers, dragging the empty space with the mouse pans instead.
-  // The inventory and menu
+  // fingers, dragging the empty space with the mouse pans instead and
+  // the scroll wheel zooms around the cursor. The inventory and menu
   // buttons are DOM and stay fixed at their normal size whatever the zoom.
+  //
+  // Zooming out has no fixed floor. The normal zoom-out stop is
+  // NORMAL_MIN_ZOOM, but if everything has traveled farther apart than
+  // that can show, you can keep zooming out past it — as far as the
+  // spread of everything you have, and no farther. The stop is the
+  // zoom where the whole universe just fits on screen with buffer room
+  // around it (never hard against the edge, and clear of the
+  // inventory), so at the stop you can see everything at once. As the
+  // zoom nears that stop the view eases toward centering everything,
+  // so the fit is framed nicely instead of shoved into a corner by
+  // wherever the pinch point happened to be. Past the normal stop the
+  // smallest things also stop being drawn — ships first, then impact
+  // bursts, age pulses, nebula dust, and the surface detail on bodies
+  // that are only a few pixels across, which become simple dots — so
+  // seeing the whole universe at once does not get laggy. The bodies
+  // themselves always stay visible, however far out you go.
   var viewScale = 1, viewX = 0, viewY = 0;
-  var MIN_ZOOM = 0.35, MAX_ZOOM = 4;
+  var NORMAL_MIN_ZOOM = 0.35, MAX_ZOOM = 4;
   function screenToWorldX(x) { return (x - viewX) / viewScale; }
   function screenToWorldY(y) { return (y - viewY) / viewScale; }
   function worldToScreenX(x) { return x * viewScale + viewX; }
   function worldToScreenY(y) { return y * viewScale + viewY; }
+
+  // The world-space box around everything there is: every star,
+  // planet, gas giant, and black hole, plus the nebula clouds and the
+  // quasar while it is happening. Each body contributes its visible
+  // extent — a star's glow, a planet's ring, a black hole's halo —
+  // not just its center, so nothing is clipped at the fit. Null when
+  // the universe is empty. (The arrays are declared just below; this
+  // only runs on a zoom gesture, long after they exist.)
+  function universeBounds() {
+    var bounds = null;
+    function include(x, y, r) {
+      if (!bounds) {
+        bounds = { minX: x - r, minY: y - r, maxX: x + r, maxY: y + r };
+        return;
+      }
+      if (x - r < bounds.minX) bounds.minX = x - r;
+      if (y - r < bounds.minY) bounds.minY = y - r;
+      if (x + r > bounds.maxX) bounds.maxX = x + r;
+      if (y + r > bounds.maxY) bounds.maxY = y + r;
+    }
+    var i, core;
+    for (i = 0; i < stars.length; i++) {
+      core = coreRadius(stars[i].displayMass || stars[i].mass);
+      include(stars[i].x, stars[i].y, core * 3 + 24);
+    }
+    for (i = 0; i < planets.length; i++) {
+      include(planets[i].x, planets[i].y,
+              planetBodyRadius(planets[i]) *
+                (planets[i].ringLevel ? 1.9 : 1.4) + 4);
+    }
+    for (i = 0; i < blackHoles.length; i++) {
+      include(blackHoles[i].x, blackHoles[i].y,
+              blackHoleRadius(blackHoles[i]) * 2.4);
+    }
+    for (i = 0; i < effects.length; i++) {
+      include(effects[i].x, effects[i].y, 150 * nebulaScale(effects[i].age));
+    }
+    if (quasar) include(quasar.x, quasar.y, quasar.baseRadius * 2.2);
+    return bounds;
+  }
+
+  // How far out zooming may go right now: the normal stop, or farther
+  // if everything has spread beyond it — exactly far enough that the
+  // whole universe fits with buffer room on every side (more at the
+  // bottom, so nothing hides behind the inventory). There is no other
+  // floor: however far things have traveled, the fit follows them.
+  function zoomOutLimit() {
+    var bounds = universeBounds();
+    if (!bounds) return { scale: NORMAL_MIN_ZOOM, bounds: null };
+    var padX = Math.max(36, W * 0.09);
+    var padTop = Math.max(36, H * 0.07);
+    var padBottom = 112; // the inventory, plus buffer above it
+    var availW = Math.max(80, W - padX * 2);
+    var availH = Math.max(80, H - padTop - padBottom);
+    var fit = Math.min(availW / Math.max(1, bounds.maxX - bounds.minX),
+                       availH / Math.max(1, bounds.maxY - bounds.minY));
+    return {
+      scale: Math.min(NORMAL_MIN_ZOOM, fit),
+      bounds: bounds,
+      centerX: (bounds.minX + bounds.maxX) / 2,
+      centerY: (bounds.minY + bounds.maxY) / 2,
+      centerScreenY: padTop + availH / 2
+    };
+  }
+
+  // Zoom to requestedScale keeping the world spot under the anchor
+  // screen point pinned there, stopped at the zoom-out limit above
+  // (and at MAX_ZOOM zooming in). floorScale is the scale the gesture
+  // started from: if everything has since drifted closer together and
+  // the limit has risen above where the view already is, zooming out
+  // simply does nothing instead of snapping the view back in.
+  function applyZoom(requestedScale, anchorScreenX, anchorScreenY,
+                     anchorWorldX, anchorWorldY, floorScale) {
+    var limit = zoomOutLimit();
+    var minScale = Math.min(limit.scale, floorScale);
+    viewScale = clampValue(requestedScale, minScale, MAX_ZOOM);
+    viewX = anchorScreenX - anchorWorldX * viewScale;
+    viewY = anchorScreenY - anchorWorldY * viewScale;
+    if (!limit.bounds || limit.scale >= NORMAL_MIN_ZOOM) return;
+    // Past the normal stop, a lock-on would fight the framing below
+    // (and could hold half the universe off screen at the fit), so
+    // zooming out here lets the lock-on go. Zooming back in does not
+    // restore it; tap lock-on again to follow a body.
+    if (viewScale < NORMAL_MIN_ZOOM) cameraTarget = null;
+    // Ease toward centering everything as the zoom approaches the
+    // stop, fully centered at the stop itself, so the whole universe
+    // sits framed with its buffer instead of against an edge. The
+    // blend is figured from the anchor position each time, never
+    // accumulated, so sliding the pinch near the stop cannot make
+    // the view jump.
+    var blendStart = Math.min(NORMAL_MIN_ZOOM, limit.scale * 1.6);
+    if (viewScale >= blendStart) return;
+    var t = clampValue(Math.log(blendStart / viewScale) /
+                       Math.log(blendStart / limit.scale), 0, 1);
+    t = t * t * (3 - 2 * t);
+    viewX += (W / 2 - limit.centerX * viewScale - viewX) * t;
+    viewY += (limit.centerScreenY - limit.centerY * viewScale - viewY) * t;
+  }
   // Nebula babies are kept on the original screen area, or in the wider
   // area visible when zoomed out, so they never spawn out of sight.
   function clampSpawnX(x) {
@@ -2569,11 +2698,28 @@
     var b = canvasPointers[pinch.ids[1]];
     if (!a || !b) return;
     var dist = Math.sqrt(Math.pow(b.x - a.x, 2) + Math.pow(b.y - a.y, 2));
-    viewScale = clampValue(pinch.startScale * dist / pinch.startDist,
-                           MIN_ZOOM, MAX_ZOOM);
-    viewX = (a.x + b.x) / 2 - pinch.anchorX * viewScale;
-    viewY = (a.y + b.y) / 2 - pinch.anchorY * viewScale;
+    // Zoom around the pinch midpoint, out as far as everything has
+    // spread (see applyZoom) and no farther.
+    applyZoom(pinch.startScale * dist / pinch.startDist,
+              (a.x + b.x) / 2, (a.y + b.y) / 2,
+              pinch.anchorX, pinch.anchorY, pinch.startScale);
   }
+
+  // On a computer the scroll wheel zooms around the cursor, with the
+  // same zoom-out stop as the pinch. It listens on the whole window
+  // so wheeling over the inventory or menu zooms too. Trackpad
+  // pinches arrive as ctrl+wheel with small deltas, so they zoom
+  // more gently per tick.
+  window.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    var delta = e.deltaY;
+    if (e.deltaMode === 1) delta *= 16;       // lines to pixels
+    else if (e.deltaMode === 2) delta *= H;   // pages to pixels
+    var factor = Math.exp(-delta * (e.ctrlKey ? 0.01 : 0.0015));
+    applyZoom(viewScale * factor, e.clientX, e.clientY,
+              screenToWorldX(e.clientX), screenToWorldY(e.clientY),
+              viewScale);
+  }, { passive: false });
 
   canvas.addEventListener("pointerdown", function (e) {
     e.preventDefault();
@@ -6340,6 +6486,85 @@
   }
 
   // ---- Drawing -----------------------------------------------------------
+  // ---- Far-zoom simplification -------------------------------------------
+  // Past the normal zoom-out stop (viewScale below NORMAL_MIN_ZOOM)
+  // the smallest entities stop being drawn and bodies that are only a
+  // few pixels across become simple flat dots with a minimum on-screen
+  // size, so the whole universe stays visible and readable without
+  // paying for gradients, surface blobs, city dots, and rings nobody
+  // could see at that size anyway. Ships fade out first, then impact
+  // bursts and age pulses; nebula dust goes too, and a nebula shrinks
+  // to one soft puff. Everything returns as you zoom back in. Bodies
+  // off screen are skipped at any zoom for the same reason.
+  function onScreen(x, y, worldR) {
+    var margin = worldR * viewScale + 8;
+    var sx = worldToScreenX(x), sy = worldToScreenY(y);
+    return sx >= -margin && sx <= W + margin &&
+           sy >= -margin && sy <= H + margin;
+  }
+
+  // A star as a bright point in a flat halo of its stage color.
+  function drawStarDot(star) {
+    var profile = starProfile(star.displayMass || star.mass);
+    var haloR = Math.max(profile.core * 3, 2.4 / viewScale);
+    var coreR = Math.max(profile.core, 1.3 / viewScale);
+    ctx.save();
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = rgba(profile.inner, 0.32);
+    ctx.beginPath();
+    ctx.arc(star.x, star.y, haloR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = rgba(profile.center, 0.95);
+    ctx.beginPath();
+    ctx.arc(star.x, star.y, coreR, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // A planet or gas giant as a flat dot in its current color, keeping
+  // the colony ring on Space Age and galactic planets so whose it is
+  // still reads from far out.
+  function drawPlanetDot(planet) {
+    var r = Math.max(planetBodyRadius(planet), 1.8 / viewScale);
+    ctx.save();
+    ctx.fillStyle = rgba(planet.displayPrimary, 1);
+    ctx.beginPath();
+    ctx.arc(planet.x, planet.y, r, 0, Math.PI * 2);
+    ctx.fill();
+    if (planet.colony && planet.lifeAge >= 7) {
+      ctx.strokeStyle = rgba(planet.colony.color, 0.8);
+      ctx.lineWidth = 1.1 / viewScale;
+      ctx.beginPath();
+      ctx.arc(planet.x, planet.y, r + 1.3 / viewScale, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // A black hole as its black center with the reddish-white rim,
+  // sized so it can still be picked out from far out.
+  function drawBlackHoleDot(bh) {
+    var r = Math.max(blackHoleRadius(bh), 2.1 / viewScale);
+    var rimColor = bh.inhabited
+      ? mixColor([255, 208, 196], colonyColorOf(bh), 0.45)
+      : [255, 208, 196];
+    ctx.save();
+    ctx.fillStyle = rgba(rimColor, 0.16);
+    ctx.beginPath();
+    ctx.arc(bh.x, bh.y, r * 1.9, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#000";
+    ctx.beginPath();
+    ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = rgba(rimColor, 0.75);
+    ctx.lineWidth = 1.2 / viewScale;
+    ctx.beginPath();
+    ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+  }
+
   function drawStar(x, y, mass, phase, t, protostarAge, protostarTime,
                     mergePulseAge, mergePulseTime) {
     var profile = starProfile(mass);
@@ -6761,6 +6986,7 @@
     ctx.globalCompositeOperation = "lighter";
     for (var i = 0; i < ships.length; i++) {
       var ship = ships[i];
+      if (!onScreen(ship.x, ship.y, 6)) continue;
       var shipColor = ship.color || [96, 190, 255];
       var glow = ctx.createRadialGradient(ship.x, ship.y, 0,
                                           ship.x, ship.y, 6);
@@ -6860,6 +7086,7 @@
       var center = colony.capital;
       var shieldR = shieldRadius(colony) *
                     (1 + 0.012 * Math.sin(t * 1.6 + colony.id));
+      if (!onScreen(center.x, center.y, shieldR)) continue;
       var pulse = 0.75 + 0.25 * Math.sin(t * 1.6 + colony.id);
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
@@ -6894,6 +7121,26 @@
     var scale = nebulaScale(effect.age);
     var i, blob, dust, bx, by, r, grad;
 
+    // From far out the whole cloud is a few pixels across: one soft
+    // puff in its color instead of every wisp and dust mote.
+    if (viewScale < NORMAL_MIN_ZOOM && 150 * scale * viewScale < 20) {
+      var puffR = Math.max(120 * scale, 3 / viewScale);
+      var puffColor = effect.blobs.length ? effect.blobs[0].color
+                                          : [170, 140, 220];
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      grad = ctx.createRadialGradient(effect.x, effect.y, 0,
+                                      effect.x, effect.y, puffR);
+      grad.addColorStop(0, rgba(puffColor, alpha * 0.4));
+      grad.addColorStop(1, rgba(puffColor, 0));
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(effect.x, effect.y, puffR, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      return;
+    }
+
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
 
@@ -6915,7 +7162,9 @@
       ctx.fill();
     }
 
-    // Twinkling dust motes inside the cloud.
+    // Twinkling dust motes inside the cloud. Past the normal
+    // zoom-out stop they are sub-pixel, so they stop being drawn.
+    if (viewScale < NORMAL_MIN_ZOOM) { ctx.restore(); return; }
     for (i = 0; i < effect.dust.length; i++) {
       dust = effect.dust[i];
       if (dust.amount <= 0) continue;
@@ -7513,22 +7762,78 @@
 
     var t = now / 1000;
     var i;
+    // Past the normal zoom-out stop, bodies only a few pixels across
+    // are drawn as simple dots and the smallest entities stop showing
+    // up (see the far-zoom simplification above), so the whole
+    // universe at once stays smooth. At the normal zoom and closer,
+    // everything is drawn in full exactly as before.
+    var farOut = viewScale < NORMAL_MIN_ZOOM;
     // Nebula clouds sit behind the stars; the supernova flash is on top.
-    for (i = 0; i < effects.length; i++) drawNebula(effects[i], t);
+    for (i = 0; i < effects.length; i++) {
+      if (onScreen(effects[i].x, effects[i].y,
+                   190 * nebulaScale(effects[i].age))) {
+        drawNebula(effects[i], t);
+      }
+    }
     for (i = 0; i < stars.length; i++) {
-      drawStar(stars[i].x, stars[i].y, stars[i].displayMass, stars[i].phase, t,
-               stars[i].protostarAge, stars[i].protostarTime,
-               stars[i].mergePulseAge, stars[i].mergePulseTime);
+      var starCore = coreRadius(stars[i].displayMass || stars[i].mass);
+      if (!onScreen(stars[i].x, stars[i].y, starCore * 4 + 30)) continue;
+      if (farOut && starCore * viewScale < 3) {
+        drawStarDot(stars[i]);
+      } else {
+        drawStar(stars[i].x, stars[i].y, stars[i].displayMass, stars[i].phase, t,
+                 stars[i].protostarAge, stars[i].protostarTime,
+                 stars[i].mergePulseAge, stars[i].mergePulseTime);
+      }
     }
     drawEmpireShields(t);
-    for (i = 0; i < planets.length; i++) drawPlanet(planets[i], t);
-    drawShips();
+    for (i = 0; i < planets.length; i++) {
+      var planetR = planetBodyRadius(planets[i]);
+      if (!onScreen(planets[i].x, planets[i].y, planetR * 2.6)) continue;
+      if (farOut && planetR * viewScale < 4.5) {
+        drawPlanetDot(planets[i]);
+      } else {
+        drawPlanet(planets[i], t);
+      }
+    }
+    // Ships are the smallest things out there: they fade away just
+    // past the normal stop and are gone a little farther out.
+    if (viewScale > 0.26) {
+      ctx.save();
+      ctx.globalAlpha = clampValue((viewScale - 0.26) / 0.09, 0, 1);
+      drawShips();
+      ctx.restore();
+    }
     // Black holes sit on top, their black centers covering what's behind.
-    for (i = 0; i < blackHoles.length; i++) drawBlackHole(blackHoles[i], t);
+    for (i = 0; i < blackHoles.length; i++) {
+      var holeR = blackHoleRadius(blackHoles[i]);
+      if (!onScreen(blackHoles[i].x, blackHoles[i].y, holeR * 2.6)) continue;
+      if (farOut && holeR * viewScale < 3.5) {
+        drawBlackHoleDot(blackHoles[i]);
+      } else {
+        drawBlackHole(blackHoles[i], t);
+      }
+    }
     // Little impact bursts sit on top of the bodies that made them.
-    for (i = 0; i < bursts.length; i++) drawBurst(bursts[i]);
-    // Age pulses ring out on top of the planet that just progressed.
-    for (i = 0; i < agePulses.length; i++) drawAgePulse(agePulses[i]);
+    // From far out they are invisible specks, so they are not drawn.
+    if (!farOut) {
+      for (i = 0; i < bursts.length; i++) {
+        if (onScreen(bursts[i].x, bursts[i].y, bursts[i].size * 2)) {
+          drawBurst(bursts[i]);
+        }
+      }
+    }
+    // Age pulses ring out on top of the planet that just progressed,
+    // and likewise stop showing from far out. (The update text over
+    // the planet still flashes; that is drawn below.)
+    if (!farOut) {
+      for (i = 0; i < agePulses.length; i++) {
+        if (agePulses[i].body &&
+            onScreen(agePulses[i].body.x, agePulses[i].body.y, 90)) {
+          drawAgePulse(agePulses[i]);
+        }
+      }
+    }
     for (i = 0; i < effects.length; i++) drawSupernova(effects[i]);
     // The quasar sits on top of everything being sucked into it, and
     // its explosion fills the screen over the blank space it leaves.
@@ -7543,18 +7848,26 @@
 
     // Whatever is being dragged out of the inventory follows the finger,
     // at the world spot under it and sized by the zoom, like the body it
-    // will become when let go.
+    // will become when let go. From far out that is the simple dot, so
+    // the placement spot stays visible under the finger.
     if (drag && drag.kind === "planet") {
       previewPlanet.x = screenToWorldX(drag.x);
       previewPlanet.y = screenToWorldY(drag.y);
-      drawPlanet(previewPlanet, t);
+      if (farOut) drawPlanetDot(previewPlanet);
+      else drawPlanet(previewPlanet, t);
     } else if (drag && drag.kind === "gasGiant") {
       previewGasGiant.x = screenToWorldX(drag.x);
       previewGasGiant.y = screenToWorldY(drag.y);
-      drawPlanet(previewGasGiant, t);
+      if (farOut) drawPlanetDot(previewGasGiant);
+      else drawPlanet(previewGasGiant, t);
     } else if (drag) {
-      drawStar(screenToWorldX(drag.x), screenToWorldY(drag.y),
-               1, 0, t, null, null, null, null);
+      if (farOut) {
+        drawStarDot({ x: screenToWorldX(drag.x),
+                      y: screenToWorldY(drag.y), displayMass: 1 });
+      } else {
+        drawStar(screenToWorldX(drag.x), screenToWorldY(drag.y),
+                 1, 0, t, null, null, null, null);
+      }
     }
 
     // The open menu follows its body; the simulation never pauses for it.
