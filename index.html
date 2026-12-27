@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
-<title>Space Simulation</title>
+<title>Space Age</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body {
@@ -264,7 +264,7 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body upgrades to a higher state, its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body updates — an age increases, a planet gets hot or gets cold, or any other state change — its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. If that happens while you have panned away, the update waits instead of playing unseen: when you pan back, everything that changed while you were gone fades its current state in over it the same way, then fades out. A planet a war starts on says At War, and a planet taken over in a war says Conquered followed by whatever age it is at, both right away and on the return if it happened while you were away. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -1655,83 +1655,153 @@
     return starStageLabel(body.mass);
   }
 
-  // ---- Upgrade flash -----------------------------------------------------
-  // When a body upgrades to a higher state — a planet reaching a new
-  // life or galactic age or cooling into water, a star reaching its
-  // next stage, two bodies merging into a bigger one, a black hole
-  // being born — its little ? details fade in over it as plain text,
-  // show for about two seconds, then fade out. Just the text: no
-  // timer, and no circle or pill around it. A body whose ? info is
-  // already showing permanently does not get the flash on top of it.
-  var upgradeFlashes = []; // { body, text, age }
-  var UPGRADE_FLASH_IN = 0.35;   // seconds fading in
-  var UPGRADE_FLASH_HOLD = 2.0;  // fully shown until this age
-  var UPGRADE_FLASH_TIME = 2.7;  // then faded out by here
+  // ---- Update flash ------------------------------------------------------
+  // When something about a body updates — a planet reaching a new
+  // life or galactic age, turning hot, freezing cold, cooling into
+  // water or back to a moon, a star reaching its next stage, two
+  // bodies merging into a bigger one, a black hole being born —
+  // its little ? details fade in over it as plain text, show for
+  // about two seconds, then fade out. Just the text: no timer, and
+  // no circle or pill around it. A body whose ? info is already
+  // showing permanently does not get the flash on top of it.
+  //
+  // If the update happens while the body is off screen — panned
+  // away from, or drifted out of view — the flash does not play
+  // unseen and expire. The body is marked as having a pending
+  // update instead, and when it comes back into view the text
+  // fades in then, naming wherever it has gotten to by then, so
+  // everything that changed while you were gone announces itself
+  // on your return. Several updates while away still show just
+  // the one latest state. Panning away again before a flash has
+  // finished puts it back to pending the same way, so it replays
+  // in full next time the body is back on screen.
+  //
+  // War is named too: a planet a war starts on flashes "At War",
+  // and whichever planet loses a war and is taken over flashes
+  // "Conquered" followed by whatever age it is at now — right
+  // away if you are watching, or on your return if the war played
+  // out while you were panned away, still naming its latest age
+  // if it has aged further since being conquered.
+  var updateFlashes = []; // { body, text, age, conquered }
+  var UPDATE_FLASH_IN = 0.35;   // seconds fading in
+  var UPDATE_FLASH_HOLD = 2.0;  // fully shown until this age
+  var UPDATE_FLASH_TIME = 2.7;  // then faded out by here
 
-  function showUpgradeFlash(body, keepExisting) {
-    if (!body || body.showInfo) return;
-    for (var i = 0; i < upgradeFlashes.length; i++) {
-      if (upgradeFlashes[i].body === body) {
-        if (keepExisting) return;
-        upgradeFlashes.splice(i, 1);
+  // Is the body's center inside the visible screen right now?
+  function bodyOnScreen(body) {
+    var sx = worldToScreenX(body.x);
+    var sy = worldToScreenY(body.y);
+    return sx >= 0 && sx <= W && sy >= 0 && sy <= H;
+  }
+
+  // The words a body's update flash shows: its current state, or
+  // "Conquered" and its current age if it was taken over in a war
+  // and that has not been shown yet.
+  function updateFlashText(body) {
+    var label = currentStateLabel(body);
+    return body.conqueredPending ? "Conquered \u00b7 " + label : label;
+  }
+
+  function showUpdateFlash(body, keepExisting) {
+    if (!body) return;
+    if (body.showInfo) {
+      // The permanent ? text already says where it is at.
+      body.pendingUpdate = false;
+      body.conqueredPending = false;
+      return;
+    }
+    if (!bodyOnScreen(body)) {
+      // Missed while away: remember it for the return instead of
+      // flashing where nobody can see it. A conquest stays marked
+      // until its flash is actually shown.
+      body.pendingUpdate = true;
+      return;
+    }
+    body.pendingUpdate = false;
+    for (var i = 0; i < updateFlashes.length; i++) {
+      if (updateFlashes[i].body === body) {
+        if (keepExisting) {
+          // Keep the flash's timing, but never leave stale words.
+          updateFlashes[i].text = updateFlashText(body);
+          if (body.conqueredPending) updateFlashes[i].conquered = true;
+          return;
+        }
+        updateFlashes.splice(i, 1);
         break;
       }
     }
-    upgradeFlashes.push({
+    updateFlashes.push({
       body: body,
-      text: currentStateLabel(body),
-      age: 0
+      text: updateFlashText(body),
+      age: 0,
+      conquered: !!body.conqueredPending
     });
+    // The conquered mark is cleared when the flash finishes (see
+    // tickUpdateFlashes), not when it starts: the state change
+    // that follows a conquest in the same step triggers the flash
+    // again, and it must still say Conquered then.
   }
 
-  function updateUpgradeFlashes(dt) {
-    for (var i = upgradeFlashes.length - 1; i >= 0; i--) {
-      var flash = upgradeFlashes[i];
+  function tickUpdateFlashes(dt) {
+    var i, flash;
+    for (i = updateFlashes.length - 1; i >= 0; i--) {
+      flash = updateFlashes[i];
+      if (!bodyExists(flash.body) || flash.body.showInfo) {
+        if (flash.body) {
+          flash.body.pendingUpdate = false;
+          flash.body.conqueredPending = false;
+        }
+        updateFlashes.splice(i, 1);
+        continue;
+      }
+      if (!bodyOnScreen(flash.body)) {
+        // Panned away mid-flash: hold it as pending so it fades
+        // in again in full when the body is back in view, still
+        // saying Conquered if that is what it was announcing.
+        flash.body.pendingUpdate = true;
+        if (flash.conquered) flash.body.conqueredPending = true;
+        updateFlashes.splice(i, 1);
+        continue;
+      }
       flash.age += dt;
-      if (flash.age >= UPGRADE_FLASH_TIME || !bodyExists(flash.body)) {
-        upgradeFlashes.splice(i, 1);
+      if (flash.age >= UPDATE_FLASH_TIME) {
+        if (flash.conquered) flash.body.conqueredPending = false;
+        updateFlashes.splice(i, 1);
       }
     }
-  }
-
-  // How high a body's current state ranks, so a label change can be
-  // told apart as an upgrade (flash it) from a fall or a sideways
-  // change like going to war (no flash). Only compared within the
-  // same body over time; merges and births flash explicitly.
-  function upgradeRank(body) {
-    if (body.isBlackHole) return body.inhabited ? 60 : 50;
-    if (body.isGasGiant) return 40;
-    if (body.isPlanet) {
-      if (body.lifeAge >= 1) return 30 + body.lifeAge;
-      if (body.stage === "life") return 24;
-      if (body.stage === "water") return 23;
-      if (body.stage === "hot") return 22;
-      if (body.stage === "moon") return 21;
-      return 20; // frozen
+    // Anything that updated while off screen and has since come
+    // back into view — panned back to, zoomed out to, drifted in,
+    // or followed by the lock-on camera — fades its update in now.
+    var bodies = allBodies();
+    for (i = 0; i < bodies.length; i++) {
+      var body = bodies[i];
+      if (!body.pendingUpdate) continue;
+      if (body.showInfo) {
+        body.pendingUpdate = false;
+        body.conqueredPending = false;
+        continue;
+      }
+      if (bodyOnScreen(body)) showUpdateFlash(body);
     }
-    if (body.protostarAge !== null && body.protostarAge !== undefined) {
-      return 10;
-    }
-    var label = starStageLabel(body.mass);
-    var stages = ["Red dwarf", "Orange dwarf", "Yellow dwarf",
-      "Yellow-white star", "White star", "Blue-white star",
-      "Blue star", "Blue giant", "Red supergiant"];
-    return 11 + Math.max(0, stages.indexOf(label));
   }
 
   // Keep each body's state label and the moment it entered that state
   // up to date, so the info timer resets whenever the state changes.
-  // A change to a higher state also flashes the new details over it.
+  // Any state change at all — up an age, hot, cold, back to a moon,
+  // at war, colonizing — also flashes the new details over it, or
+  // marks it pending if it happened off screen. Merges, growth, and
+  // births whose label does not change flash explicitly instead.
   function updateBodyStates() {
     var bodies = allBodies();
     for (var i = 0; i < bodies.length; i++) {
       var body = bodies[i];
       var label = currentStateLabel(body);
-      var rank = upgradeRank(body);
-      if (body.upgradeRank === undefined || body.upgradeRank === null) {
+      if (!body.stateSeen) {
         // First sight of this body: remember where it starts, so
-        // being placed or born never counts as an upgrade.
-        body.upgradeRank = rank;
+        // being placed or born never counts as an update. (A birth
+        // that flashes explicitly, like a black hole's, has already
+        // done so, pending if it happened off screen.)
+        body.stateSeen = true;
         if (body.stateLabel !== label) {
           body.stateLabel = label;
           body.stateSince = simTime;
@@ -1739,11 +1809,10 @@
         continue;
       }
       if (body.stateLabel !== label) {
-        if (rank > body.upgradeRank) showUpgradeFlash(body);
         body.stateLabel = label;
         body.stateSince = simTime;
+        showUpdateFlash(body);
       }
-      body.upgradeRank = rank;
     }
   }
 
@@ -2820,7 +2889,7 @@
 
   function startAgePulse(body) {
     if (!body) return;
-    showUpgradeFlash(body); // its new age, as plain text over it
+    showUpdateFlash(body); // its new age, as plain text over it
     var color = body.colony ? body.colony.color
       : LIFE_AGE_LAND[clampValue(body.lifeAge || 1, 1, 11)] ||
         [255, 255, 255];
@@ -2969,7 +3038,7 @@
     playSound("supernova");
     if (blackHole) {
       playSound("blackHole", 0.5);
-      showUpgradeFlash(blackHole); // a black hole is born
+      showUpdateFlash(blackHole); // a black hole is born
     }
     return effect;
   }
@@ -3086,7 +3155,7 @@
       var blackHole = makeBlackHole(found.x, found.y, BLACK_HOLE_MASS);
       blackHoles.push(blackHole);
       playSound("blackHole");
-      showUpgradeFlash(blackHole); // a black hole is born
+      showUpdateFlash(blackHole); // a black hole is born
       // A little flash where the five clouds collapsed together.
       startBurst(found.x, found.y, 90, [168, 96, 255]);
       for (var i = 0; i < found.group.length; i++) {
@@ -3567,7 +3636,7 @@
     nextColonyId = 1;
     bursts = [];
     agePulses = [];
-    upgradeFlashes = [];
+    updateFlashes = [];
     selected = null;
     menu.hidden = true;
     grab = null;
@@ -4326,7 +4395,7 @@
       host.orbitCooldown = Math.max(host.orbitCooldown, 2);
     }
     if (heatHost) turnPlanetHot(host);
-    showUpgradeFlash(host, true); // its ring just grew
+    showUpdateFlash(host, true); // its ring just grew
     transferOrbiters(victim, host);
     if (cameraTarget === victim) cameraTarget = host;
     if (victim.showInfo) host.showInfo = true;
@@ -4470,6 +4539,9 @@
       huge: age >= 6,
       explosionTimer: 0
     };
+    // Its update text says "At War" — now, or on the return if
+    // the war started while panned away.
+    showUpdateFlash(target);
   }
 
   function endWar(target) {
@@ -4482,6 +4554,10 @@
     // attacker. A lower colony attacking a higher one loses: its
     // attacking planet takes the defender's colony color and fades
     // to hot and back, exactly as a losing defender would.
+    // Whichever planet is taken over is marked conquered, so its
+    // update text says "Conquered" and the age it is at now —
+    // flashing right away, or waiting for the return if the war
+    // ended off screen (see showUpdateFlash).
     var attackerAge = attackerColony ? attackerColony.age
                     : attacker ? attacker.lifeAge : 7;
     var targetAge = target.colony ? target.colony.age : target.lifeAge;
@@ -4494,6 +4570,8 @@
         attacker.warRecovery = { phase: "fade" };
         attacker.evacuated = true;
         startPlanetTransition(attacker, "hot", 2);
+        attacker.conqueredPending = true;
+        showUpdateFlash(attacker);
       }
       return;
     }
@@ -4501,6 +4579,8 @@
       // Upgraded instantly to the Space Age, in the winner's colony.
       makeInhabitable(target, null, attackerColony, attacker);
       target.warCooldown = 25;
+      target.conqueredPending = true;
+      showUpdateFlash(target);
       return;
     }
     // A Space Age loser takes the winner's colony color, then slowly
@@ -4513,6 +4593,8 @@
     target.warRecovery = { phase: "fade" };
     target.evacuated = true;
     startPlanetTransition(target, "hot", 2);
+    target.conqueredPending = true;
+    showUpdateFlash(target);
   }
 
   // A ship reaches its destination.
@@ -5177,7 +5259,7 @@
                         effect.blackHole || effect);
           break;
         }
-        showUpgradeFlash(star); // aged one size step higher
+        showUpdateFlash(star); // aged one size step higher
       }
     }
   }
@@ -5921,7 +6003,7 @@
         if (dx * dx + dy * dy <= swallowDist * swallowDist) {
           bh.mass += a.mass;
           bh.swallowPulseAge = 0; // brief flare as it feeds
-          showUpgradeFlash(bh, true); // it just grew
+          showUpdateFlash(bh, true); // it just grew
           transferOrbiters(a, bh);
           if (selected === a) closeMenu();
           if (grab && grab.body === a) grab.body = null;
@@ -5937,7 +6019,7 @@
         if (dx * dx + dy * dy <= planetSwallowDist * planetSwallowDist) {
           bh.mass += starMassValue(a); // a planet body is only a fraction of a star
           bh.swallowPulseAge = 0;
-          showUpgradeFlash(bh, true); // it just grew
+          showUpdateFlash(bh, true); // it just grew
           transferOrbiters(a, bh);
           if (selected === a) closeMenu();
           if (grab && grab.body === a) grab.body = null;
@@ -6158,7 +6240,7 @@
             transferOrbiters(a, combinedPlanet);
             transferOrbiters(b, combinedPlanet);
             combinedPlanet.showInfo = !!(a.showInfo || b.showInfo);
-            showUpgradeFlash(combinedPlanet); // merged into a bigger body
+            showUpdateFlash(combinedPlanet); // merged into a bigger body
             if (cameraTarget === a || cameraTarget === b) cameraTarget = combinedPlanet;
             if (selected === a || selected === b) selected = combinedPlanet;
             if (orbitPlacementBody === a || orbitPlacementBody === b) {
@@ -6236,7 +6318,7 @@
               combined.orbitCooldown = 2;
               if (anchor) combined.locked = true;
               combined.showInfo = !!(a.showInfo || b.showInfo);
-              showUpgradeFlash(combined); // merged into a bigger star
+              showUpdateFlash(combined); // merged into a bigger star
               if (cameraTarget === a || cameraTarget === b) cameraTarget = combined;
               if (selected === a || selected === b) selected = combined;
               if (orbitPlacementBody === a || orbitPlacementBody === b) {
@@ -7355,15 +7437,15 @@
     ctx.restore();
   }
 
-  // The upgrade flash: just the body's details as plain text over
+  // The update flash: just the body's details as plain text over
   // it, fading in, showing for about two seconds, then fading
   // out. No timer and no circle or pill around the text — a soft
   // shadow only, so the words stay readable over a bright body.
   // Drawn in screen coordinates at the same small size as the ?
   // info text, whatever the zoom, and skipped while that permanent
   // info text is already showing over the body.
-  function drawUpgradeFlashes() {
-    if (!upgradeFlashes.length) return;
+  function drawUpdateFlashes() {
+    if (!updateFlashes.length) return;
     ctx.save();
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.font = "600 13px system-ui, -apple-system, 'Segoe UI', sans-serif";
@@ -7371,15 +7453,15 @@
     ctx.textBaseline = "middle";
     ctx.shadowColor = "rgba(0, 0, 0, 0.9)";
     ctx.shadowBlur = 5;
-    for (var i = 0; i < upgradeFlashes.length; i++) {
-      var flash = upgradeFlashes[i];
+    for (var i = 0; i < updateFlashes.length; i++) {
+      var flash = updateFlashes[i];
       var body = flash.body;
       if (body.showInfo || !bodyExists(body)) continue;
-      var alpha = flash.age < UPGRADE_FLASH_IN
-        ? flash.age / UPGRADE_FLASH_IN
-        : flash.age < UPGRADE_FLASH_HOLD ? 1
-        : 1 - (flash.age - UPGRADE_FLASH_HOLD) /
-              (UPGRADE_FLASH_TIME - UPGRADE_FLASH_HOLD);
+      var alpha = flash.age < UPDATE_FLASH_IN
+        ? flash.age / UPDATE_FLASH_IN
+        : flash.age < UPDATE_FLASH_HOLD ? 1
+        : 1 - (flash.age - UPDATE_FLASH_HOLD) /
+              (UPDATE_FLASH_TIME - UPDATE_FLASH_HOLD);
       if (alpha <= 0) continue;
       var sx = worldToScreenX(body.x);
       var sy = worldToScreenY(body.y);
@@ -7413,7 +7495,7 @@
     if (!quasar) updateEffects(dt);
     updateBursts(dt);
     updateAgePulses(dt);
-    updateUpgradeFlashes(dt);
+    tickUpdateFlashes(dt);
     updateRebirthSong(); // keeps the quasar song's pulse scheduled
     followCamera(); // a locked-on body stays in the center
 
@@ -7452,7 +7534,7 @@
     drawLockedOrbitRing(t);
     drawOrbitPlacementRing(t);
     drawInfoLabels();
-    drawUpgradeFlashes();
+    drawUpdateFlashes();
 
     // Whatever is being dragged out of the inventory follows the finger,
     // at the world spot under it and sized by the zoom, like the body it
