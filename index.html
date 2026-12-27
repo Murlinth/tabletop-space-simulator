@@ -31,7 +31,7 @@
     touch-action: none;
   }
 
-  /* Bottom inventory: 4 circles. */
+  /* Bottom inventory: 3 circles. */
   #inventory {
     position: fixed;
     left: 0;
@@ -66,13 +66,13 @@
   }
   #star-slot:active { cursor: grabbing; }
   #star-slot.dragging { border-color: rgba(255, 255, 255, 0.45); }
-  #planet-slot, #gas-giant-slot, #nebula-slot {
+  #planet-slot, #gas-giant-slot {
     pointer-events: auto;
     cursor: grab;
     touch-action: none;
   }
-  #planet-slot:active, #gas-giant-slot:active, #nebula-slot:active { cursor: grabbing; }
-  #planet-slot.dragging, #gas-giant-slot.dragging, #nebula-slot.dragging {
+  #planet-slot:active, #gas-giant-slot:active { cursor: grabbing; }
+  #planet-slot.dragging, #gas-giant-slot.dragging {
     border-color: rgba(255, 255, 255, 0.45);
   }
 
@@ -119,24 +119,6 @@
     background: radial-gradient(ellipse at center, #d96a3a 0 45%, rgba(198, 84, 44, 0.85) 70%, rgba(198, 84, 44, 0) 100%);
   }
 
-  /* The inventory nebula: a soft pink, purple, and blue stardust cloud. */
-  .nebula-dot {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background:
-      radial-gradient(circle at 62% 34%, rgba(255, 255, 255, 0.95) 0 1px, rgba(255, 255, 255, 0) 2px),
-      radial-gradient(circle at 34% 58%, rgba(255, 255, 255, 0.9) 0 1px, rgba(255, 255, 255, 0) 2px),
-      radial-gradient(circle at 72% 68%, rgba(255, 255, 255, 0.85) 0 1px, rgba(255, 255, 255, 0) 2px),
-      radial-gradient(circle at 36% 38%, rgba(255, 105, 180, 0.85), rgba(255, 105, 180, 0) 62%),
-      radial-gradient(circle at 66% 58%, rgba(82, 160, 255, 0.85), rgba(82, 160, 255, 0) 64%),
-      radial-gradient(circle at 52% 52%, rgba(168, 96, 255, 0.9), rgba(168, 96, 255, 0) 72%);
-    filter: blur(1.6px);
-    box-shadow:
-      0 0 14px 3px rgba(168, 96, 255, 0.35),
-      0 0 26px 8px rgba(255, 105, 180, 0.16);
-    pointer-events: none;
-  }
 
   /* The inventory star is a red dwarf: a bright center in a deep red glow. */
   .star-dot {
@@ -245,7 +227,7 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, the banded gas giant, or the nebula cloud from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age, Industrial Age, Nuclear Age, and Space Age; Space Age planets send small blue ships to nearby planets to colonize them or go to war with life there. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, advancing one color stage every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, then shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age, Industrial Age, Nuclear Age, and Space Age; Space Age planets send small blue ships to nearby planets to colonize them or go to war with life there. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, advancing one color stage every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -301,9 +283,6 @@
     <div class="slot" id="gas-giant-slot" role="button" aria-label="Gas giant — drag into space to place" tabindex="0">
       <div class="gas-giant-dot"></div>
     </div>
-    <div class="slot" id="nebula-slot" role="button" aria-label="Nebula — drag into space to place" tabindex="0">
-      <div class="nebula-dot"></div>
-    </div>
   </div>
 
 <script>
@@ -315,7 +294,6 @@
   var starSlot = document.getElementById("star-slot");
   var planetSlot = document.getElementById("planet-slot");
   var gasGiantSlot = document.getElementById("gas-giant-slot");
-  var nebulaSlot = document.getElementById("nebula-slot");
   var inventory = document.getElementById("inventory");
   var menu = document.getElementById("star-menu");
   var selectedRing = document.getElementById("selected-ring");
@@ -892,7 +870,6 @@
           (!quasar || quasar.phase === "devour")) {
         if (kind === "planet") placePlanet(screenToWorldX(x), screenToWorldY(y));
         else if (kind === "gasGiant") placeGasGiant(screenToWorldX(x), screenToWorldY(y));
-        else if (kind === "nebula") placeNebula(screenToWorldX(x), screenToWorldY(y));
         else placeStar(screenToWorldX(x), screenToWorldY(y));
       }
     }
@@ -902,7 +879,6 @@
   bindInventorySlot(starSlot, "star");
   bindInventorySlot(planetSlot, "planet");
   bindInventorySlot(gasGiantSlot, "gasGiant");
-  bindInventorySlot(nebulaSlot, "nebula");
 
   // ---- Tap menu ----------------------------------------------------------
   // Tapping a placed star or a black hole opens glowing icons around it.
@@ -1339,7 +1315,9 @@
   // sticks around for good — the only way it goes away is a black
   // hole in or near it gradually vacuuming the cloud up (including
   // the black hole born in its center). Move the black hole away, or freeze it, and whatever
-  // cloud is left simply stays.
+  // cloud is left simply stays. And if five nebulas ever overlap each
+  // other, they collapse together into a black hole of their own (see
+  // collapseOverlappingNebulas below).
   var effects = [];
 
   // Little impact bursts: a very small, brief flash with a few sparks,
@@ -1376,13 +1354,10 @@
     [126, 110, 255]   // violet-blue
   ];
   var VACUUM_RANGE = 340; // px: a black hole this close vacuums the cloud
-  var previewNebula = null; // cloud that follows the finger while dragging (built below)
 
-  // The nebula cloud itself, shared by supernovas and the inventory:
-  // the same pink, purple, and blue puffs and dust, the same baby stars
-  // forming inside, and the same constant production after that. A
-  // supernova's cloud may have a black hole in its center; a placed
-  // nebula never does, and it gets no supernova flash.
+  // The nebula cloud a supernova leaves: pink, purple, and blue puffs
+  // and dust, baby stars forming inside, and constant production after
+  // that. The cloud may have a black hole in its center.
   function makeNebulaEffect(x, y, vx, vy, blackHole) {
     var makesBlackHole = !!blackHole;
     var blobs = [], dust = [], sparks = [], babies = [], i;
@@ -1444,40 +1419,46 @@
     };
   }
 
+  // A black hole, however it was born: from a big merge, from a red
+  // supergiant aging out, or from five nebulas collapsing together.
+  // It starts at rest right where it formed. (After that it can be
+  // dragged, locked, frozen, or set orbiting, just like a star.)
+  function makeBlackHole(x, y, mass) {
+    return {
+      isBlackHole: true,
+      x: x, y: y, vx: 0, vy: 0,
+      mass: mass,
+      stateLabel: "Black hole", // for the info label
+      stateSince: simTime,      // when it formed
+      showInfo: false,          // small state/timer text showing over it
+      locked: false, // locked black holes stay put, like locked stars
+      frozen: false, // frozen: does nothing, swallows and vacuums nothing
+      age: 0,               // scales in as the flash fades
+      swallowPulseAge: null, // brief flare right after swallowing a star
+      swallowPulseTime: 0.7,
+      phase: Math.random() * Math.PI * 2,
+      orbitTarget: null,
+      orbitDist: 0,
+      orbitAngle: 0,
+      orbitDir: 1,
+      returnTarget: null,
+      returnDist: 0,
+      returnAge: 0,
+      returnDir: 1,
+      orbitCooldown: 0
+    };
+  }
+
   function startSupernova(x, y, vx, vy, totalMass, forceBlackHole) {
     // A merge jump to 40 or more always leaves a black hole; a red
     // supergiant aging out leaves one one time in a hundred (see ageStars).
     var makesBlackHole = totalMass >= BLACK_HOLE_MASS || !!forceBlackHole;
-    // A black hole starts at rest right where it formed, with the nebula
-    // centered on it, instead of drifting through the player's setup.
-    // (After that it can be dragged, locked, frozen, or set orbiting,
-    // just like a star.)
+    // The nebula stays centered on the black hole instead of drifting
+    // through the player's setup.
     if (makesBlackHole) { vx = 0; vy = 0; }
     var blackHole = null;
     if (makesBlackHole) {
-      blackHole = {
-        isBlackHole: true,
-        x: x, y: y, vx: 0, vy: 0,
-        mass: totalMass,
-        stateLabel: "Black hole", // for the info label
-        stateSince: simTime,      // when it formed
-        showInfo: false,          // small state/timer text showing over it
-        locked: false, // locked black holes stay put, like locked stars
-        frozen: false, // frozen: does nothing, swallows and vacuums nothing
-        age: 0,               // scales in as the flash fades
-        swallowPulseAge: null, // brief flare right after swallowing a star
-        swallowPulseTime: 0.7,
-        phase: Math.random() * Math.PI * 2,
-        orbitTarget: null,
-        orbitDist: 0,
-        orbitAngle: 0,
-        orbitDir: 1,
-        returnTarget: null,
-        returnDist: 0,
-        returnAge: 0,
-        returnDir: 1,
-        orbitCooldown: 0
-      };
+      blackHole = makeBlackHole(x, y, totalMass);
       blackHoles.push(blackHole);
     }
     var effect = makeNebulaEffect(x, y, vx, vy, blackHole);
@@ -1486,21 +1467,7 @@
     return effect;
   }
 
-  // The fourth inventory slot: drag out and place the same cloud a
-  // supernova leaves. It fades in where it was placed and stays there,
-  // constantly making baby stars and planets that float out, sticking
-  // around indefinitely; only a black hole vacuums it up, exactly like
-  // a supernova's nebula. No flash, and no black hole inside.
-  function placeNebula(x, y) {
-    var effect = makeNebulaEffect(x, y, 0, 0, null);
-    effect.age = 0.45; // start right where the cloud begins to fade in
-    effects.push(effect);
-  }
 
-  // The cloud that follows the finger while a nebula is being dragged
-  // out of the inventory, at its full grown size.
-  previewNebula = makeNebulaEffect(0, 0, 0, 0, null);
-  previewNebula.age = 6;
 
   function nebulaScale(age) {
     var p = clampValue((age - 0.45) / 8.5, 0, 1);
@@ -1557,7 +1524,76 @@
     return true;
   }
 
+  // Five nebulas overlapping each other collapse together into a black
+  // hole at their center, with a little flash. The five clouds are
+  // consumed making it and disappear; any additional overlapping nebula
+  // stays, and the new black hole vacuums it up like normal. Any
+  // nebulas count — supernova-left clouds, however they got there. The
+  // black hole behaves exactly like any other. "Overlapping" means the
+  // centers are close enough that the clouds are really on top of each
+  // other, not just touching edges: a cloud is roughly 130 px in
+  // radius, so five centers all within about 115 px of their group's
+  // center are piled on top of each other.
+  var NEBULA_COLLAPSE_COUNT = 5;
+  var NEBULA_COLLAPSE_CENTER_RADIUS = 115; // px from the group's center
+
+  function findNebulaCollapse() {
+    if (effects.length < NEBULA_COLLAPSE_COUNT) return null;
+    var best = null, bestSpread = Infinity;
+    for (var i = 0; i < effects.length; i++) {
+      var seed = effects[i];
+      // The five clouds nearest this one are the candidate group; the
+      // tightest such group, judged by how far its clouds sit from
+      // their own center, is the one that collapses.
+      var near = [];
+      for (var j = 0; j < effects.length; j++) {
+        var dx = effects[j].x - seed.x, dy = effects[j].y - seed.y;
+        near.push({ effect: effects[j],
+                    dist: Math.sqrt(dx * dx + dy * dy) });
+      }
+      near.sort(function (a, b) { return a.dist - b.dist; });
+      var group = [], cx = 0, cy = 0, k;
+      for (k = 0; k < NEBULA_COLLAPSE_COUNT; k++) {
+        group.push(near[k].effect);
+        cx += near[k].effect.x;
+        cy += near[k].effect.y;
+      }
+      cx /= NEBULA_COLLAPSE_COUNT;
+      cy /= NEBULA_COLLAPSE_COUNT;
+      var spread = 0;
+      for (k = 0; k < group.length; k++) {
+        var gx = group[k].x - cx, gy = group[k].y - cy;
+        spread = Math.max(spread, Math.sqrt(gx * gx + gy * gy));
+      }
+      if (spread <= NEBULA_COLLAPSE_CENTER_RADIUS && spread < bestSpread) {
+        best = { group: group, x: cx, y: cy };
+        bestSpread = spread;
+      }
+    }
+    return best;
+  }
+
+  function collapseOverlappingNebulas() {
+    var found;
+    while ((found = findNebulaCollapse()) !== null) {
+      var blackHole = makeBlackHole(found.x, found.y, BLACK_HOLE_MASS);
+      blackHoles.push(blackHole);
+      // A little flash where the five clouds collapsed together.
+      startBurst(found.x, found.y, 90, [168, 96, 255]);
+      for (var i = 0; i < found.group.length; i++) {
+        // Anything orbiting or drifting back to a consumed cloud now
+        // circles the black hole that took its place.
+        transferOrbiters(found.group[i], blackHole);
+        effects.splice(effects.indexOf(found.group[i]), 1);
+      }
+      // If five more nebulas still overlap each other, they collapse
+      // into a black hole of their own; a lone additional cloud stays
+      // and gets vacuumed like normal.
+    }
+  }
+
   function updateEffects(dt) {
+    collapseOverlappingNebulas();
     for (var i = effects.length - 1; i >= 0; i--) {
       var effect = effects[i];
       effect.age += dt;
@@ -1631,7 +1667,8 @@
 
       // The cloud keeps producing: every few seconds a new red dwarf or
       // gray moon fades in inside the nebula and floats outward, for as
-      // long as the cloud exists. Once a black hole has vacuumed it up,
+      // long as the cloud exists — and about one time in ten it spews
+      // out a gas giant instead. Once a black hole has vacuumed it up,
       // the spawning stops with it. A gentle cap keeps the screen from
       // flooding if a nebula is left alone for a long time.
       if (effect.age > 4) {
@@ -1669,7 +1706,14 @@
               svy = effect.vy + Math.sin(spawnAngle) * outSpeed +
                     Math.cos(spawnAngle) * 4;
             }
-            if (effect.spawnPlanetNext) {
+            if (Math.random() < 0.1) {
+              // About one time in ten, a gas giant instead of a star or
+              // planet, fading in and floating out like the others.
+              var newGiant = makeGasGiant(sx, sy, 1, svx, svy);
+              newGiant.fadeAge = 0; // fades in inside the cloud
+              newGiant.orbitCooldown = 2;
+              planets.push(newGiant);
+            } else if (effect.spawnPlanetNext) {
               var newPlanet = makePlanet(sx, sy, 1, svx, svy);
               newPlanet.fadeAge = 0; // fades in inside the cloud
               newPlanet.orbitCooldown = 2;
@@ -1744,7 +1788,9 @@
   // around it. For about twenty seconds everything everywhere — every
   // star, planet, gas giant, nebula, ship, and other black hole — is
   // pulled toward it, spiraling in and disappearing into it, nothing
-  // escaping no matter how far away, the pull strengthening as it goes.
+  // escaping no matter how far away, the pull strengthening and the
+  // whole devouring speeding up faster and faster as it goes. Normal
+  // speed resumes once it shrinks to the tiny point at the center.
   // Then the quasar shrinks over a few seconds into a tiny bright
   // point, nebula swirls and all, and the point explodes in a huge
   // display of stars and glowing powder bursting outward in every
@@ -1753,7 +1799,7 @@
   // over with a new universe. The quasar cannot be dragged or menued,
   // and neither can anything being sucked in. A frozen black hole
   // never merges, so freezing one keeps two black holes safely apart.
-  var QUASAR_DEVOUR_TIME = 20;  // seconds of sucking everything in
+  var QUASAR_DEVOUR_TIME = 20;  // devouring time; it speeds up as it goes, so less in real seconds
   var QUASAR_DEVOUR_MIN = 4;    // ...or until everything is gone, after this
   var QUASAR_SHRINK_TIME = 3.2; // seconds shrinking to a tiny bright point
   var QUASAR_POINT_TIME = 0.45; // the point hangs there a moment, then explodes
@@ -1762,7 +1808,7 @@
 
   function cancelInventoryDrag() {
     drag = null;
-    var slots = [starSlot, planetSlot, gasGiantSlot, nebulaSlot];
+    var slots = [starSlot, planetSlot, gasGiantSlot];
     for (var i = 0; i < slots.length; i++) {
       slots[i].classList.remove("dragging");
     }
@@ -2018,6 +2064,16 @@
   function updateQuasar(dt) {
     var q = quasar;
     if (!q) return;
+    // The devouring does not run at the same speed the whole time: it
+    // slowly speeds up, faster and faster as it goes — up to about
+    // four times normal speed by the end — so everything spirals in
+    // quicker and quicker. Once the devouring is done and the quasar
+    // shrinks to the tiny point at the center, normal speed resumes
+    // for the shrink, the point, the explosion, and the fade.
+    if (q.phase === "devour") {
+      var devourProgress = clampValue(q.age / QUASAR_DEVOUR_TIME, 0, 1);
+      dt *= 1 + 3 * devourProgress * devourProgress;
+    }
     q.age += dt;
     q.flashAge += dt;
     var i, part;
@@ -4764,10 +4820,6 @@
       previewGasGiant.x = screenToWorldX(drag.x);
       previewGasGiant.y = screenToWorldY(drag.y);
       drawPlanet(previewGasGiant, t);
-    } else if (drag && drag.kind === "nebula") {
-      previewNebula.x = screenToWorldX(drag.x);
-      previewNebula.y = screenToWorldY(drag.y);
-      drawNebula(previewNebula, t);
     } else if (drag) {
       drawStar(screenToWorldX(drag.x), screenToWorldY(drag.y),
                1, 0, t, null, null, null, null);
