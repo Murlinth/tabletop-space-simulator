@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
-<title>Tabletop Space Simulator</title>
+<title>Space Simulation</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body {
@@ -262,11 +262,11 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon enters orbit placement: drag the body and a glowing ring shows around whichever larger body it would orbit if let go there, and letting go locks that orbit or leaves it free if no larger body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music gives way to a rebirth song synced to the animation: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body upgrades to a higher state, its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, resolving back into the calm loop. A mute toggle in the top corner silences the sound effects, the background music, and the rebirth song."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
-    <button class="menu-btn" id="menu-orbit" type="button" aria-label="Place its orbit: drag it around a larger body" title="Place its orbit: drag it around a larger body">
+    <button class="menu-btn" id="menu-orbit" type="button" aria-label="Snap into orbit around the closest body, then drag it to move it to a different one" title="Snap into orbit around the closest body, then drag it to move it to a different one">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
         <ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-25 12 12)"></ellipse>
         <circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"></circle>
@@ -595,6 +595,8 @@
   ];
   var musicStarted = false;
   var musicGain = null;
+  var musicConnected = false; // musicGain is wired into the master gain
+  var musicHeldForRebirth = false; // background loop fully off (quasar)
   var musicLayers = null;
   var musicStage = 0;
   var musicStep = 0;
@@ -754,10 +756,15 @@
   // watch for the highest life level crossing into a new stage.
   function scheduleMusic() {
     if (!musicStarted) return;
-    // While the quasar rebirth song plays, the background loop stays
-    // silent (stage 0, set by duckMusicForRebirth) no matter what
-    // life is still being devoured, so the two songs never overlap.
-    // Stage tracking resumes once the song hands back.
+    // While the quasar rebirth song plays, the background loop is
+    // held completely off: no new notes are scheduled at all, no
+    // matter what life is still being devoured, so the two songs
+    // can never overlap. Scheduling (and stage tracking) resumes
+    // only when the song hands back after the board resets.
+    if (musicHeldForRebirth) {
+      musicNextTime = audioCtx.currentTime + 0.08;
+      return;
+    }
     if (!rebirth) {
       var stage = musicStageForLevel(highestLifeLevel());
       if (stage !== musicStage) {
@@ -783,13 +790,15 @@
 
     musicGain = audioCtx.createGain();
     musicGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
-    // If the quasar rebirth song is playing, the loop stays silent
-    // under it and fades in when the song hands back (see below).
-    if (!rebirth) {
+    // If the quasar rebirth song is playing, the loop stays fully
+    // off under it — not even connected — and fades in only when
+    // the song hands back after the board resets (see below).
+    if (!rebirth && !musicHeldForRebirth) {
       musicGain.gain.linearRampToValueAtTime(0.9,
                                              audioCtx.currentTime + 2.5);
+      musicGain.connect(masterGain);
+      musicConnected = true;
     }
-    musicGain.connect(masterGain);
 
     // A soft echo for the sparkle, melody, and arpeggio layers, so
     // they float in space instead of sitting dry on top of the pads.
@@ -876,40 +885,55 @@
     }
   }
 
-  // The rebirth song takes over completely: every background layer
-  // — the Interdimensional tension pulse included — fades out in a
-  // tenth of a second and stays silent (stage 0) for the whole
-  // event, so the explosion music never overlaps the background
-  // music. A slow duck left the tension pulse audible under the
-  // song's opening, out of step with its own accelerating pulse.
+  // The rebirth song takes over completely the moment the two
+  // black holes smash: the background loop turns OFF, it does not
+  // just duck. Scheduling halts (see scheduleMusic), every layer
+  // — the Interdimensional tension pulse included — is cut to
+  // zero, and the music gain is disconnected from the master so
+  // notes and echo tails already sounding cannot bleed through
+  // under the new song. It stays off for the whole event, through
+  // the explosion and the fade, and only comes back once the
+  // board has reset to blank space.
   function duckMusicForRebirth() {
+    musicHeldForRebirth = true;
     if (!musicStarted || !musicGain) return;
     var now = audioCtx.currentTime;
-    holdGain(musicGain.gain, now);
-    musicGain.gain.linearRampToValueAtTime(0.0001, now + 0.12);
+    musicGain.gain.cancelScheduledValues(now);
+    musicGain.gain.setValueAtTime(0.0001, now);
+    if (musicConnected) {
+      try { musicGain.disconnect(); } catch (err) {}
+      musicConnected = false;
+    }
     musicStage = 0;
     for (var key in musicLayers) {
       if (!Object.prototype.hasOwnProperty.call(musicLayers, key)) {
         continue;
       }
       var gain = musicLayers[key].gain;
-      holdGain(gain, now);
-      gain.linearRampToValueAtTime(0, now + 0.1);
+      gain.cancelScheduledValues(now);
+      gain.setValueAtTime(0, now);
     }
   }
 
-  // The song hands back to the peaceful base loop. The layers snap
-  // straight to stage 1 — never back to the Interdimensional stage,
-  // whatever was being devoured — while the overall gain fades in
-  // slowly underneath the song's last sparkles, so the return is
-  // gentle and the minor layers cannot bleed back in.
+  // The song hands back to the peaceful base loop, once the board
+  // has reset. The layers snap straight to stage 1 — never back
+  // to the Interdimensional stage, whatever was being devoured —
+  // the gain reconnects, and the loop fades in gently from there.
   function restoreMusicAfterRebirth() {
+    musicHeldForRebirth = false;
     if (!musicStarted || !musicGain) return;
     var now = audioCtx.currentTime;
     musicStage = 1;
     applyMusicStage(1, true);
-    holdGain(musicGain.gain, now);
+    musicGain.gain.cancelScheduledValues(now);
+    musicGain.gain.setValueAtTime(0.0001, now);
+    if (!musicConnected) {
+      musicGain.connect(masterGain);
+      musicConnected = true;
+    }
     musicGain.gain.setTargetAtTime(0.9, now, 1.2);
+    musicNextTime = now + 0.08;
+    scheduleMusic();
   }
 
   // The two black holes have smashed: the background music gives
@@ -1065,15 +1089,15 @@
     }
   }
 
-  // The stars are fading to blank: the peaceful base loop fades
-  // back in underneath the song's last sparkles and pads.
+  // The stars are fading to blank. The background loop stays off
+  // through the fade too — the rebirth song's last sparkles and
+  // pads play alone, and the loop only returns on the reset board.
   function rebirthFade() {
-    if (!rebirth) return;
-    restoreMusicAfterRebirth();
+    // Deliberately nothing: see endRebirthSong.
   }
 
   // The universe has started over. The song's last pad tails ring
-  // out on their own; just make sure the loop is back.
+  // out on their own, and the calm base loop comes back now.
   function endRebirthSong() {
     if (!rebirth) return;
     rebirth = null;
@@ -1622,16 +1646,95 @@
     return starStageLabel(body.mass);
   }
 
+  // ---- Upgrade flash -----------------------------------------------------
+  // When a body upgrades to a higher state — a planet reaching a new
+  // life or galactic age or cooling into water, a star reaching its
+  // next stage, two bodies merging into a bigger one, a black hole
+  // being born — its little ? details fade in over it as plain text,
+  // show for about two seconds, then fade out. Just the text: no
+  // timer, and no circle or pill around it. A body whose ? info is
+  // already showing permanently does not get the flash on top of it.
+  var upgradeFlashes = []; // { body, text, age }
+  var UPGRADE_FLASH_IN = 0.35;   // seconds fading in
+  var UPGRADE_FLASH_HOLD = 2.0;  // fully shown until this age
+  var UPGRADE_FLASH_TIME = 2.7;  // then faded out by here
+
+  function showUpgradeFlash(body, keepExisting) {
+    if (!body || body.showInfo) return;
+    for (var i = 0; i < upgradeFlashes.length; i++) {
+      if (upgradeFlashes[i].body === body) {
+        if (keepExisting) return;
+        upgradeFlashes.splice(i, 1);
+        break;
+      }
+    }
+    upgradeFlashes.push({
+      body: body,
+      text: currentStateLabel(body),
+      age: 0
+    });
+  }
+
+  function updateUpgradeFlashes(dt) {
+    for (var i = upgradeFlashes.length - 1; i >= 0; i--) {
+      var flash = upgradeFlashes[i];
+      flash.age += dt;
+      if (flash.age >= UPGRADE_FLASH_TIME || !bodyExists(flash.body)) {
+        upgradeFlashes.splice(i, 1);
+      }
+    }
+  }
+
+  // How high a body's current state ranks, so a label change can be
+  // told apart as an upgrade (flash it) from a fall or a sideways
+  // change like going to war (no flash). Only compared within the
+  // same body over time; merges and births flash explicitly.
+  function upgradeRank(body) {
+    if (body.isBlackHole) return body.inhabited ? 60 : 50;
+    if (body.isGasGiant) return 40;
+    if (body.isPlanet) {
+      if (body.lifeAge >= 1) return 30 + body.lifeAge;
+      if (body.stage === "life") return 24;
+      if (body.stage === "water") return 23;
+      if (body.stage === "hot") return 22;
+      if (body.stage === "moon") return 21;
+      return 20; // frozen
+    }
+    if (body.protostarAge !== null && body.protostarAge !== undefined) {
+      return 10;
+    }
+    var label = starStageLabel(body.mass);
+    var stages = ["Red dwarf", "Orange dwarf", "Yellow dwarf",
+      "Yellow-white star", "White star", "Blue-white star",
+      "Blue star", "Blue giant", "Red supergiant"];
+    return 11 + Math.max(0, stages.indexOf(label));
+  }
+
   // Keep each body's state label and the moment it entered that state
   // up to date, so the info timer resets whenever the state changes.
+  // A change to a higher state also flashes the new details over it.
   function updateBodyStates() {
     var bodies = allBodies();
     for (var i = 0; i < bodies.length; i++) {
-      var label = currentStateLabel(bodies[i]);
-      if (bodies[i].stateLabel !== label) {
-        bodies[i].stateLabel = label;
-        bodies[i].stateSince = simTime;
+      var body = bodies[i];
+      var label = currentStateLabel(body);
+      var rank = upgradeRank(body);
+      if (body.upgradeRank === undefined || body.upgradeRank === null) {
+        // First sight of this body: remember where it starts, so
+        // being placed or born never counts as an upgrade.
+        body.upgradeRank = rank;
+        if (body.stateLabel !== label) {
+          body.stateLabel = label;
+          body.stateSince = simTime;
+        }
+        continue;
       }
+      if (body.stateLabel !== label) {
+        if (rank > body.upgradeRank) showUpgradeFlash(body);
+        body.stateLabel = label;
+        body.stateSince = simTime;
+      }
+      body.upgradeRank = rank;
     }
   }
 
@@ -1869,12 +1972,18 @@
   // Nothing pauses: the simulation keeps running and the menu follows it.
   var selected = null; // the body whose menu is open, else null
   var cameraTarget = null; // body locked on: kept centered and followed
-  // Orbit placement: tapping the orbit icon arms this body, and the
-  // next drag of it shows a glowing ring around whichever larger
-  // body it would orbit if let go there. Letting go locks that orbit
-  // (at whatever distance it was dragged to) or leaves it free if no
-  // larger body is nearby, and the ring disappears either way.
+  // Orbit placement: tapping the orbit icon snaps the body into
+  // orbit around the closest body and arms placement, and simply
+  // grabbing and holding a body in the same spot for a moment
+  // arms placement too, no menu needed. Either way the next drag
+  // of it shows a glowing ring around whichever body it would
+  // orbit if let go there — the player can put it on whatever
+  // they want. Letting go locks that orbit (at whatever distance
+  // it was dragged to) or leaves it free if no valid body is
+  // nearby, and the ring disappears either way. A black hole
+  // never orbits, so placement never arms for one.
   var orbitPlacementBody = null;
+  var HOLD_PLACEMENT_TIME = 650; // ms holding still to arm placement
 
   function bodyExists(body) {
     return !!body && (stars.indexOf(body) !== -1 ||
@@ -1908,6 +2017,20 @@
     return isStar(body) && isStar(target);
   }
 
+  // Black holes never orbit anything — not a star, not a planet,
+  // not another black hole. They are the top of the hierarchy:
+  // other bodies orbit them, and when there is more than one they
+  // slowly float toward each other instead (see
+  // driftBlackHolesTogether). Every way of attaching a body to an
+  // orbit or a trip back checks this, so no menu tap, hold,
+  // natural capture, merge, swallow, transfer, or transformation
+  // can sneak a black hole into orbit either.
+  function canOrbit(body, target) {
+    return !!body && !!target && body !== target &&
+           !body.isBlackHole && !starOrbitingStar(body, target) &&
+           !wouldCycle(body, target);
+  }
+
   // Orbit prioritization: a body prioritizes orbiting a larger mass over
   // a merely closer one, following the local hierarchy moon -> planet ->
   // star -> giant star / black hole. Mass counts for more than distance,
@@ -1936,27 +2059,25 @@
     return score;
   }
 
-  function bestOrbitTarget(body) {
-    // A black hole counts as a larger mass to orbit, just like a big star.
-    // A planet is a tenth of a star, so almost anything is larger than it —
-    // including a larger planet, so a smaller planet can orbit one when it
-    // is the parent it prioritizes.
+  // The closest celestial body this body could orbit, for the tap
+  // menu's orbit button: tapping orbit snaps it into orbit around
+  // this body, and dragging it from there can move it onto a
+  // different one. The player's choice wins over the natural
+  // hierarchy, so any body it may orbit counts, larger or smaller
+  // — except a star never orbits another star, a black hole never
+  // orbits anything, and never a body that already circles this
+  // one, directly or through a chain: the two would chase each
+  // other around a loop and spin up without end.
+  function closestOrbitTarget(body) {
+    if (!body || body.isBlackHole) return null;
     var bodies = stars.concat(planets, blackHoles);
-    var best = null, bestScore = -1;
+    var best = null, bestDist = Infinity;
     for (var i = 0; i < bodies.length; i++) {
       var other = bodies[i];
-      if (other === body || gravityMass(other) <= gravityMass(body)) continue;
-      // A star never orbits another star, so the tap menu never offers
-      // one as a target (and its orbit icon stays dim when a bigger
-      // star is the only larger mass around). A black hole still counts.
-      if (starOrbitingStar(body, other)) continue;
-      // Never orbit a body that already circles this one, directly or
-      // through a chain (a moon that outgrew its planet): the two
-      // would chase each other around a loop and spin up without end.
-      if (chainReaches(other, body)) continue;
+      if (!canOrbit(body, other)) continue;
       var dx = other.x - body.x, dy = other.y - body.y;
-      var score = orbitPriority(body, other, Math.sqrt(dx * dx + dy * dy));
-      if (score > bestScore) { bestScore = score; best = other; }
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < bestDist) { bestDist = dist; best = other; }
     }
     return best;
   }
@@ -2024,15 +2145,26 @@
 
     var orbiting = !!(selected.orbitTarget || selected.returnTarget);
     var placing = orbitPlacementBody === selected;
-    orbitBtn.disabled = !placing && !orbiting && !bestOrbitTarget(selected);
-    orbitBtn.classList.toggle("active", orbiting || placing);
+    // A black hole never orbits anything, so its orbit icon stays
+    // dim. Otherwise tapping orbit while orbiting turns the orbit
+    // off, and tapping it while free snaps the body into orbit
+    // around the closest body it can orbit (dim only when there
+    // is no such body at all).
+    orbitBtn.disabled = selected.isBlackHole ||
+      (!placing && !orbiting && !closestOrbitTarget(selected));
+    orbitBtn.classList.toggle("active",
+                              !selected.isBlackHole && (orbiting || placing));
     orbitBtn.setAttribute("aria-pressed",
                           orbiting || placing ? "true" : "false");
-    var orbitLabel = placing
-      ? "Cancel orbit placement"
+    var orbitLabel = selected.isBlackHole
+      ? "Black holes never orbit anything"
       : orbiting
-        ? "Place its orbit again: drag it around a larger body, or away to leave it free"
-        : "Place its orbit: drag it around a larger body";
+        ? "Turn its orbit off"
+        : placing
+          ? "Cancel orbit placement"
+          : closestOrbitTarget(selected)
+            ? "Snap into orbit around the closest body, then drag it to move it to a different one"
+            : "No body it can orbit";
     orbitBtn.setAttribute("aria-label", orbitLabel);
     orbitBtn.title = orbitLabel;
     lockBtn.classList.toggle("active", selected.locked);
@@ -2062,22 +2194,61 @@
   }
 
   orbitBtn.addEventListener("click", function () {
-    if (!selected) return;
-    playSound("menu");
-    // Tapping orbit enters placement: the menu stays open and the
-    // body keeps doing whatever it was doing until it is dragged.
-    // While it is dragged, a glowing ring shows around whichever
-    // larger body it would orbit if let go there, at the distance
-    // it would orbit; moving it near a different body moves the
-    // ring to that body, so the parent is picked visually. Letting
-    // go hides the ring and locks the orbit at that distance — any
-    // distance, the size-decides-zone rule is only for natural
-    // capture — or leaves the body free if no larger body is
-    // nearby. Tapping orbit again before dragging cancels.
+    if (!selected || selected.isBlackHole) return;
+    // Tapping orbit while the body is orbiting turns its orbit
+    // off, whatever its lock state — no locking it first just to
+    // un-orbit it. It keeps the velocity it was circling with, so
+    // it floats on instead of dropping straight into its old
+    // parent, and a grace period keeps natural capture from
+    // instantly grabbing it again. An empire moon stays exempt
+    // from being drawn back to its capital.
+    if (selected.orbitTarget || selected.returnTarget) {
+      playSound("menu");
+      selected.orbitTarget = null;
+      selected.returnTarget = null;
+      selected.zoneOrbit = false;
+      selected.empirePull = false;
+      if (selected.isPlanet && selected.colony &&
+          selected.colony.age >= 8 &&
+          selected !== selected.colony.capital) {
+        selected.empireExempt = true;
+      }
+      selected.orbitCooldown = Math.max(selected.orbitCooldown || 0, 8);
+      if (orbitPlacementBody === selected) orbitPlacementBody = null;
+      updateMenu();
+      return;
+    }
+    // Placement already armed (by holding the body) and not
+    // orbiting: tapping orbit cancels the placement.
     if (orbitPlacementBody === selected) {
+      playSound("menu");
       orbitPlacementBody = null;
-    } else {
+      updateMenu();
+      return;
+    }
+    // Tapping orbit while free snaps the body into orbit around
+    // the closest celestial body it can orbit, right where it is,
+    // and leaves placement armed so dragging it from there shows
+    // the ring around whichever body it would orbit instead and
+    // letting go moves it onto that one (or leaves it free if
+    // dragged away from everything). The menu stays open; tapping
+    // orbit again turns the orbit off, and tapping the body or
+    // closing the menu keeps the snapped orbit as it is.
+    var target = closestOrbitTarget(selected);
+    if (!target) return;
+    var dx = selected.x - target.x, dy = selected.y - target.y;
+    var dist = Math.sqrt(dx * dx + dy * dy);
+    if (setOrbit(selected, target, dist)) {
+      playSound("orbit");
       orbitPlacementBody = selected;
+      if (selected.isPlanet && selected.colony &&
+          selected.colony.age >= 8 &&
+          selected !== selected.colony.capital) {
+        selected.empirePull = false;
+        selected.empireExempt = target !== selected.colony.capital;
+      }
+    } else {
+      playSound("menu");
     }
     updateMenu();
   });
@@ -2182,23 +2353,24 @@
     return best;
   }
 
-  // Which larger body an orbit-placement drag would orbit if let go
-  // right here: the nearest valid larger body nearby, so dragging
-  // the body close to a different one visibly moves the ring to it.
-  // Valid means the same rules as any orbit: larger than the body, a
-  // star never orbits another star, and never a body that already
-  // circles this one. Nearby reaches farther around a star or black
-  // hole than around a planet, and far enough to place a large
-  // planet out in a big star's cold ring. No valid body nearby means
-  // no ring, and letting go there leaves the body free.
+  // Which body an orbit-placement drag would orbit if let go right
+  // here: the nearest body nearby that it may orbit, so dragging
+  // the body close to a different one visibly moves the ring to
+  // it — the player can put it on whatever they want, larger or
+  // smaller. The only refusals are the standing ones: a black
+  // hole never orbits anything, a star never orbits another star,
+  // and never a body that already circles this one. Nearby
+  // reaches farther around a star or black hole than around a
+  // planet, and far enough to place a large planet out in a big
+  // star's cold ring. No valid body nearby means no ring, and
+  // letting go there leaves the body free.
   function orbitPlacementCandidate(body) {
+    if (!body || body.isBlackHole) return null;
     var bodies = stars.concat(planets, blackHoles);
     var best = null, bestDist = Infinity;
     for (var i = 0; i < bodies.length; i++) {
       var other = bodies[i];
-      if (other === body || gravityMass(other) <= gravityMass(body)) continue;
-      if (starOrbitingStar(body, other)) continue;
-      if (chainReaches(other, body)) continue;
+      if (!canOrbit(body, other)) continue;
       var dx = body.x - other.x, dy = body.y - other.y;
       var dist = Math.sqrt(dx * dx + dy * dy);
       // Nearby is a real limit, not the whole screen: dragging the
@@ -2281,6 +2453,13 @@
     return list;
   }
 
+  function clearHoldTimer(grabObj) {
+    if (grabObj && grabObj.holdTimer) {
+      window.clearTimeout(grabObj.holdTimer);
+      grabObj.holdTimer = null;
+    }
+  }
+
   function startPinch() {
     var pts = canvasPointerList();
     if (pts.length !== 2) return;
@@ -2294,6 +2473,7 @@
       anchorX: screenToWorldX(midX), // world spot under the pinch point
       anchorY: screenToWorldY(midY)
     };
+    clearHoldTimer(grab);
     if (grab && grab.body && grab.body === orbitPlacementBody) {
       restoreOrbitSnapshot(grab.body, grab.placementSnapshot);
       orbitPlacementBody = null;
@@ -2318,7 +2498,7 @@
     try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
     var count = canvasPointerList().length;
     if (count === 2) { startPinch(); return; }
-    if (count > 2) { grab = null; return; }
+    if (count > 2) { clearHoldTimer(grab); grab = null; return; }
     var wx = screenToWorldX(e.clientX), wy = screenToWorldY(e.clientY);
     // During the quasar event nothing can be grabbed, dragged, or
     // menued — not the quasar, and not anything being sucked into it,
@@ -2339,12 +2519,44 @@
       // way it was dragged around its new parent.
       placementSnapshot: body && body === orbitPlacementBody
         ? orbitSnapshot(body) : null,
+      holdTimer: null,      // holding still arms orbit placement
+      holdPlacement: false, // this grab armed it by holding
       lastX: e.clientX,
       lastY: e.clientY,
       lastTime: e.timeStamp || 0,
       velX: 0,
       velY: 0
     };
+    // Grabbing and holding a body in the same spot for a moment
+    // naturally turns on orbit placement, so it can be put on
+    // whatever the player wants without opening the menu and
+    // tapping orbit: keep holding and drag it to its new parent,
+    // or let go and placement stays armed for the next drag. A
+    // plain tap still opens the menu, dragging right away still
+    // just moves the body, and a black hole never orbits, so
+    // holding one arms nothing.
+    if (body && !body.isBlackHole && orbitPlacementBody !== body) {
+      var thisGrab = grab;
+      thisGrab.holdTimer = window.setTimeout(function () {
+        thisGrab.holdTimer = null;
+        if (grab !== thisGrab || grab.body !== body || grab.moved ||
+            pinch || quasar || !bodyExists(body) || body.isBlackHole) {
+          return;
+        }
+        orbitPlacementBody = body;
+        thisGrab.holdPlacement = true;
+        thisGrab.placementSnapshot = orbitSnapshot(body);
+        // The body may have drifted or circled while held; grab
+        // it where it is now so dragging from here does not make
+        // it jump to the finger.
+        thisGrab.offsetX = body.x - screenToWorldX(thisGrab.startX);
+        thisGrab.offsetY = body.y - screenToWorldY(thisGrab.startY);
+        thisGrab.startBodyX = body.x;
+        thisGrab.startBodyY = body.y;
+        playSound("menu"); // a soft blip: placement is on
+        if (selected === body) updateMenu();
+      }, HOLD_PLACEMENT_TIME);
+    }
   });
 
   canvas.addEventListener("pointermove", function (e) {
@@ -2358,6 +2570,7 @@
     if (!grab.moved &&
         (Math.abs(e.clientX - grab.startX) > 8 || Math.abs(e.clientY - grab.startY) > 8)) {
       grab.moved = true;
+      clearHoldTimer(grab); // dragging right away is just a drag
       // Dragging some other body abandons a placement that was armed.
       if (orbitPlacementBody && grab.body !== orbitPlacementBody) {
         orbitPlacementBody = null;
@@ -2408,13 +2621,15 @@
     var wasDrag = grab.moved;
     var snapshot = grab.placementSnapshot;
     var dragVelX = grab.velX, dragVelY = grab.velY;
+    var holdPlacement = grab.holdPlacement;
+    clearHoldTimer(grab);
     grab = null;
     if (body && body === orbitPlacementBody) {
       if (wasDrag && tapped) {
         // Letting go ends placement: the ring disappears and the
         // orbit locks around the body it was showing, at the
         // distance it was dragged to, circling the way it was
-        // dragged. With no larger body nearby there was no ring,
+        // dragged. With no valid body nearby there was no ring,
         // and the body is simply left free where it was let go.
         var candidate = orbitPlacementCandidate(body);
         orbitPlacementBody = null;
@@ -2459,6 +2674,14 @@
         if (selected === body) updateMenu();
         return;
       }
+      if (holdPlacement) {
+        // Held still to arm placement, then let go without
+        // dragging: placement stays armed for the next drag of
+        // this body, and the menu does not pop open. Tapping the
+        // body then cancels it, as with any armed placement.
+        if (selected === body) updateMenu();
+        return;
+      }
       // A plain tap on it instead of a drag cancels placement.
       orbitPlacementBody = null;
     } else if (orbitPlacementBody && (wasTap || wasDrag)) {
@@ -2479,7 +2702,11 @@
     if (pinch) {
       // Lifting a pinch finger ends the pinch; the finger still down
       // does not become a drag or a tap.
-      if (pinch.ids.indexOf(e.pointerId) !== -1) { pinch = null; grab = null; }
+      if (pinch.ids.indexOf(e.pointerId) !== -1) {
+        pinch = null;
+        clearHoldTimer(grab);
+        grab = null;
+      }
       return;
     }
     endGrab(e, tapped);
@@ -2543,6 +2770,7 @@
 
   function startAgePulse(body) {
     if (!body) return;
+    showUpgradeFlash(body); // its new age, as plain text over it
     var color = body.colony ? body.colony.color
       : LIFE_AGE_LAND[clampValue(body.lifeAge || 1, 1, 11)] ||
         [255, 255, 255];
@@ -2689,7 +2917,10 @@
     effect.supernova = true; // the blinding flash on top of the cloud
     effects.push(effect);
     playSound("supernova");
-    if (blackHole) playSound("blackHole", 0.5);
+    if (blackHole) {
+      playSound("blackHole", 0.5);
+      showUpgradeFlash(blackHole); // a black hole is born
+    }
     return effect;
   }
 
@@ -2805,6 +3036,7 @@
       var blackHole = makeBlackHole(found.x, found.y, BLACK_HOLE_MASS);
       blackHoles.push(blackHole);
       playSound("blackHole");
+      showUpgradeFlash(blackHole); // a black hole is born
       // A little flash where the five clouds collapsed together.
       startBurst(found.x, found.y, 90, [168, 96, 255]);
       for (var i = 0; i < found.group.length; i++) {
@@ -2971,7 +3203,7 @@
         for (var n = 0; n < survivors.length; n++) {
           if (survivors[n].orbitTarget === effect) {
             if (effect.blackHole && blackHoles.indexOf(effect.blackHole) !== -1 &&
-                !wouldCycle(survivors[n], effect.blackHole)) {
+                canOrbit(survivors[n], effect.blackHole)) {
               survivors[n].orbitTarget = effect.blackHole;
               survivors[n].orbitDist = survivors[n].frozen
                 ? Math.max(Math.sqrt(
@@ -2994,7 +3226,7 @@
           }
           if (survivors[n].returnTarget === effect) {
             if (effect.blackHole && blackHoles.indexOf(effect.blackHole) !== -1 &&
-                !wouldCycle(survivors[n], effect.blackHole)) {
+                canOrbit(survivors[n], effect.blackHole)) {
               survivors[n].returnTarget = effect.blackHole;
             } else {
               survivors[n].returnTarget = null;
@@ -3284,6 +3516,7 @@
     nextColonyId = 1;
     bursts = [];
     agePulses = [];
+    upgradeFlashes = [];
     selected = null;
     menu.hidden = true;
     grab = null;
@@ -3555,11 +3788,10 @@
   }
 
   function setOrbit(body, target, keepDist) {
-    if (wouldCycle(body, target)) return false;
-    // A star never settles into orbit around another star, however the
-    // orbit was started; gravity keeps pulling the two together until
-    // they merge instead.
-    if (starOrbitingStar(body, target)) return false;
+    // A black hole never orbits anything and a star never settles
+    // into orbit around another star, however the orbit was
+    // started; and no orbit may close a parent loop.
+    if (!canOrbit(body, target)) return false;
     var dx = body.x - target.x, dy = body.y - target.y;
     var dist = keepDist || Math.sqrt(dx * dx + dy * dy);
     dist = Math.max(dist, safeOrbitDist(body, target));
@@ -3596,7 +3828,7 @@
       var body = bodies[i];
       if (body === oldBody) continue;
       if (body.orbitTarget === oldBody) {
-        if (wouldCycle(body, newBody) || starOrbitingStar(body, newBody)) {
+        if (!canOrbit(body, newBody)) {
           body.orbitTarget = null;
           body.orbitCooldown = Math.max(body.orbitCooldown || 0, 4);
           dampReleaseVelocity(body);
@@ -3635,7 +3867,7 @@
         }
       }
       if (body.returnTarget === oldBody) {
-        if (wouldCycle(body, newBody) || starOrbitingStar(body, newBody)) {
+        if (!canOrbit(body, newBody)) {
           body.returnTarget = null;
           body.orbitCooldown = Math.max(body.orbitCooldown || 0, 4);
           dampReleaseVelocity(body);
@@ -3664,8 +3896,7 @@
       body.orbitTarget = null;
       // Never drift back toward a body that already circles this one,
       // and a star never drifts back to settle around another star.
-      body.returnTarget = (wouldCycle(body, returnTarget) ||
-                           starOrbitingStar(body, returnTarget))
+      body.returnTarget = !canOrbit(body, returnTarget)
         ? null : returnTarget;
       if (!body.returnTarget) {
         body.orbitCooldown = Math.max(body.orbitCooldown || 0, 4);
@@ -3710,8 +3941,7 @@
           isAlive(parent.returnTarget) &&
           !chainReaches(parent.returnTarget, a) &&
           !chainReaches(parent.returnTarget, b) &&
-          !wouldCycle(combined, parent.returnTarget) &&
-          !starOrbitingStar(combined, parent.returnTarget)) {
+          canOrbit(combined, parent.returnTarget)) {
         combined.returnTarget = parent.returnTarget;
         combined.returnDist = parent.returnDist;
         combined.returnDir = parent.returnDir;
@@ -4044,6 +4274,7 @@
       host.orbitCooldown = Math.max(host.orbitCooldown, 2);
     }
     if (heatHost) turnPlanetHot(host);
+    showUpgradeFlash(host, true); // its ring just grew
     transferOrbiters(victim, host);
     if (cameraTarget === victim) cameraTarget = host;
     if (victim.showInfo) host.showInfo = true;
@@ -4367,24 +4598,11 @@
     hole.showInfo = capital.showInfo;
     hole.stateLabel = "Interdimensional Age";
     hole.stateSince = simTime;
-    // It keeps circling whatever the capital circled, unless that
-    // would close a loop through one of its own moons.
-    if (capital.orbitTarget && !wouldCycle(hole, capital.orbitTarget) &&
-        !chainReaches(capital.orbitTarget, capital)) {
-      hole.orbitTarget = capital.orbitTarget;
-      hole.orbitDist = Math.max(capital.orbitDist,
-                                safeOrbitDist(hole, hole.orbitTarget));
-      hole.orbitAngle = capital.orbitAngle;
-      hole.orbitDir = capital.orbitDir;
-      clearZoneOrbit(hole, hole.orbitTarget);
-    } else if (capital.returnTarget &&
-               !wouldCycle(hole, capital.returnTarget) &&
-               !chainReaches(capital.returnTarget, capital)) {
-      hole.returnTarget = capital.returnTarget;
-      hole.returnDist = capital.returnDist;
-      hole.returnDir = capital.returnDir;
-      hole.returnAge = capital.returnAge;
-    }
+    // A black hole never orbits anything, so it does not keep
+    // circling whatever the capital circled: it floats free from
+    // here with the capital's velocity, its moons still orbiting
+    // it, and if another black hole is on the board the two will
+    // slowly float toward each other.
     planets.splice(planets.indexOf(capital), 1);
     blackHoles.push(hole);
     colony.capital = hole;
@@ -4400,7 +4618,7 @@
     }
     if (cameraTarget === capital) cameraTarget = hole;
     if (selected === capital) selected = hole;
-    if (orbitPlacementBody === capital) orbitPlacementBody = hole;
+    if (orbitPlacementBody === capital) orbitPlacementBody = null;
     if (grab && grab.body === capital) grab.body = hole;
     startBurst(hole.x, hole.y, 54, colony.color);
     playSound("blackHole");
@@ -4907,7 +5125,74 @@
                         effect.blackHole || effect);
           break;
         }
+        showUpgradeFlash(star); // aged one size step higher
       }
+    }
+  }
+
+  // Safety net for the standing rule: a black hole never orbits
+  // anything. Every attachment path already refuses it, but if a
+  // black hole somehow ends up with an orbit or a trip back, it
+  // is let go here before anything moves, keeping half its
+  // circling velocity so it floats on instead of lurching.
+  function releaseBlackHoleOrbits() {
+    for (var i = 0; i < blackHoles.length; i++) {
+      var bh = blackHoles[i];
+      if (bh.orbitTarget || bh.returnTarget) {
+        bh.orbitTarget = null;
+        bh.returnTarget = null;
+        bh.zoneOrbit = false;
+        dampReleaseVelocity(bh);
+      }
+      if (orbitPlacementBody === bh) orbitPlacementBody = null;
+    }
+  }
+
+  // When there is more than one black hole on the board, they
+  // slowly, naturally float toward each other — toward the
+  // middle of the others, so three or more all gather in — until
+  // they smash and become a quasar. The drift is applied after
+  // gravity and steers the velocity itself, so shields, negative
+  // gravity, and other pulls cannot hold them apart: a black hole
+  // inside an empire's shield still drifts out toward its fellow,
+  // and one outside still drifts in. It is a slow float, faster
+  // only when they start far apart so they still eventually meet.
+  // A locked black hole stays put and the others come to it; a
+  // frozen one neither moves nor draws the others in, so freezing
+  // one still keeps two black holes safely apart; and one being
+  // held and dragged is left to the player's hand, with the
+  // others not chasing it until it is let go.
+  function driftBlackHolesTogether(dt, held) {
+    var eligible = [], i, j;
+    for (i = 0; i < blackHoles.length; i++) {
+      if (!blackHoles[i].frozen && blackHoles[i] !== held) {
+        eligible.push(blackHoles[i]);
+      }
+    }
+    if (eligible.length < 2) return;
+    var blend = 1 - Math.exp(-dt * 2.2); // ease into the float
+    for (i = 0; i < eligible.length; i++) {
+      var bh = eligible[i];
+      if (bh.locked) continue; // stays put; the others come to it
+      var cx = 0, cy = 0, weight = 0;
+      for (j = 0; j < eligible.length; j++) {
+        if (eligible[j] === bh) continue;
+        var w = Math.sqrt(Math.max(eligible[j].mass, 1));
+        cx += eligible[j].x * w;
+        cy += eligible[j].y * w;
+        weight += w;
+      }
+      if (!weight) continue;
+      cx /= weight;
+      cy /= weight;
+      var dx = cx - bh.x, dy = cy - bh.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 0.01) continue;
+      var speed = clampValue(6 + dist * 0.02, 8, 20); // px/s, slow
+      var wantVx = dx / dist * speed;
+      var wantVy = dy / dist * speed;
+      bh.vx += (wantVx - bh.vx) * blend;
+      bh.vy += (wantVy - bh.vy) * blend;
     }
   }
 
@@ -4926,6 +5211,7 @@
     // ages, merges, orbits, or is born — everything just falls in,
     // then the point explodes and fades back to blank space.
     if (quasar) { updateQuasar(dt); return; }
+    releaseBlackHoleOrbits(); // black holes never orbit anything
     ageStars(dt);
 
     // Baby protostars settle into red dwarfs over a couple of seconds,
@@ -5227,6 +5513,11 @@
       // slingshots off the screen.
       capVelocity(a, freeSpeedCap(a));
     }
+
+    // More than one black hole on the board: they slowly float
+    // toward each other, steering after gravity so no shield or
+    // other pull can hold them apart, then move with the rest.
+    driftBlackHolesTogether(dt, held);
 
     for (i = 0; i < bodies.length; i++) {
       a = bodies[i];
@@ -5555,6 +5846,7 @@
         if (dx * dx + dy * dy <= swallowDist * swallowDist) {
           bh.mass += a.mass;
           bh.swallowPulseAge = 0; // brief flare as it feeds
+          showUpgradeFlash(bh, true); // it just grew
           transferOrbiters(a, bh);
           if (selected === a) closeMenu();
           if (grab && grab.body === a) grab.body = null;
@@ -5570,6 +5862,7 @@
         if (dx * dx + dy * dy <= planetSwallowDist * planetSwallowDist) {
           bh.mass += starMassValue(a); // a planet body is only a fraction of a star
           bh.swallowPulseAge = 0;
+          showUpgradeFlash(bh, true); // it just grew
           transferOrbiters(a, bh);
           if (selected === a) closeMenu();
           if (grab && grab.body === a) grab.body = null;
@@ -5790,6 +6083,7 @@
             transferOrbiters(a, combinedPlanet);
             transferOrbiters(b, combinedPlanet);
             combinedPlanet.showInfo = !!(a.showInfo || b.showInfo);
+            showUpgradeFlash(combinedPlanet); // merged into a bigger body
             if (cameraTarget === a || cameraTarget === b) cameraTarget = combinedPlanet;
             if (selected === a || selected === b) selected = combinedPlanet;
             if (orbitPlacementBody === a || orbitPlacementBody === b) {
@@ -5867,6 +6161,7 @@
               combined.orbitCooldown = 2;
               if (anchor) combined.locked = true;
               combined.showInfo = !!(a.showInfo || b.showInfo);
+              showUpgradeFlash(combined); // merged into a bigger star
               if (cameraTarget === a || cameraTarget === b) cameraTarget = combined;
               if (selected === a || selected === b) selected = combined;
               if (orbitPlacementBody === a || orbitPlacementBody === b) {
@@ -6819,24 +7114,44 @@
     }
   }
 
-  // The orbit-placement ring: while an armed body is being dragged,
-  // a glowing ring around whichever larger body it would orbit if
-  // let go there, at the distance it would orbit, with a bright
-  // point on the ring where it would sit. Moving the drag near a
-  // different body moves the ring to that body; no larger body
-  // nearby means no ring at all. It disappears the moment the body
-  // is let go, whether the orbit locks or the body is left free.
+  // The orbit-placement ring: while an armed body is being
+  // dragged — or held still after holding armed it — a glowing
+  // ring around whichever body it would orbit if let go there, at
+  // the distance it would orbit, with a bright point on the ring
+  // where it would sit. Moving the drag near a different body
+  // moves the ring to that body. With no valid body nearby, and
+  // while placement is armed but the body is not being dragged,
+  // a dashed ring around the body itself shows placement is on
+  // and it is ready to be dragged onto whatever the player
+  // wants. It disappears the moment the placement ends, whether
+  // the orbit locks or the body is left free.
   function drawOrbitPlacementRing(t) {
-    if (!orbitPlacementBody || !grab || !grab.moved ||
-        grab.body !== orbitPlacementBody) return;
-    var candidate = orbitPlacementCandidate(orbitPlacementBody);
-    if (!candidate) return;
-    var target = candidate.target;
-    var angle = Math.atan2(orbitPlacementBody.y - target.y,
-                           orbitPlacementBody.x - target.x);
+    var body = orbitPlacementBody;
+    if (!body || body.isBlackHole || !bodyExists(body)) return;
+    var dragging = grab && grab.body === body &&
+                   (grab.moved || grab.holdPlacement);
+    var candidate = dragging ? orbitPlacementCandidate(body) : null;
     var pulse = 0.75 + 0.25 * Math.sin(t * 5);
     ctx.save();
     ctx.lineCap = "round";
+    if (!candidate) {
+      var bodyR = (body.isPlanet ? planetBodyRadius(body)
+                                 : coreRadius(body.displayMass));
+      var ringR = Math.max(bodyR + 14 / viewScale, 26 / viewScale);
+      ctx.beginPath();
+      ctx.arc(body.x, body.y, ringR, 0, Math.PI * 2);
+      ctx.setLineDash([6 / viewScale, 6 / viewScale]);
+      ctx.lineDashOffset = -t * 24 / viewScale;
+      ctx.strokeStyle = "rgba(255, 244, 214," + (0.8 * pulse) + ")";
+      ctx.lineWidth = 1.8 / viewScale;
+      ctx.shadowColor = "rgba(255, 232, 175, 0.9)";
+      ctx.shadowBlur = 10 / viewScale;
+      ctx.stroke();
+      ctx.restore();
+      return;
+    }
+    var target = candidate.target;
+    var angle = Math.atan2(body.y - target.y, body.x - target.x);
     // Soft outer glow, then the bright ring itself. Line widths are
     // divided by the zoom so the ring stays the same weight on
     // screen however far in or out the view is.
@@ -6877,7 +7192,8 @@
     var body = (grab && grab.body && grab.body.orbitTarget)
       ? grab.body : selected;
     if (!body || !body.orbitTarget || !bodyExists(body)) return;
-    if (body === orbitPlacementBody && grab && grab.moved &&
+    if (body === orbitPlacementBody && grab &&
+        (grab.moved || grab.holdPlacement) &&
         grab.body === body) return;
     var target = body.orbitTarget;
     if (!isAlive(target)) return;
@@ -6964,6 +7280,49 @@
     ctx.restore();
   }
 
+  // The upgrade flash: just the body's details as plain text over
+  // it, fading in, showing for about two seconds, then fading
+  // out. No timer and no circle or pill around the text — a soft
+  // shadow only, so the words stay readable over a bright body.
+  // Drawn in screen coordinates at the same small size as the ?
+  // info text, whatever the zoom, and skipped while that permanent
+  // info text is already showing over the body.
+  function drawUpgradeFlashes() {
+    if (!upgradeFlashes.length) return;
+    ctx.save();
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.font = "600 13px system-ui, -apple-system, 'Segoe UI', sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.shadowColor = "rgba(0, 0, 0, 0.9)";
+    ctx.shadowBlur = 5;
+    for (var i = 0; i < upgradeFlashes.length; i++) {
+      var flash = upgradeFlashes[i];
+      var body = flash.body;
+      if (body.showInfo || !bodyExists(body)) continue;
+      var alpha = flash.age < UPGRADE_FLASH_IN
+        ? flash.age / UPGRADE_FLASH_IN
+        : flash.age < UPGRADE_FLASH_HOLD ? 1
+        : 1 - (flash.age - UPGRADE_FLASH_HOLD) /
+              (UPGRADE_FLASH_TIME - UPGRADE_FLASH_HOLD);
+      if (alpha <= 0) continue;
+      var sx = worldToScreenX(body.x);
+      var sy = worldToScreenY(body.y);
+      if (sx < -140 || sx > W + 140 || sy < -80 || sy > H + 80) continue;
+      var w = ctx.measureText(flash.text).width;
+      var bodyR = (body.isBlackHole ? blackHoleRadius(body)
+                : body.isPlanet ? planetBodyRadius(body)
+                : coreRadius(body.displayMass)) * viewScale;
+      var clear = Math.max(bodyR, 10);
+      var cx = clampValue(sx, w / 2 + 4, W - w / 2 - 4);
+      var cy = sy - clear - 16;
+      if (cy < 12) cy = sy + clear + 16; // near the top: below instead
+      ctx.fillStyle = "rgba(255, 255, 255," + alpha + ")";
+      ctx.fillText(flash.text, cx, cy);
+    }
+    ctx.restore();
+  }
+
   var last = null;
   function frame(now) {
     requestAnimationFrame(frame);
@@ -6979,6 +7338,7 @@
     if (!quasar) updateEffects(dt);
     updateBursts(dt);
     updateAgePulses(dt);
+    updateUpgradeFlashes(dt);
     updateRebirthSong(); // keeps the quasar song's pulse scheduled
     followCamera(); // a locked-on body stays in the center
 
@@ -7017,6 +7377,7 @@
     drawLockedOrbitRing(t);
     drawOrbitPlacementRing(t);
     drawInfoLabels();
+    drawUpgradeFlashes();
 
     // Whatever is being dragged out of the inventory follows the finger,
     // at the world spot under it and sized by the zoom, like the body it
