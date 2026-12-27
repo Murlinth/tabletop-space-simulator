@@ -224,10 +224,45 @@
     line-height: 1;
   }
 
+  /* Small mute toggle in the top corner, quieter than the menu icons. */
+  #mute-toggle {
+    position: fixed;
+    top: calc(12px + env(safe-area-inset-top, 0px));
+    right: 12px;
+    z-index: 6;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  #mute-toggle svg {
+    width: 22px;
+    height: 22px;
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.55));
+    pointer-events: none;
+  }
+  #mute-toggle:active { background: rgba(255, 255, 255, 0.22); }
+  #mute-toggle:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+  #mute-toggle .icon-muted { display: none; }
+  #mute-toggle.muted { color: rgba(255, 255, 255, 0.65); }
+  #mute-toggle.muted .icon-sound { display: none; }
+  #mute-toggle.muted .icon-muted { display: block; }
+
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon enters orbit placement: drag the body and a glowing ring shows around whichever larger body it would orbit if let go there, and letting go locks that orbit or leaves it free if no larger body is nearby. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon enters orbit placement: drag the body and a glowing ring shows around whichever larger body it would orbit if let go there, and letting go locks that orbit or leaves it free if no larger body is nearby. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas, black holes, and quasars. Soft ethereal background music loops and grows more complex as life advances, turning minor and tense at the Interdimensional Age; a mute toggle in the top corner silences both the sound effects and the music."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -273,6 +308,19 @@
     </button>
   </div>
 
+  <button id="mute-toggle" type="button" aria-label="Mute sound and music" aria-pressed="false" title="Mute sound and music">
+    <svg class="icon-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"></path>
+      <path d="M15.5 9.5a4 4 0 0 1 0 5"></path>
+      <path d="M18 7a7.5 7.5 0 0 1 0 10"></path>
+    </svg>
+    <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"></path>
+      <path d="M16 9.5l5 5"></path>
+      <path d="M21 9.5l-5 5"></path>
+    </svg>
+  </button>
+
   <div id="inventory" role="toolbar" aria-label="Inventory">
     <div class="slot" id="star-slot" role="button" aria-label="Red dwarf star — drag into space to place" tabindex="0">
       <div class="star-dot"></div>
@@ -303,6 +351,7 @@
   var closeBtn = document.getElementById("menu-close");
   var lockOnBtn = document.getElementById("menu-lock-on");
   var infoBtn = document.getElementById("menu-info");
+  var muteBtn = document.getElementById("mute-toggle");
 
   var W = 0, H = 0, DPR = 1;
 
@@ -318,6 +367,468 @@
   }
   window.addEventListener("resize", resize);
   resize();
+
+  // ---- Sound effects and adaptive music ----------------------------------
+  // Nine sounds, synthesized in code so the page stays self-contained:
+  // placing a body, a menu tap, an orbit locking, a planet bump, a star
+  // merge, life beginning, a supernova, a black hole forming, and a
+  // quasar. The audio context is created and unlocked on the first tap
+  // or key press (browsers require a user gesture), everything runs
+  // through a compressor so overlapping sounds never stack harshly, and
+  // frequent sounds are throttled so rapid placements, bumps, and merges
+  // do not pile up. The toggle in the top corner mutes them all,
+  // including one already playing, and the background music too (see
+  // the music engine below playSound).
+  var audioCtx = null;
+  var masterGain = null;
+  var noiseBuffer = null;
+  var soundMuted = false;
+  var lastSoundAt = {};
+  var SOUND_GAP = { // minimum milliseconds between repeats of each sound
+    place: 90, menu: 70, orbit: 280, bump: 200, merge: 220,
+    life: 600, supernova: 800, blackHole: 800, quasar: 1000
+  };
+
+  function ensureAudio(fromGesture) {
+    if (!audioCtx) {
+      var AudioCtor = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtor) return false;
+      audioCtx = new AudioCtor();
+      masterGain = audioCtx.createGain();
+      masterGain.gain.value = soundMuted ? 0 : 0.9;
+      var compressor = audioCtx.createDynamicsCompressor();
+      compressor.threshold.value = -20;
+      compressor.knee.value = 24;
+      compressor.ratio.value = 12;
+      compressor.attack.value = 0.003;
+      compressor.release.value = 0.25;
+      masterGain.connect(compressor);
+      compressor.connect(audioCtx.destination);
+      // Two seconds of white noise, reused by every noise-based sound.
+      noiseBuffer = audioCtx.createBuffer(1, audioCtx.sampleRate * 2,
+                                          audioCtx.sampleRate);
+      var data = noiseBuffer.getChannelData(0);
+      for (var i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
+    }
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    // The music starts on the first real interaction, not when a
+    // simulation sound happens to create the context on its own.
+    if (fromGesture) startMusic();
+    return true;
+  }
+
+  // Unlock audio (and start the music) on the first interaction.
+  window.addEventListener("pointerdown", function () { ensureAudio(true); });
+  window.addEventListener("keydown", function () { ensureAudio(true); });
+
+  muteBtn.addEventListener("click", function () {
+    soundMuted = !soundMuted;
+    muteBtn.classList.toggle("muted", soundMuted);
+    muteBtn.setAttribute("aria-pressed", soundMuted ? "true" : "false");
+    var label = soundMuted ? "Unmute sound and music" : "Mute sound and music";
+    muteBtn.setAttribute("aria-label", label);
+    muteBtn.title = label;
+    if (ensureAudio(true)) {
+      var now = audioCtx.currentTime;
+      masterGain.gain.cancelScheduledValues(now);
+      masterGain.gain.setValueAtTime(masterGain.gain.value, now);
+      masterGain.gain.linearRampToValueAtTime(soundMuted ? 0 : 0.9,
+                                               now + 0.03);
+    }
+    // A soft blip confirms sound is back on.
+    if (!soundMuted) playSound("menu", 0.05);
+  });
+
+  // One tone gliding from freqFrom to freqTo, swelling in over attack
+  // seconds and decaying away over duration seconds.
+  function playTone(startAt, type, freqFrom, freqTo, duration, peak, attack) {
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freqFrom, startAt);
+    osc.frequency.exponentialRampToValueAtTime(Math.max(freqTo, 1),
+                                                startAt + duration);
+    gain.gain.setValueAtTime(0.0001, startAt);
+    gain.gain.linearRampToValueAtTime(peak, startAt + attack);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+    osc.connect(gain);
+    gain.connect(masterGain);
+    osc.start(startAt);
+    osc.stop(startAt + duration + 0.05);
+  }
+
+  // Filtered noise sweeping from freqFrom to freqTo: whooshes, thumps,
+  // and booms, depending on the filter and the envelope.
+  function playNoise(startAt, filterType, freqFrom, freqTo, q,
+                     duration, peak, attack) {
+    var source = audioCtx.createBufferSource();
+    source.buffer = noiseBuffer;
+    source.loop = true;
+    var filter = audioCtx.createBiquadFilter();
+    filter.type = filterType;
+    filter.Q.value = q;
+    filter.frequency.setValueAtTime(freqFrom, startAt);
+    filter.frequency.exponentialRampToValueAtTime(Math.max(freqTo, 1),
+                                                   startAt + duration);
+    var gain = audioCtx.createGain();
+    gain.gain.setValueAtTime(0.0001, startAt);
+    gain.gain.linearRampToValueAtTime(peak, startAt + attack);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+    source.connect(filter);
+    filter.connect(gain);
+    gain.connect(masterGain);
+    source.start(startAt);
+    source.stop(startAt + duration + 0.05);
+  }
+
+  function playSound(name, delay) {
+    if (soundMuted) return;
+    var nowMs = Date.now();
+    if (lastSoundAt[name] &&
+        nowMs - lastSoundAt[name] < SOUND_GAP[name]) return;
+    lastSoundAt[name] = nowMs;
+    if (!ensureAudio()) return;
+    var t = audioCtx.currentTime + 0.01 + (delay || 0);
+    if (name === "place") {
+      // Soft rising chime.
+      playTone(t, "sine", 587, 880, 0.45, 0.12, 0.015);
+      playTone(t, "sine", 1175, 1760, 0.35, 0.035, 0.015);
+    } else if (name === "menu") {
+      // Short blip.
+      playTone(t, "triangle", 920, 740, 0.09, 0.08, 0.008);
+    } else if (name === "orbit") {
+      // Two-note chime, a fifth apart.
+      playTone(t, "sine", 440, 440, 0.3, 0.1, 0.01);
+      playTone(t + 0.09, "sine", 659, 659, 0.4, 0.1, 0.01);
+      playTone(t + 0.09, "sine", 1319, 1319, 0.25, 0.03, 0.01);
+    } else if (name === "bump") {
+      // Low soft thump.
+      playTone(t, "sine", 145, 68, 0.24, 0.26, 0.008);
+      playNoise(t, "lowpass", 320, 140, 0.7, 0.14, 0.07, 0.005);
+    } else if (name === "merge") {
+      // Rising whoosh into a chime.
+      playNoise(t, "bandpass", 420, 2500, 1.6, 0.55, 0.07, 0.28);
+      playTone(t, "sine", 523, 1047, 0.55, 0.1, 0.06);
+      playTone(t, "sine", 1047, 2093, 0.45, 0.03, 0.06);
+    } else if (name === "life") {
+      // Three rising sparkle notes.
+      playTone(t, "sine", 784, 784, 0.5, 0.09, 0.01);
+      playTone(t + 0.11, "sine", 988, 988, 0.5, 0.09, 0.01);
+      playTone(t + 0.22, "sine", 1319, 1319, 0.65, 0.09, 0.01);
+      playTone(t + 0.22, "sine", 2637, 2637, 0.4, 0.025, 0.01);
+    } else if (name === "supernova") {
+      // Deep boom with a bright crack on top.
+      playTone(t, "sine", 112, 32, 1.5, 0.5, 0.01);
+      playNoise(t, "lowpass", 950, 110, 0.6, 1.3, 0.26, 0.008);
+      playNoise(t, "highpass", 2400, 3200, 0.7, 0.16, 0.05, 0.004);
+    } else if (name === "blackHole") {
+      // Deep descending hum.
+      playTone(t, "triangle", 220, 55, 1.7, 0.2, 0.18);
+      playTone(t, "sine", 110, 37, 1.7, 0.2, 0.18);
+      playTone(t, "sine", 233, 58, 1.7, 0.05, 0.18);
+    } else if (name === "quasar") {
+      // Rising sweep into a boom.
+      playNoise(t, "bandpass", 300, 3200, 1.8, 0.75, 0.1, 0.45);
+      playTone(t, "sine", 196, 784, 0.75, 0.1, 0.3);
+      playTone(t + 0.72, "sine", 104, 30, 1.6, 0.5, 0.01);
+      playNoise(t + 0.72, "lowpass", 1000, 100, 0.6, 1.45, 0.26, 0.008);
+    }
+  }
+
+
+  // ---- Adaptive background music -----------------------------------------
+  // One soft ethereal piece, synthesized in code and looping seamlessly:
+  // a sixteen-second cycle of four slow chords, each four seconds long.
+  // Every layer is always playing into its own gain; which layers are
+  // audible depends on the highest life or colony level anywhere in the
+  // universe, and the gains crossfade smoothly (about three seconds)
+  // whenever that level crosses into a new stage:
+  //   Stage 1, peaceful (no life, Life Begins, Complex Life): soft
+  //     ethereal pads and slow sparkle notes, the base loop.
+  //   Stage 2, life growing (Intelligent Life through Nuclear Age):
+  //     a gentle bass pulse and a simple melody join in.
+  //   Stage 3, Space Age and the galactic ages: busier arpeggios weave
+  //     over the top, still calm and not intense.
+  //   Stage 4, Interdimensional Age: the major layers fade out and a
+  //     minor version fades in — tenser low pulse and minor arpeggios
+  //     like a quiet battle song, still soft and not overbearing.
+  // If the highest civilization falls (or the quasar wipes the
+  // universe), the music settles back down the same way. It starts
+  // after the first tap or key press, fades in gently, and runs
+  // through the same master gain as the sound effects, so the mute
+  // toggle silences the music too and unmuting brings it back mid-loop.
+  var MUSIC_STEP = 0.25;       // a sixteenth note; a chord is sixteen
+  var MUSIC_CHORD_STEPS = 16;  // four seconds per chord, 16s loop
+  // The major loop: Cmaj9, Am9, Fmaj9, G. Midi note numbers.
+  var MUSIC_MAJOR = [
+    { bass: 48, pad: [55, 59, 62, 64], sparkle: [79, 76],
+      melody: [64, 67, 71, 67], arp: [60, 64, 67, 71, 74, 79] },
+    { bass: 45, pad: [52, 55, 59, 60], sparkle: [76, 72],
+      melody: [69, 67, 64, 67], arp: [57, 60, 64, 67, 71, 76] },
+    { bass: 41, pad: [53, 57, 60, 64], sparkle: [77, 72],
+      melody: [65, 69, 72, 69], arp: [53, 57, 60, 64, 67, 72] },
+    { bass: 43, pad: [55, 59, 62, 64], sparkle: [74, 79],
+      melody: [67, 71, 74, 71], arp: [55, 59, 62, 67, 71, 74] }
+  ];
+  // The minor loop for the Interdimensional Age: Am, Dm, F, E.
+  var MUSIC_MINOR = [
+    { bass: 45, pad: [52, 57, 60, 64], arp: [57, 60, 64, 69, 72, 76] },
+    { bass: 50, pad: [53, 57, 62, 65], arp: [57, 62, 65, 69, 74, 77] },
+    { bass: 53, pad: [53, 57, 60, 65], arp: [57, 60, 65, 69, 72, 77] },
+    { bass: 52, pad: [52, 56, 59, 64], arp: [56, 59, 64, 68, 71, 76] }
+  ];
+  var MUSIC_ARP_PATTERN = [0, 1, 2, 3, 4, 5, 4, 3,
+                           2, 3, 4, 5, 4, 3, 2, 1];
+  var MUSIC_TENSION_PATTERN = [0, 0, 0, 12, 0, 0, 7, 0];
+  // How loud each layer is in each stage (index 1-4 above).
+  var MUSIC_STAGE_GAINS = [null,
+    { padMajor: 1, padMinor: 0, sparkle: 1,    bass: 0,
+      melody: 0,    arp: 0, tension: 0 },
+    { padMajor: 1, padMinor: 0, sparkle: 0.55, bass: 1,
+      melody: 1,    arp: 0, tension: 0 },
+    { padMajor: 1, padMinor: 0, sparkle: 0.35, bass: 0.85,
+      melody: 0.45, arp: 1, tension: 0 },
+    { padMajor: 0, padMinor: 1, sparkle: 0,    bass: 0,
+      melody: 0,    arp: 0, tension: 1 }
+  ];
+  var musicStarted = false;
+  var musicGain = null;
+  var musicLayers = null;
+  var musicStage = 0;
+  var musicStep = 0;
+  var musicNextTime = 0;
+
+  function midiFreq(midi) {
+    return 440 * Math.pow(2, (midi - 69) / 12);
+  }
+
+  // The highest life or colony level anywhere right now: a planet's
+  // life age, its colony's shared age, or an inhabited black hole
+  // capital (Interdimensional, level 11). The planets and blackHoles
+  // arrays are declared further down; by the first interaction, when
+  // the music starts, they exist.
+  function highestLifeLevel() {
+    var highest = 0, i;
+    if (planets) {
+      for (i = 0; i < planets.length; i++) {
+        if (planets[i].lifeAge > highest) highest = planets[i].lifeAge;
+        if (planets[i].colony && planets[i].colony.age > highest) {
+          highest = planets[i].colony.age;
+        }
+      }
+    }
+    if (blackHoles) {
+      for (i = 0; i < blackHoles.length; i++) {
+        if (blackHoles[i].inhabited && highest < 11) highest = 11;
+        if (blackHoles[i].colony && blackHoles[i].colony.age > highest) {
+          highest = blackHoles[i].colony.age;
+        }
+      }
+    }
+    return highest;
+  }
+
+  function musicStageForLevel(level) {
+    if (level >= 11) return 4; // Interdimensional Age
+    if (level >= 7) return 3;  // Space Age and the galactic ages
+    if (level >= 3) return 2;  // Intelligent Life through Nuclear Age
+    return 1;                  // no life, or early life
+  }
+
+  // Fade every layer toward its level for the new stage. The long
+  // time constant makes the change a slow crossfade, never a jump.
+  function applyMusicStage(stage, immediate) {
+    var targets = MUSIC_STAGE_GAINS[stage];
+    var now = audioCtx.currentTime;
+    for (var key in musicLayers) {
+      if (!Object.prototype.hasOwnProperty.call(musicLayers, key)) continue;
+      var gain = musicLayers[key].gain;
+      if (immediate) {
+        gain.setValueAtTime(targets[key], now);
+      } else {
+        gain.setTargetAtTime(targets[key], now, 0.9);
+      }
+    }
+  }
+
+  // One soft music note into a layer: slow swell in, long decay out.
+  function musicTone(layer, startAt, type, midi, duration, peak, attack) {
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(midiFreq(midi), startAt);
+    gain.gain.setValueAtTime(0.0001, startAt);
+    gain.gain.linearRampToValueAtTime(peak, startAt + attack);
+    gain.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+    osc.connect(gain);
+    gain.connect(layer);
+    osc.start(startAt);
+    osc.stop(startAt + duration + 0.05);
+  }
+
+  // One pad note: two slightly detuned triangles that swell in over
+  // a second and a half, hold through the chord, then release slowly
+  // into the next chord so the loop never has a seam.
+  function musicPadNote(layer, startAt, midi) {
+    var gain = audioCtx.createGain();
+    gain.gain.setValueAtTime(0.0001, startAt);
+    gain.gain.linearRampToValueAtTime(0.034, startAt + 1.5);
+    gain.gain.setValueAtTime(0.034, startAt + 3.6);
+    gain.gain.linearRampToValueAtTime(0.0001, startAt + 5.6);
+    gain.connect(layer);
+    var detunes = [-5, 5];
+    for (var i = 0; i < detunes.length; i++) {
+      var osc = audioCtx.createOscillator();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(midiFreq(midi), startAt);
+      osc.detune.setValueAtTime(detunes[i], startAt);
+      osc.connect(gain);
+      osc.start(startAt);
+      osc.stop(startAt + 5.7);
+    }
+  }
+
+  // Schedule one sixteenth-note step of every layer. Layers that are
+  // faded out still play silently into their gain, so a crossfade can
+  // bring any of them in mid-chord without waiting for the next loop.
+  function scheduleMusicStep(step, time) {
+    var chordIndex = Math.floor(step / MUSIC_CHORD_STEPS) % 4;
+    var inChord = step % MUSIC_CHORD_STEPS;
+    var major = MUSIC_MAJOR[chordIndex];
+    var minor = MUSIC_MINOR[chordIndex];
+    var i;
+
+    if (inChord === 0) {
+      for (i = 0; i < major.pad.length; i++) {
+        musicPadNote(musicLayers.padMajor, time, major.pad[i]);
+      }
+      for (i = 0; i < minor.pad.length; i++) {
+        musicPadNote(musicLayers.padMinor, time, minor.pad[i]);
+      }
+    }
+
+    // Slow sparkle notes, twice a chord, with a faint octave above.
+    if (inChord === 3 || inChord === 10) {
+      var sparkle = major.sparkle[inChord === 3 ? 0 : 1];
+      musicTone(musicLayers.sparkle, time, "sine", sparkle, 2.6, 0.038, 0.02);
+      musicTone(musicLayers.sparkle, time, "sine", sparkle + 12, 1.8, 0.011, 0.02);
+    }
+
+    // Gentle bass pulse on each beat, with an octave harmonic so it
+    // still speaks on small phone speakers.
+    if (inChord % 4 === 0) {
+      musicTone(musicLayers.bass, time, "sine", major.bass, 1.1, 0.085, 0.03);
+      musicTone(musicLayers.bass, time, "triangle", major.bass + 12, 0.8, 0.03, 0.03);
+    }
+
+    // The simple melody: one soft note a beat.
+    if (inChord % 4 === 0) {
+      var melody = major.melody[inChord / 4];
+      musicTone(musicLayers.melody, time, "triangle", melody, 1.5, 0.046, 0.08);
+      musicTone(musicLayers.melody, time, "sine", melody + 12, 1.1, 0.012, 0.08);
+    }
+
+    // Busier arpeggios weaving up and down the chord, every step.
+    var arpNote = major.arp[MUSIC_ARP_PATTERN[inChord]];
+    musicTone(musicLayers.arp, time, "sine", arpNote, 0.55, 0.03, 0.015);
+
+    // The Interdimensional tension: a driving low pulse on every
+    // eighth note, accented on the beats, with minor arpeggios over
+    // it — a quiet battle song, kept soft.
+    if (inChord % 2 === 0) {
+      var pulse = minor.bass + MUSIC_TENSION_PATTERN[inChord / 2];
+      var accent = inChord % 4 === 0;
+      musicTone(musicLayers.tension, time, "triangle", pulse, 0.42,
+                accent ? 0.105 : 0.068, 0.015);
+      musicTone(musicLayers.tension, time, "sine", pulse - 12, 0.42,
+                accent ? 0.06 : 0.04, 0.015);
+    }
+    var minorArp = minor.arp[MUSIC_ARP_PATTERN[inChord]];
+    musicTone(musicLayers.tension, time, "sine", minorArp, 0.5, 0.026, 0.012);
+  }
+
+  // The scheduler: keep a short lookahead of steps scheduled, and
+  // watch for the highest life level crossing into a new stage.
+  function scheduleMusic() {
+    if (!musicStarted) return;
+    var stage = musicStageForLevel(highestLifeLevel());
+    if (stage !== musicStage) {
+      musicStage = stage;
+      applyMusicStage(stage, false);
+    }
+    // If the tab was hidden and the timer fell behind, pick the loop
+    // up from now instead of bursting out a backlog of past notes.
+    if (musicNextTime < audioCtx.currentTime - 0.1) {
+      musicNextTime = audioCtx.currentTime + 0.08;
+    }
+    while (musicNextTime < audioCtx.currentTime + 0.35) {
+      scheduleMusicStep(musicStep, musicNextTime);
+      musicNextTime += MUSIC_STEP;
+      musicStep = (musicStep + 1) % (MUSIC_CHORD_STEPS * 4);
+    }
+  }
+
+  function startMusic() {
+    if (musicStarted || !audioCtx) return;
+    musicStarted = true;
+
+    musicGain = audioCtx.createGain();
+    musicGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+    musicGain.gain.linearRampToValueAtTime(0.9, audioCtx.currentTime + 2.5);
+    musicGain.connect(masterGain);
+
+    // A soft echo for the sparkle, melody, and arpeggio layers, so
+    // they float in space instead of sitting dry on top of the pads.
+    var delay = audioCtx.createDelay(1);
+    delay.delayTime.value = 0.375;
+    var feedback = audioCtx.createGain();
+    feedback.gain.value = 0.36;
+    var echoFilter = audioCtx.createBiquadFilter();
+    echoFilter.type = "lowpass";
+    echoFilter.frequency.value = 1800;
+    var echoGain = audioCtx.createGain();
+    echoGain.gain.value = 0.45;
+    delay.connect(feedback);
+    feedback.connect(delay);
+    delay.connect(echoFilter);
+    echoFilter.connect(echoGain);
+    echoGain.connect(musicGain);
+    var echoSend = audioCtx.createGain();
+    echoSend.gain.value = 0.5;
+    echoSend.connect(delay);
+
+    // One gain per layer. The pads run through a lowpass so they stay
+    // warm and ethereal; sparkle, melody, and arpeggios also feed
+    // the echo.
+    musicLayers = {};
+    var layerNames = ["padMajor", "padMinor", "sparkle", "bass",
+                      "melody", "arp", "tension"];
+    for (var i = 0; i < layerNames.length; i++) {
+      var name = layerNames[i];
+      var layer = audioCtx.createGain();
+      layer.gain.value = 0;
+      if (name === "padMajor" || name === "padMinor") {
+        var padFilter = audioCtx.createBiquadFilter();
+        padFilter.type = "lowpass";
+        padFilter.frequency.value = 950;
+        layer.connect(padFilter);
+        padFilter.connect(musicGain);
+      } else {
+        layer.connect(musicGain);
+      }
+      if (name === "sparkle" || name === "melody" || name === "arp") {
+        layer.connect(echoSend);
+      }
+      musicLayers[name] = layer;
+    }
+
+    musicStage = musicStageForLevel(highestLifeLevel());
+    applyMusicStage(musicStage, true);
+    musicStep = 0;
+    musicNextTime = audioCtx.currentTime + 0.08;
+    window.setInterval(scheduleMusic, 90);
+    scheduleMusic();
+  }
 
   // ---- Camera (pinch to zoom) --------------------------------------------
   // Bodies live in world coordinates; the screen shows them through this
@@ -1093,6 +1604,7 @@
         if (kind === "planet") placePlanet(screenToWorldX(x), screenToWorldY(y));
         else if (kind === "gasGiant") placeGasGiant(screenToWorldX(x), screenToWorldY(y));
         else placeStar(screenToWorldX(x), screenToWorldY(y));
+        playSound("place");
       }
     }
     slot.addEventListener("pointerup", function (e) { endDrag(e, true); });
@@ -1288,6 +1800,7 @@
 
   function openMenu(body) {
     selected = body;
+    playSound("menu");
     updateMenu();
   }
 
@@ -1300,6 +1813,7 @@
 
   orbitBtn.addEventListener("click", function () {
     if (!selected) return;
+    playSound("menu");
     // Tapping orbit enters placement: the menu stays open and the
     // body keeps doing whatever it was doing until it is dragged.
     // While it is dragged, a glowing ring shows around whichever
@@ -1320,6 +1834,7 @@
 
   lockBtn.addEventListener("click", function () {
     if (!selected) return;
+    playSound("menu");
     if (orbitPlacementBody === selected) orbitPlacementBody = null;
     selected.locked = !selected.locked;
     if (selected.locked) {
@@ -1336,11 +1851,13 @@
 
   freezeBtn.addEventListener("click", function () {
     if (!selected) return;
+    playSound("menu");
     selected.frozen = !selected.frozen;
     updateMenu();
   });
 
   closeBtn.addEventListener("click", function () {
+    playSound("menu");
     orbitPlacementBody = null;
     closeMenu();
   });
@@ -1350,6 +1867,7 @@
   // where it is. The menu stays open so it can be tapped back off.
   lockOnBtn.addEventListener("click", function () {
     if (!selected) return;
+    playSound("menu");
     cameraTarget = cameraTarget === selected ? null : selected;
     followCamera();
     updateMenu();
@@ -1360,6 +1878,7 @@
   // Opening the menu again and tapping ? again hides that text.
   infoBtn.addEventListener("click", function () {
     if (!selected) return;
+    playSound("menu");
     orbitPlacementBody = null;
     selected.showInfo = !selected.showInfo;
     closeMenu();
@@ -1660,6 +2179,7 @@
           body.vx = dragVelX;
           body.vy = dragVelY;
           if (setOrbit(body, candidate.target, candidate.dist)) {
+            playSound("orbit");
             if (Math.abs(dragVelX) + Math.abs(dragVelY) < 12) {
               body.orbitDir = keepDir;
             }
@@ -1697,7 +2217,7 @@
     }
     if (!wasTap) return;
     if (body) {
-      if (selected === body) closeMenu();
+      if (selected === body) { playSound("menu"); closeMenu(); }
       else openMenu(body);
     } else {
       closeMenu(); // tapping empty space closes the menu
@@ -1885,6 +2405,8 @@
     var effect = makeNebulaEffect(x, y, vx, vy, blackHole);
     effect.supernova = true; // the blinding flash on top of the cloud
     effects.push(effect);
+    playSound("supernova");
+    if (blackHole) playSound("blackHole", 0.5);
     return effect;
   }
 
@@ -1999,6 +2521,7 @@
     while ((found = findNebulaCollapse()) !== null) {
       var blackHole = makeBlackHole(found.x, found.y, BLACK_HOLE_MASS);
       blackHoles.push(blackHole);
+      playSound("blackHole");
       // A little flash where the five clouds collapsed together.
       startBurst(found.x, found.y, 90, [168, 96, 255]);
       for (var i = 0; i < found.group.length; i++) {
@@ -2298,6 +2821,7 @@
     orbitPlacementBody = null;
     // A lock-on on either black hole rides along with the quasar.
     if (cameraTarget === a || cameraTarget === b) cameraTarget = quasar;
+    playSound("quasar");
   }
 
   // The black center's current radius: it swells up from the smash,
@@ -2985,6 +3509,7 @@
       if (planet.stage === "life" && planet.lifeAge === 0) {
         planet.lifeAge = 1;
         planet.ageTimer = 0;
+        playSound("life");
       }
     }
   }
@@ -3209,6 +3734,7 @@
     var dx = victim.x - host.x, dy = victim.y - host.y;
     var dist = Math.sqrt(dx * dx + dy * dy);
     var hostR = planetCollisionRadius(host);
+    playSound("bump");
     startBurst(
       dist > 0.01 ? host.x + dx / dist * hostR * 0.95 : victim.x,
       dist > 0.01 ? host.y + dy / dist * hostR * 0.95 : victim.y,
@@ -3588,6 +4114,7 @@
     if (orbitPlacementBody === capital) orbitPlacementBody = hole;
     if (grab && grab.body === capital) grab.body = hole;
     startBurst(hole.x, hole.y, 54, colony.color);
+    playSound("blackHole");
   }
 
   // A gray planet built by a Galactic Industrial empire: gray with
@@ -4252,6 +4779,7 @@
             var empireDir = (edx * (a.vy - empireCapital.vy) -
                              edy * (a.vx - empireCapital.vx)) < 0 ? -1 : 1;
             if (setOrbit(a, empireCapital, moonDist)) {
+              playSound("orbit");
               a.orbitDir = empireDir;
               a.empirePull = false;
               continue;
@@ -4518,6 +5046,7 @@
       if (Math.abs(dist - settleDist) < 7) {
         var dir = a.returnDir;
         if (setOrbit(a, a.returnTarget, settleDist)) {
+          playSound("orbit");
           a.orbitDir = dir;
         } else {
           // Settling would close a loop, or put a star around another
@@ -4700,11 +5229,13 @@
       // star is the exception above: it captures much more readily.
       if (dominant && dominantQualifies &&
           Math.random() < dt * dominantCaptureRate) {
-        if (setOrbit(a, dominant, dominantDist) &&
-            a.isPlanet && !a.isGasGiant && isStar(dominant)) {
-          // Caught by a star: settle into the ring its size decides,
-          // easing there from the distance it was caught at.
-          markZoneOrbit(a, dominant);
+        if (setOrbit(a, dominant, dominantDist)) {
+          playSound("orbit");
+          if (a.isPlanet && !a.isGasGiant && isStar(dominant)) {
+            // Caught by a star: settle into the ring its size decides,
+            // easing there from the distance it was caught at.
+            markZoneOrbit(a, dominant);
+          }
         }
       }
     }
@@ -4794,6 +5325,7 @@
             impactDist > 0.01 ? eater.y + dy / impactDist * impactR : a.y,
             Math.min(30, 9 + planetCollisionRadius(a) * 0.9),
             starProfile(eater.mass).inner);
+          playSound("bump");
           if (!a.isGasGiant && a.colony && a.colony.age >= 8) {
             // Immune: the star is absorbed and the empire planet
             // grows instead of being blown up. Anything that was
@@ -4900,6 +5432,7 @@
                        Math.min(30, 9 + planetCollisionRadius(combinedPlanet) * 0.85),
                        a.isGasGiant ? [255, 196, 128]
                                     : PLANET_COLORS.hot.secondary);
+            playSound("bump");
             combinedPlanet.displayCount = Math.max(a.displayCount, b.displayCount);
             combinedPlanet.phase = a.phase;
             combinedPlanet.mergePulseAge = 0;
@@ -5031,6 +5564,7 @@
                                                b.starAgeTimer || 0);
               combined.phase = a.phase;
               combined.mergePulseAge = 0; // slight pulse as the merged star settles
+              playSound("merge");
               combined.orbitCooldown = 2;
               if (anchor) combined.locked = true;
               combined.showInfo = !!(a.showInfo || b.showInfo);
