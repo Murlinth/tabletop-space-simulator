@@ -6780,11 +6780,10 @@
   }
 
   function drawBlackHole(bh, t) {
-    // The black center with a slight white halo around it: faint enough
-    // to not be obvious, just enough to see where it is against the
-    // black of space. No ring. It scales in as the supernova flash
-    // fades, and swells slightly for a moment whenever it swallows
-    // something.
+    // The black center with a reddish-white halo around it, clear
+    // enough to pick out against the black of space. It scales in as
+    // the supernova flash fades, and swells slightly for a moment
+    // whenever it swallows something.
     var spawn = clampValue(bh.age / 0.9, 0, 1);
     spawn = 1 - Math.pow(1 - spawn, 3);
     var flare = 0;
@@ -6794,18 +6793,19 @@
     var r = blackHoleRadius(bh) * spawn * (1 + 0.07 * flare);
     if (r < 0.5) return;
     ctx.save();
-    // The faint halo first, fading out to nothing; the black center is
-    // drawn over it, so the middle stays pure black and only a soft
-    // white glow peeks out around the edge. An inhabited capital's
-    // halo is tinted with its colony color.
+    // The reddish-white halo first, fading out to nothing; the black
+    // center is drawn over it, so the middle stays pure black and the
+    // glow shows around the edge, with a soft rim right at the edge so
+    // the hole is easy to spot. An inhabited capital's halo is tinted
+    // with its colony color.
     var haloColor = bh.inhabited
-      ? mixColor([255, 255, 255], colonyColorOf(bh), 0.45)
-      : [255, 255, 255];
+      ? mixColor([255, 208, 196], colonyColorOf(bh), 0.45)
+      : [255, 208, 196];
     var haloR = r * 2.4;
     var halo = ctx.createRadialGradient(bh.x, bh.y, 0, bh.x, bh.y, haloR);
-    halo.addColorStop(0, rgba(haloColor, 0.12 * spawn));
-    halo.addColorStop(0.42, rgba(haloColor, 0.10 * spawn));
-    halo.addColorStop(0.65, rgba(haloColor, 0.04 * spawn));
+    halo.addColorStop(0, rgba(haloColor, 0.30 * spawn));
+    halo.addColorStop(0.42, rgba(haloColor, 0.24 * spawn));
+    halo.addColorStop(0.65, rgba(haloColor, 0.10 * spawn));
     halo.addColorStop(1, rgba(haloColor, 0));
     ctx.fillStyle = halo;
     ctx.beginPath();
@@ -6815,6 +6815,11 @@
     ctx.beginPath();
     ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
     ctx.fill();
+    ctx.strokeStyle = rgba(haloColor, 0.45 * spawn);
+    ctx.lineWidth = Math.max(1.2, r * 0.045);
+    ctx.beginPath();
+    ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
+    ctx.stroke();
     // The little colony lights appearing on the black hole, showing
     // they have learned how to inhabit it.
     if (bh.inhabited && bh.cityDots) {
