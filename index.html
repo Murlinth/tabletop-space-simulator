@@ -227,11 +227,11 @@
 </style>
 </head>
 <body>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age, Industrial Age, Nuclear Age, and Space Age; Space Age planets send small blue ships to nearby planets to colonize them or go to war with life there. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, advancing one color stage every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Pinch to zoom in and out. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon enters orbit placement: drag the body and a glowing ring shows around whichever larger body it would orbit if let go there, and letting go locks that orbit or leaves it free if no larger body is nearby. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level always wins, and if they are the same level the attacking one wins. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and a frozen black hole never merges, so freezing one keeps two black holes apart."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
-    <button class="menu-btn" id="menu-orbit" type="button" aria-label="Orbit the larger mass it prioritizes" title="Orbit the larger mass it prioritizes">
+    <button class="menu-btn" id="menu-orbit" type="button" aria-label="Place its orbit: drag it around a larger body" title="Place its orbit: drag it around a larger body">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
         <ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-25 12 12)"></ellipse>
         <circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"></circle>
@@ -366,16 +366,19 @@
   var MAX_GRAVITY_ACCEL = 700;  // cap on gravitational acceleration, px/s^2
   var SUPERNOVA_MASS = 25;
   var BLACK_HOLE_MASS = 40;
-  // Stars also age on their own: every thirty seconds a star advances
-  // one color stage, from red dwarf up through red supergiant to a
-  // supernova. Merging still speeds it up by jumping its mass ahead.
-  // Aging alone lands exactly on 25 and leaves a nebula — but when a
-  // red supergiant ages out that way, there is a one in a hundred chance a
-  // black hole is born in the nebula instead of just the cloud. The
-  // other way to get one is still the big merge jump to 40 or more.
+  // Stars also age on their own: every thirty seconds a star grows by
+  // one size step — one merged-star worth of mass — from red dwarf up
+  // through red supergiant to a supernova at 25, about twelve minutes
+  // in all. Stages with more size steps in them last longer: white
+  // sixty seconds, blue-white ninety, and blue, blue giant, and red
+  // supergiant a hundred and fifty each. Merging still speeds it up
+  // by jumping its mass ahead. Aging alone lands on 25 and leaves a
+  // nebula — but when a red supergiant ages out that way, there is a
+  // one in a hundred chance a black hole is born in the nebula
+  // instead of just the cloud. The other way to get one is still the
+  // big merge jump to 40 or more.
   var AGING_BLACK_HOLE_CHANCE = 0.01;
-  var STAR_AGE_TIME = 30; // seconds in each color stage
-  var STAR_STAGE_MASSES = [1, 2, 3, 4, 5, 7, 10, 15, 20, SUPERNOVA_MASS];
+  var STAR_AGE_TIME = 30; // seconds per size step of aging
   // A black hole pulls a bit harder than the biggest star (mass 24), but
   // its pull is capped here no matter how much it swallows and grows, so
   // it draws in what's nearby without vacuuming up the whole screen.
@@ -589,54 +592,252 @@
     return "Red dwarf";
   }
 
-  // The mass of the next color stage up from a star's current mass:
-  // a white star (5-6) ages into a blue-white star at 7, a blue giant
-  // (15-19) into a red supergiant at 20, and a red supergiant into a
-  // supernova at 25.
-  function nextStarStageMass(mass) {
-    for (var i = 0; i < STAR_STAGE_MASSES.length; i++) {
-      if (mass < STAR_STAGE_MASSES[i]) return STAR_STAGE_MASSES[i];
-    }
-    return SUPERNOVA_MASS;
-  }
-
   // The life ages, in order. Life Begins forms after about five
   // seconds as a water planet in the sweet spot; each age after that
   // takes ten seconds, and progress keeps going even if the planet
   // drifts out of the sweet spot, unless it goes hot or freezes.
   var LIFE_AGE_NAMES = [null, "Life Begins", "Complex Life",
     "Intelligent Life", "Empire Age", "Industrial Age", "Nuclear Age",
-    "Space Age"];
+    "Space Age", "Galactic Empire Age", "Galactic Industrial Age",
+    "Hypergalactic Age", "Interdimensional Age"];
   // The land color by age: bright green at first, darkening at
   // Complex Life and again slightly at Intelligent Life, then turning
-  // glowing white in the Space Age.
+  // glowing white in the Space Age, where it stays. The four galactic
+  // ages recolor the land with opaque grayish versions of the old
+  // city-dot colors: grayish yellow, grayish orange, grayish red,
+  // then grayish blue.
   var LIFE_AGE_LAND = [null, [92, 205, 32], [60, 166, 36], [42, 136, 40],
-    [42, 136, 40], [42, 136, 40], [42, 136, 40], [245, 252, 255]];
-  // City dots by age: none until the Empire Age, then small glowing
-  // yellow dots, more of them each age, turning orange, then red,
-  // then blue in the Space Age.
+    [42, 136, 40], [42, 136, 40], [42, 136, 40], [245, 252, 255],
+    [192, 173, 106], [192, 140, 95], [192, 103, 99], [120, 163, 192]];
+  // City dots are counts, always white before the Space Age: two in
+  // the Empire Age, four in the Industrial Age, eight in the Nuclear
+  // Age, and twelve in the Space Age, where they take the colony's
+  // own color. The galactic ages keep the twelve colony-colored dots.
   var LIFE_AGE_DOTS = [null, null, null, null,
-    { count: 6, color: [255, 214, 64] },
-    { count: 11, color: [255, 140, 40] },
-    { count: 16, color: [255, 64, 48] },
-    { count: 22, color: [96, 190, 255] }];
+    { count: 2 }, { count: 4 }, { count: 8 }, { count: 12 },
+    { count: 12 }, { count: 12 }, { count: 12 }, { count: 12 }];
 
   // A life planet's colors at its current age. A planet colonized
   // while cold or stone keeps some of that look once inhabitable:
   // green land on white-blue for a cold planet, green on gray for a
-  // stone one, with blue Space Age dots either way.
+  // stone one. The land stays glowing white through the Space Age,
+  // then the galactic ages recolor it grayish yellow, orange, red,
+  // and blue whatever tint it started with. A gray planet the empire
+  // built stays gray, with darker gray patches.
   function lifeColors(planet) {
+    var age = clampValue(planet.lifeAge || 1, 1, 11);
+    if (planet.built) {
+      return { primary: [150, 150, 153], secondary: [92, 92, 96] };
+    }
     if (planet.colonizedTint === "cold") {
-      return { primary: [175, 220, 248], secondary: [64, 176, 64] };
+      return { primary: [175, 220, 248],
+               secondary: age >= 8 ? LIFE_AGE_LAND[age] : [64, 176, 64] };
     }
     if (planet.colonizedTint === "stone") {
-      return { primary: [150, 150, 153], secondary: [64, 176, 64] };
+      return { primary: [150, 150, 153],
+               secondary: age >= 8 ? LIFE_AGE_LAND[age] : [64, 176, 64] };
     }
-    var age = clampValue(planet.lifeAge || 1, 1, 7);
     return {
       primary: age >= 7 ? [64, 166, 255] : PLANET_COLORS.life.primary,
       secondary: LIFE_AGE_LAND[age]
     };
+  }
+
+  // ---- Colonies and galactic empires -------------------------------------
+  // At the Space Age each independent civilization selects a distinct
+  // colony color and is marked with it: its city dots, its ships, and
+  // a thin ring around each of its planets. A planet it colonizes or
+  // wins in war joins its colony and takes the same color; same-color
+  // planets never fight, and keep a path of ships going back and
+  // forth between them that slowly gets more crowded over time,
+  // strengthening their bond. The colony as a whole ages: a full
+  // minute in the Space Age brings the Galactic Empire Age, then
+  // thirty seconds each to Galactic Industrial, Hypergalactic, and
+  // Interdimensional, when the capital planet becomes an inhabited
+  // black hole. The founder planet is the capital; if it is lost, the
+  // biggest remaining member takes its place and the colony carries on.
+  var COLONY_COLORS = [
+    [255, 80, 180], [0, 220, 255], [120, 255, 80], [255, 170, 0],
+    [170, 90, 255], [255, 70, 70], [70, 140, 255], [0, 255, 190],
+    [255, 255, 90], [255, 110, 60], [90, 255, 220], [255, 90, 255],
+    [160, 255, 60], [80, 200, 120], [255, 190, 120], [140, 160, 255]
+  ];
+  var nextColonyId = 1;
+
+  function colonyColorOf(body) {
+    return body && body.colony ? body.colony.color : [255, 255, 255];
+  }
+
+  // Every colony with at least one living member planet or an
+  // inhabited black hole capital.
+  function activeColonies() {
+    var list = [], i;
+    for (i = 0; i < planets.length; i++) {
+      if (planets[i].colony && list.indexOf(planets[i].colony) === -1) {
+        list.push(planets[i].colony);
+      }
+    }
+    for (i = 0; i < blackHoles.length; i++) {
+      if (blackHoles[i].colony && list.indexOf(blackHoles[i].colony) === -1) {
+        list.push(blackHoles[i].colony);
+      }
+    }
+    return list;
+  }
+
+  function colonyMembers(colony) {
+    var members = [];
+    for (var i = 0; i < planets.length; i++) {
+      if (planets[i].colony === colony) members.push(planets[i]);
+    }
+    return members;
+  }
+
+  // A distinct color for a new colony: the first palette color no
+  // living colony is using, or a fresh hue stepped around the wheel
+  // if every palette color is taken.
+  function pickColonyColor() {
+    var used = activeColonies(), i, j;
+    for (i = 0; i < COLONY_COLORS.length; i++) {
+      var taken = false;
+      for (j = 0; j < used.length; j++) {
+        if (used[j].color === COLONY_COLORS[i]) taken = true;
+      }
+      if (!taken) return COLONY_COLORS[i];
+    }
+    var hue = (nextColonyId * 137.5) % 360;
+    var c = 0.85, x = c * (1 - Math.abs((hue / 60) % 2 - 1)), m = 0.15;
+    var rgb = hue < 60 ? [c, x, 0] : hue < 120 ? [x, c, 0] :
+              hue < 180 ? [0, c, x] : hue < 240 ? [0, x, c] :
+              hue < 300 ? [x, 0, c] : [c, 0, x];
+    return [Math.round((rgb[0] + m) * 255), Math.round((rgb[1] + m) * 255),
+            Math.round((rgb[2] + m) * 255)];
+  }
+
+  // A planet reaching the Space Age on its own founds a colony, with
+  // itself as capital and its own distinct color.
+  function foundColony(planet) {
+    var colony = {
+      id: nextColonyId++,
+      color: pickColonyColor(),
+      capital: planet,
+      age: 7,          // the colony's age, shared by every member
+      ageTimer: 0,     // seconds toward the next galactic age
+      buildTimer: 6,   // seconds toward building the next gray planet
+      hostStar: null   // its own sun, which the shield lets through
+    };
+    planet.colony = colony;
+    planet.lifeAge = 7;
+    planet.empireSlot = null;
+    planet.empirePull = false;
+    planet.empireExempt = false;
+    return colony;
+  }
+
+  // The smallest unused moon slot around the capital, so each member
+  // gets its own ring and moons do not bump into each other.
+  function assignEmpireSlot(planet) {
+    if (planet.empireSlot !== null && planet.empireSlot !== undefined) return;
+    var members = colonyMembers(planet.colony), slot = 0, taken = true;
+    while (taken) {
+      taken = false;
+      for (var i = 0; i < members.length; i++) {
+        if (members[i] !== planet && members[i].empireSlot === slot) {
+          taken = true;
+        }
+      }
+      if (taken) slot++;
+    }
+    planet.empireSlot = slot;
+  }
+
+  // A planet joins a colony: same color, same age, and a bond path to
+  // the planet that claimed it. From the Galactic Empire Age on it
+  // will be pulled in to orbit the capital as a moon.
+  function joinColony(planet, colony, bondFrom) {
+    if (!colony) return;
+    if (planet.colony !== colony) {
+      planet.colony = colony;
+      planet.empireSlot = null;
+      planet.empirePull = false;
+      planet.empireExempt = false;
+    }
+    planet.lifeAge = colony.age;
+    if (colony.age >= 8 && planet !== colony.capital) {
+      assignEmpireSlot(planet);
+    }
+    if (bondFrom && bondFrom !== planet) addBond(bondFrom, planet);
+  }
+
+  // If the capital is gone (swallowed, shredded, merged away, or won
+  // over to another colony), the biggest remaining member becomes
+  // the new capital and the colony carries on from there.
+  function ensureCapital(colony) {
+    var cap = colony.capital;
+    var capAlive = cap && ((planets.indexOf(cap) !== -1 &&
+                            cap.colony === colony) ||
+                           (blackHoles.indexOf(cap) !== -1 &&
+                            cap.colony === colony));
+    if (capAlive) return cap;
+    var members = colonyMembers(colony), best = null;
+    for (var i = 0; i < members.length; i++) {
+      if (!best || members[i].count > best.count) best = members[i];
+    }
+    colony.capital = best;
+    if (best) {
+      best.empirePull = false;
+      best.empireSlot = null;
+      // The new capital is the center now: it does not circle a
+      // member of its own empire.
+      if (best.orbitTarget && best.orbitTarget.colony === colony) {
+        best.orbitTarget = null;
+        best.zoneOrbit = false;
+        best.orbitCooldown = Math.max(best.orbitCooldown || 0, 4);
+      }
+      if (best.returnTarget && best.returnTarget.colony === colony) {
+        best.returnTarget = null;
+      }
+    }
+    return best;
+  }
+
+  // How far from the capital a member's moon ring sits.
+  function empireMoonDist(colony, member) {
+    var slot = member.empireSlot || 0;
+    return 40 + planetBodyRadius(member) + slot * 28;
+  }
+
+  // The shield bubble around a Hypergalactic empire: big enough to
+  // hold the capital and every moon ring, with room to spare.
+  function shieldRadius(colony) {
+    var members = colonyMembers(colony), reach = 96;
+    for (var i = 0; i < members.length; i++) {
+      if (members[i] === colony.capital) continue;
+      reach = Math.max(reach, empireMoonDist(colony, members[i]) +
+                              planetBodyRadius(members[i]) + 34);
+    }
+    return reach;
+  }
+
+  // The empire's own sun is let through its shield: the star the
+  // capital or a member orbits, or the one that was nearest when the
+  // shield went up. Any other star coming in is blocked.
+  function isEmpireHostStar(colony, star) {
+    if (colony.hostStar === star) return true;
+    var members = colonyMembers(colony);
+    for (var i = 0; i < members.length; i++) {
+      var link = members[i].orbitTarget, seen = [];
+      while (link && !link.isNebula && seen.indexOf(link) === -1) {
+        if (link === star) return true;
+        seen.push(link);
+        link = link.orbitTarget || link.returnTarget;
+      }
+    }
+    if (colony.capital && colony.capital.isBlackHole) {
+      var capLink = colony.capital.orbitTarget;
+      if (capLink === star) return true;
+    }
+    return false;
   }
 
   // What state a tappable body is in right now, for the info readout:
@@ -644,12 +845,14 @@
   // star's stage (or protostar while it settles), or a black hole.
   // Just the age or state, simple and short.
   function currentStateLabel(body) {
-    if (body.isBlackHole) return "Black hole";
+    if (body.isBlackHole) {
+      return body.inhabited ? "Interdimensional Age" : "Black hole";
+    }
     if (body.isGasGiant) return "Gas giant";
     if (body.isPlanet) {
       if (body.war) return "At War";
       if (body.lifeAge >= 1) return LIFE_AGE_NAMES[body.lifeAge];
-      if (body.colony || body.hotColony) return "Colonizing";
+      if (body.colonyProgress || body.hotColony) return "Colonizing";
       return body.stage.charAt(0).toUpperCase() + body.stage.slice(1);
     }
     if (body.protostarAge !== null && body.protostarAge !== undefined) {
@@ -696,8 +899,12 @@
       protostarTime: 2.1,
       mergePulseAge: null, // brief swell/brightening right after a merge
       mergePulseTime: 0.6,
-      orbitTarget: null,   // set while locked in orbit (orbit is a toggle)
+      orbitTarget: null,   // set while locked in orbit
       orbitDist: 0,
+      orbitDistGoal: 0,    // distance it is easing toward, if any
+      orbitRefBase: 0,     // its star's zone size when the goal was set
+      zoneOrbit: false,    // naturally settled in its size's zone ring
+      orbitRadialSpeed: 0, // outward speed while easing to the goal
       orbitAngle: 0,
       orbitDir: 1,
       returnTarget: null,  // set while drifting back after a supernova
@@ -773,6 +980,14 @@
       mergePulseTime: 0.6,
       orbitTarget: null,
       orbitDist: 0,
+      orbitDistGoal: 0,    // distance it is easing toward, if any
+      orbitRefBase: 0,     // its star's zone size when the goal was set
+      zoneOrbit: false,    // naturally settled in its size's zone ring
+      orbitRadialSpeed: 0, // outward speed while easing to the goal
+      // Each planet circles at its own slightly different speed, so
+      // planets sharing a ring slowly catch up, bump, and combine.
+      orbitSpeedFactor: 0.84 + Math.random() * 0.32,
+      ringJitter: (Math.random() * 2 - 1) * 0.035, // its spot in its ring
       orbitAngle: 0,
       orbitDir: 1,
       returnTarget: null,
@@ -784,8 +999,14 @@
       fadeTime: 2.2,
       stage: "moon",                   // moon, hot, water, frozen, or life
       lifeAge: 0,                      // 0 none, 1 Life Begins .. 7 Space Age
+                                       // .. 11 Interdimensional Age
       ageTimer: 0,                     // seconds in the current life age
-      colony: null,                    // being colonized by Space Age ships
+      colony: null,                    // its Space Age colony, once it has one
+      built: false,                    // a gray planet built by an empire
+      empireSlot: null,                // its moon ring around the capital
+      empirePull: false,               // being pulled in to orbit the capital
+      empireExempt: false,             // the player placed it elsewhere
+      colonyProgress: null,            // being colonized by Space Age ships
       hotColony: null,                 // colonists' dots on it while it is hot
       war: null,                       // Space Age ships at war with its life
       warRecovery: null,               // cooling back after a Space Age war
@@ -845,6 +1066,7 @@
   function bindInventorySlot(slot, kind) {
     slot.addEventListener("pointerdown", function (e) {
       e.preventDefault();
+      orbitPlacementBody = null;
       // While a quasar is shrinking, exploding, and fading, nothing new
       // can be placed; the universe is starting over. During the
       // devouring itself a placed body is simply sucked in like the rest.
@@ -885,6 +1107,12 @@
   // Nothing pauses: the simulation keeps running and the menu follows it.
   var selected = null; // the body whose menu is open, else null
   var cameraTarget = null; // body locked on: kept centered and followed
+  // Orbit placement: tapping the orbit icon arms this body, and the
+  // next drag of it shows a glowing ring around whichever larger
+  // body it would orbit if let go there. Letting go locks that orbit
+  // (at whatever distance it was dragged to) or leaves it free if no
+  // larger body is nearby, and the ring disappears either way.
+  var orbitPlacementBody = null;
 
   function bodyExists(body) {
     return !!body && (stars.indexOf(body) !== -1 ||
@@ -1033,10 +1261,16 @@
     lockOnBtn.title = lockOnLabel;
 
     var orbiting = !!(selected.orbitTarget || selected.returnTarget);
-    orbitBtn.disabled = !orbiting && !bestOrbitTarget(selected);
-    orbitBtn.classList.toggle("active", orbiting);
-    orbitBtn.setAttribute("aria-pressed", orbiting ? "true" : "false");
-    var orbitLabel = orbiting ? "Turn orbit off" : "Orbit the larger mass it prioritizes";
+    var placing = orbitPlacementBody === selected;
+    orbitBtn.disabled = !placing && !orbiting && !bestOrbitTarget(selected);
+    orbitBtn.classList.toggle("active", orbiting || placing);
+    orbitBtn.setAttribute("aria-pressed",
+                          orbiting || placing ? "true" : "false");
+    var orbitLabel = placing
+      ? "Cancel orbit placement"
+      : orbiting
+        ? "Place its orbit again: drag it around a larger body, or away to leave it free"
+        : "Place its orbit: drag it around a larger body";
     orbitBtn.setAttribute("aria-label", orbitLabel);
     orbitBtn.title = orbitLabel;
     lockBtn.classList.toggle("active", selected.locked);
@@ -1066,29 +1300,36 @@
 
   orbitBtn.addEventListener("click", function () {
     if (!selected) return;
-    // Orbit is a toggle, like lock and freeze. While it is on, the body
-    // stays locked at its distance from the larger mass and circles it,
-    // moving with it wherever it goes; nothing else pulls it out of orbit.
-    if (selected.orbitTarget || selected.returnTarget) {
-      selected.orbitTarget = null;
-      selected.returnTarget = null;
-      selected.orbitCooldown = 8; // no instant natural recapture
-      updateMenu();
-      return;
+    // Tapping orbit enters placement: the menu stays open and the
+    // body keeps doing whatever it was doing until it is dragged.
+    // While it is dragged, a glowing ring shows around whichever
+    // larger body it would orbit if let go there, at the distance
+    // it would orbit; moving it near a different body moves the
+    // ring to that body, so the parent is picked visually. Letting
+    // go hides the ring and locks the orbit at that distance — any
+    // distance, the size-decides-zone rule is only for natural
+    // capture — or leaves the body free if no larger body is
+    // nearby. Tapping orbit again before dragging cancels.
+    if (orbitPlacementBody === selected) {
+      orbitPlacementBody = null;
+    } else {
+      orbitPlacementBody = selected;
     }
-    var target = bestOrbitTarget(selected);
-    if (!target) return;
-    setOrbit(selected, target);
     updateMenu();
   });
 
   lockBtn.addEventListener("click", function () {
     if (!selected) return;
+    if (orbitPlacementBody === selected) orbitPlacementBody = null;
     selected.locked = !selected.locked;
     if (selected.locked) {
       selected.vx = 0; selected.vy = 0;
       selected.orbitTarget = null; // locked in place means not orbiting
       selected.returnTarget = null;
+      selected.zoneOrbit = false;
+      selected.empirePull = false; // and not pulled in to its capital
+    } else if (selected.isPlanet) {
+      selected.empireExempt = false; // its empire may draw it back in
     }
     updateMenu();
   });
@@ -1099,7 +1340,10 @@
     updateMenu();
   });
 
-  closeBtn.addEventListener("click", closeMenu);
+  closeBtn.addEventListener("click", function () {
+    orbitPlacementBody = null;
+    closeMenu();
+  });
 
   // Lock-on is a toggle: tapping it centers this body and the camera
   // follows it around; tapping it again lets go and the camera stays
@@ -1116,6 +1360,7 @@
   // Opening the menu again and tapping ? again hides that text.
   infoBtn.addEventListener("click", function () {
     if (!selected) return;
+    orbitPlacementBody = null;
     selected.showInfo = !selected.showInfo;
     closeMenu();
   });
@@ -1168,6 +1413,91 @@
     return best;
   }
 
+  // Which larger body an orbit-placement drag would orbit if let go
+  // right here: the nearest valid larger body nearby, so dragging
+  // the body close to a different one visibly moves the ring to it.
+  // Valid means the same rules as any orbit: larger than the body, a
+  // star never orbits another star, and never a body that already
+  // circles this one. Nearby reaches farther around a star or black
+  // hole than around a planet, and far enough to place a large
+  // planet out in a big star's cold ring. No valid body nearby means
+  // no ring, and letting go there leaves the body free.
+  function orbitPlacementCandidate(body) {
+    var bodies = stars.concat(planets, blackHoles);
+    var best = null, bestDist = Infinity;
+    for (var i = 0; i < bodies.length; i++) {
+      var other = bodies[i];
+      if (other === body || gravityMass(other) <= gravityMass(body)) continue;
+      if (starOrbitingStar(body, other)) continue;
+      if (chainReaches(other, body)) continue;
+      var dx = body.x - other.x, dy = body.y - other.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      // Nearby is a real limit, not the whole screen: dragging the
+      // body well away from every larger body shows no ring, and
+      // letting go there leaves it free — that is also how an orbit
+      // is turned off now. The limit stretches for a large planet
+      // around a big star, whose cold ring sits far out.
+      var nearby = other.isPlanet
+        ? 210
+        : other.isBlackHole
+          ? 370
+          : 300 + Math.min(40, Math.sqrt(gravityMass(other)) * 4);
+      if (body.isPlanet && !body.isGasGiant && isStar(other)) {
+        nearby = Math.max(nearby, planetRingDist(body, other) + 50);
+      }
+      if (dist > nearby) continue;
+      if (dist < bestDist) { bestDist = dist; best = other; }
+    }
+    if (!best) return null;
+    return {
+      target: best,
+      dist: Math.max(bestDist, safeOrbitDist(body, best))
+    };
+  }
+
+  // Remember a placement body's orbit as it was when the drag
+  // started, so a cancelled drag (a pinch, a system interruption)
+  // puts it back exactly as it was instead of half-placed.
+  function orbitSnapshot(body) {
+    return {
+      orbitTarget: body.orbitTarget,
+      orbitDist: body.orbitDist,
+      orbitDistGoal: body.orbitDistGoal,
+      orbitRefBase: body.orbitRefBase,
+      zoneOrbit: body.zoneOrbit,
+      orbitAngle: body.orbitAngle,
+      orbitDir: body.orbitDir,
+      returnTarget: body.returnTarget,
+      returnDist: body.returnDist,
+      returnAge: body.returnAge,
+      returnDir: body.returnDir,
+      locked: body.locked
+    };
+  }
+
+  function restoreOrbitSnapshot(body, snap) {
+    if (!snap) return;
+    body.orbitTarget = snap.orbitTarget;
+    body.orbitDist = snap.orbitDist;
+    body.orbitDistGoal = snap.orbitDistGoal;
+    body.orbitRefBase = snap.orbitRefBase;
+    body.zoneOrbit = snap.zoneOrbit;
+    body.orbitAngle = snap.orbitAngle;
+    body.orbitDir = snap.orbitDir;
+    body.returnTarget = snap.returnTarget;
+    body.returnDist = snap.returnDist;
+    body.returnAge = snap.returnAge;
+    body.returnDir = snap.returnDir;
+    body.locked = snap.locked;
+    body.orbitRadialSpeed = 0;
+    if (body.orbitTarget) {
+      body.x = body.orbitTarget.x +
+               Math.cos(body.orbitAngle) * body.orbitDist;
+      body.y = body.orbitTarget.y +
+               Math.sin(body.orbitAngle) * body.orbitDist;
+    }
+  }
+
   // Two fingers on the space pinch to zoom in and out around the pinch
   // point (the world spot under the fingers' midpoint stays under it, so
   // sliding both fingers also slides the view). Starting a pinch cancels
@@ -1195,6 +1525,10 @@
       anchorX: screenToWorldX(midX), // world spot under the pinch point
       anchorY: screenToWorldY(midY)
     };
+    if (grab && grab.body && grab.body === orbitPlacementBody) {
+      restoreOrbitSnapshot(grab.body, grab.placementSnapshot);
+      orbitPlacementBody = null;
+    }
     grab = null; // a pinch is not a drag or a tap
   }
 
@@ -1230,7 +1564,17 @@
       offsetY: body ? body.y - wy : 0,
       startBodyX: body ? body.x : 0,
       startBodyY: body ? body.y : 0,
-      moved: false
+      moved: false,
+      // For an orbit-placement drag: the orbit as it was, and how
+      // fast the finger is moving, so the locked orbit circles the
+      // way it was dragged around its new parent.
+      placementSnapshot: body && body === orbitPlacementBody
+        ? orbitSnapshot(body) : null,
+      lastX: e.clientX,
+      lastY: e.clientY,
+      lastTime: e.timeStamp || 0,
+      velX: 0,
+      velY: 0
     };
   });
 
@@ -1245,6 +1589,10 @@
     if (!grab.moved &&
         (Math.abs(e.clientX - grab.startX) > 8 || Math.abs(e.clientY - grab.startY) > 8)) {
       grab.moved = true;
+      // Dragging some other body abandons a placement that was armed.
+      if (orbitPlacementBody && grab.body !== orbitPlacementBody) {
+        orbitPlacementBody = null;
+      }
       // Grab it where it is now, so it doesn't jump to the finger.
       if (grab.body) {
         grab.offsetX = grab.body.x - screenToWorldX(e.clientX);
@@ -1273,6 +1621,14 @@
       }
       grab.body.vx = 0;
       grab.body.vy = 0;
+      var moveDt = ((e.timeStamp || 0) - grab.lastTime) / 1000;
+      if (moveDt > 0.005) {
+        grab.velX = (e.clientX - grab.lastX) / viewScale / moveDt;
+        grab.velY = (e.clientY - grab.lastY) / viewScale / moveDt;
+        grab.lastX = e.clientX;
+        grab.lastY = e.clientY;
+        grab.lastTime = e.timeStamp || 0;
+      }
     }
   });
 
@@ -1280,7 +1636,65 @@
     if (!grab || e.pointerId !== grab.pointerId) return;
     var body = grab.body;
     var wasTap = tapped && !grab.moved;
+    var wasDrag = grab.moved;
+    var snapshot = grab.placementSnapshot;
+    var dragVelX = grab.velX, dragVelY = grab.velY;
     grab = null;
+    if (body && body === orbitPlacementBody) {
+      if (wasDrag && tapped) {
+        // Letting go ends placement: the ring disappears and the
+        // orbit locks around the body it was showing, at the
+        // distance it was dragged to, circling the way it was
+        // dragged. With no larger body nearby there was no ring,
+        // and the body is simply left free where it was let go.
+        var candidate = orbitPlacementCandidate(body);
+        orbitPlacementBody = null;
+        if (body.isPlanet && body.colony && body.colony.age >= 8 &&
+            body !== body.colony.capital) {
+          body.empirePull = false;
+          body.empireExempt =
+            !(candidate && candidate.target === body.colony.capital);
+        }
+        if (candidate) {
+          var keepDir = snapshot ? snapshot.orbitDir : body.orbitDir;
+          body.vx = dragVelX;
+          body.vy = dragVelY;
+          if (setOrbit(body, candidate.target, candidate.dist)) {
+            if (Math.abs(dragVelX) + Math.abs(dragVelY) < 12) {
+              body.orbitDir = keepDir;
+            }
+          } else {
+            body.orbitTarget = null;
+            body.returnTarget = null;
+            body.zoneOrbit = false;
+            body.orbitCooldown = 8;
+            body.vx = 0;
+            body.vy = 0;
+          }
+        } else {
+          body.orbitTarget = null;
+          body.returnTarget = null;
+          body.zoneOrbit = false;
+          body.orbitCooldown = 8; // no instant natural recapture
+          body.vx = 0;
+          body.vy = 0;
+        }
+        closeMenu();
+        return;
+      }
+      if (!tapped) {
+        // The drag was interrupted: put its orbit back as it was.
+        restoreOrbitSnapshot(body, snapshot);
+        orbitPlacementBody = null;
+        if (selected === body) updateMenu();
+        return;
+      }
+      // A plain tap on it instead of a drag cancels placement.
+      orbitPlacementBody = null;
+    } else if (orbitPlacementBody && (wasTap || wasDrag)) {
+      // Tapping or dragging anything else abandons the placement.
+      orbitPlacementBody = null;
+    }
     if (!wasTap) return;
     if (body) {
       if (selected === body) closeMenu();
@@ -1428,6 +1842,9 @@
       isBlackHole: true,
       x: x, y: y, vx: 0, vy: 0,
       mass: mass,
+      colony: null,     // set when it is an inhabited capital
+      inhabited: false, // an Interdimensional Age capital planet
+      cityDots: null,   // its little colony lights, once inhabited
       stateLabel: "Black hole", // for the info label
       stateSince: simTime,      // when it formed
       showInfo: false,          // small state/timer text showing over it
@@ -1439,6 +1856,10 @@
       phase: Math.random() * Math.PI * 2,
       orbitTarget: null,
       orbitDist: 0,
+      orbitDistGoal: 0,
+      orbitRefBase: 0,
+      zoneOrbit: false,
+      orbitRadialSpeed: 0,
       orbitAngle: 0,
       orbitDir: 1,
       returnTarget: null,
@@ -1757,6 +2178,7 @@
                   survivors[n].y - effect.blackHole.y,
                   survivors[n].x - effect.blackHole.x);
               }
+              clearZoneOrbit(survivors[n], effect.blackHole);
             } else {
               survivors[n].orbitTarget = null;
               survivors[n].orbitCooldown =
@@ -1873,6 +2295,7 @@
     }
     closeMenu();
     grab = null;
+    orbitPlacementBody = null;
     // A lock-on on either black hole rides along with the quasar.
     if (cameraTarget === a || cameraTarget === b) cameraTarget = quasar;
   }
@@ -2049,10 +2472,13 @@
     blackHoles = [];
     effects = [];
     ships = [];
+    bonds = [];
+    nextColonyId = 1;
     bursts = [];
     selected = null;
     menu.hidden = true;
     grab = null;
+    orbitPlacementBody = null;
     cancelInventoryDrag();
     cameraTarget = null;
     viewScale = 1;
@@ -2152,13 +2578,77 @@
     return bodyRadius(body) + bodyRadius(target) + 8;
   }
 
+  // A star's temperature zones grow with the star. The zone size is
+  // measured from its displayed (easing) mass, so when a star grows —
+  // aging a size step, merging, or feeding — its zones swell smoothly
+  // with its visible size instead of jumping, and planets orbiting it
+  // can be pushed outward at the same pace and stay in their zone.
+  function starZoneBase(star) {
+    var mass = star.displayMass || star.mass;
+    return 48 + 22 * Math.sqrt(mass) + coreRadius(mass);
+  }
+
+  // The outer edge of a star's hot zone for a planet of this size:
+  // bigger planets need their zones farther from the star. Inside it
+  // is hot, out to 1.75 times it is the habitable sweet spot, and
+  // beyond that is cold (see planetZone).
+  function starHotRadius(star, planetCount) {
+    return starZoneBase(star) *
+           Math.pow(Math.max(1, planetCount), 0.22);
+  }
+
+  // The ring a normal planet naturally settles into around a star,
+  // decided by its size: a small planet (1 combined) in the hot zone,
+  // a medium planet (2-3 combined) in the habitable zone, and a large
+  // planet (4 or more combined) in the cold zone. Each planet keeps
+  // its own slight offset within its ring, so a ring of planets is
+  // not all on exactly the same circle.
+  function planetRingDist(planet, star) {
+    var ratio = planet.count <= 1 ? 0.70
+              : planet.count <= 3 ? 1.34 : 2.08;
+    return starHotRadius(star, planet.count) * ratio *
+           (1 + (planet.ringJitter || 0));
+  }
+
+  // Mark a planet as naturally settled in its size's ring around a
+  // star: it eases out (or in) to that ring, and as the star grows
+  // the ring grows with it, pushing the planet outward so it stays
+  // in the same zone. When planets bump and combine into a bigger
+  // planet, this is set again for the new size, pushing the combined
+  // planet outward into its new correct ring.
+  function markZoneOrbit(planet, star) {
+    planet.zoneOrbit = true;
+    planet.orbitDistGoal = planetRingDist(planet, star);
+    planet.orbitRefBase = starZoneBase(star);
+  }
+
+  // A manually placed orbit (or any orbit that is not a natural zone
+  // ring) keeps whatever distance it was placed at — but if it is
+  // around a star, that distance still scales as the star grows, so
+  // the planet is pushed outward and stays in the same zone it was
+  // placed in instead of the growing zones overtaking it.
+  function clearZoneOrbit(body, target) {
+    body.zoneOrbit = false;
+    body.orbitDistGoal = body.orbitDist;
+    body.orbitRefBase = target && isStar(target)
+      ? starZoneBase(target) : 0;
+    body.orbitRadialSpeed = 0;
+  }
+
   function orbitalOmega(body, target, dist) {
     var softening = target.isBlackHole ? BLACK_HOLE_SOFTENING : SOFTENING;
     var accel = G * gravityMass(target) * dist /
                 Math.pow(dist * dist + softening, 1.5);
     var omega = Math.sqrt(accel / Math.max(dist, 1));
-    // A planet's locked orbit should visibly circle, not crawl.
-    if (body.isPlanet) omega = Math.max(omega, 22 / Math.max(dist, 1));
+    // A planet's locked orbit should visibly circle, not crawl, and
+    // each normal planet circles at its own slightly different speed
+    // so planets sharing a ring catch up, bump, and combine.
+    if (body.isPlanet) {
+      omega = Math.max(omega, 22 / Math.max(dist, 1));
+      if (!body.isGasGiant && body.orbitSpeedFactor) {
+        omega *= body.orbitSpeedFactor;
+      }
+    }
     // But never spin faster than the orbit speed cap, however massive
     // the target has grown: the circling speed stays normal.
     omega = Math.min(omega, MAX_ORBIT_SPEED / Math.max(dist, 1));
@@ -2230,6 +2720,7 @@
       }
       breakBody.orbitTarget = null;
       breakBody.returnTarget = null;
+      breakBody.zoneOrbit = false;
       breakBody.orbitCooldown = Math.max(breakBody.orbitCooldown || 0, 4);
       dampReleaseVelocity(breakBody);
     }
@@ -2265,6 +2756,10 @@
     body.orbitDir = angular < 0 ? -1 : 1;
     body.orbitTarget = target;
     body.orbitDist = dist;
+    // A fresh orbit starts as a placed distance; natural capture
+    // around a star marks it as a zone ring right after (see
+    // markZoneOrbit), and a merged planet is re-marked for its size.
+    clearZoneOrbit(body, target);
     body.orbitAngle = Math.atan2(dy, dx);
     body.returnTarget = null;
     body.locked = false; // orbiting means it has to be free to move
@@ -2294,6 +2789,7 @@
           body.orbitCooldown = Math.max(body.orbitCooldown || 0, 4);
           dampReleaseVelocity(body);
         } else {
+          var oldTarget = body.orbitTarget;
           body.orbitTarget = newBody;
           body.orbitAngle = Math.atan2(body.y - newBody.y, body.x - newBody.x);
           if (body.frozen) {
@@ -2306,6 +2802,23 @@
             body.orbitDist = Math.max(body.orbitDist, safeOrbitDist(body, newBody));
             body.x = newBody.x + Math.cos(body.orbitAngle) * body.orbitDist;
             body.y = newBody.y + Math.sin(body.orbitAngle) * body.orbitDist;
+          }
+          // The new parent may be a bigger star than the old one (a
+          // merge): a zone-ring planet re-aims at its ring around the
+          // new star, and a placed planet's distance scales with the
+          // new star's zones, so either way it eases outward and
+          // stays in its zone as the merged star finishes growing.
+          if (body.isPlanet && !body.isGasGiant && body.zoneOrbit &&
+              isStar(newBody)) {
+            markZoneOrbit(body, newBody);
+          } else if (body.isPlanet && isStar(newBody) &&
+                     isStar(oldTarget) && body.orbitRefBase) {
+            body.orbitDistGoal = (body.orbitDistGoal || body.orbitDist) *
+              starZoneBase(newBody) / body.orbitRefBase;
+            body.orbitRefBase = starZoneBase(newBody);
+            body.zoneOrbit = false;
+          } else {
+            clearZoneOrbit(body, newBody);
           }
         }
       }
@@ -2404,8 +2917,7 @@
     var best = null, bestRatio = Infinity, bestDist = Infinity, bestHotR = 1;
     for (var i = 0; i < stars.length; i++) {
       var star = stars[i];
-      var hotR = (48 + 22 * Math.sqrt(star.mass) + coreRadius(star.mass)) *
-                 Math.pow(planet.count, 0.22);
+      var hotR = starHotRadius(star, planet.count);
       var dx = planet.x - star.x, dy = planet.y - star.y;
       var dist = Math.sqrt(dx * dx + dy * dy);
       var ratio = dist / hotR;
@@ -2429,6 +2941,9 @@
     planet.lifeAge = 0;
     planet.ageTimer = 0;
     planet.war = null;
+    planet.colony = null;
+    planet.empirePull = false;
+    planet.empireSlot = null;
   }
 
   function startPlanetTransition(planet, toStage, duration, colors) {
@@ -2535,9 +3050,22 @@
       // there, colonized and Space Age ones included, not straight
       // back to life and never staying hot. Cooling in the cold
       // fades back to the gray moon, except a Space Age planet,
-      // whose people ride it out and land back on a life planet.
-      var dest = zone === "sweet" ? "water"
-               : planet.lifeAge >= 7 ? "life" : "moon";
+      // whose people ride it out and land back on a life planet, and
+      // except a large planet settled in its cold ring, which cools
+      // all the way into a frozen planet out there — even while it
+      // is still being pushed out through the sweet spot, so it
+      // never pauses as a water planet on its way to the cold. A
+      // medium planet settling into the habitable ring likewise
+      // cools toward water even while still out in the cold.
+      var settling = planet.zoneOrbit && planet.orbitTarget &&
+                     isStar(planet.orbitTarget);
+      var dest = settling && planet.count >= 4 && planet.lifeAge < 7
+                   ? "frozen"
+               : zone === "sweet" ? "water"
+               : planet.lifeAge >= 7 ? "life"
+               : settling && planet.count >= 2 && planet.count <= 3
+                   ? "water"
+               : "moon";
       var destColors = dest === "life" ? lifeColors(planet) : null;
       if (!tr) {
         startPlanetTransition(planet, dest, planet.count, destColors);
@@ -2550,6 +3078,20 @@
     }
 
     if (planet.stage === "water") {
+      // A water planet being pushed out to its cold ring does not
+      // form life in the sweet spot on its way through, and one
+      // settling into the habitable ring does not freeze over in
+      // the cold on its way in; both wait for their own zone.
+      if (planet.zoneOrbit && planet.orbitTarget &&
+          isStar(planet.orbitTarget) &&
+          ((planet.count >= 4 && zone === "sweet") ||
+           (planet.count >= 2 && planet.count <= 3 && zone === "cold"))) {
+        if (tr && tr.toStage === "life" && planet.count >= 4) {
+          planet.transition = null;
+          startPlanetTransition(planet, "water", 1.2);
+        }
+        return;
+      }
       if (zone === "sweet") {
         if (tr && tr.toStage === "frozen") {
           planet.transition = null;
@@ -2605,7 +3147,20 @@
       }
       return;
     }
-    // A moon in the sweet spot or the cold just stays a gray moon.
+    // A moon in the sweet spot or the cold just stays a gray moon —
+    // unless it naturally settled into its size's ring there: a
+    // medium planet in the habitable ring becomes a water planet
+    // (and then life through the usual chain), and a large planet
+    // in the cold ring freezes over. A manually placed moon still
+    // has to turn hot first, exactly as before.
+    if (!tr && planet.zoneOrbit && planet.orbitTarget &&
+        isStar(planet.orbitTarget)) {
+      if (zone === "sweet" && planet.count >= 2 && planet.count <= 3) {
+        startPlanetTransition(planet, "water", Math.max(2.5, planet.count));
+      } else if (zone === "cold" && planet.count >= 4) {
+        startPlanetTransition(planet, "frozen", 10);
+      }
+    }
   }
 
   // ---- Rings -------------------------------------------------------------
@@ -2685,29 +3240,38 @@
 
   // ---- Life ages, ships, colonization, and war ---------------------------
   // A life planet advances one age every ten seconds, whatever zone
-  // it drifts into, until the Space Age. Then small blue ships leave
-  // it for nearby planets (stars, black holes, and gas giants are
-  // ignored), locked onto their destination:
+  // it drifts into, until the Space Age, where it selects its colony
+  // color. Then small ships in that color leave it for nearby
+  // planets (stars, black holes, and gas giants are ignored),
+  // locked onto their destination:
   //   hot planet: ships land on it like any other planet, little
-  //     dots appear on its surface and multiply with each landing
-  //     until it has been made inhabitable, when the dots turn
-  //     white. It stays a hot planet while it is in the hot zone;
-  //     in the hospitable zone it cools to water, then life.
+  //     colony-colored dots appear on its surface and multiply with
+  //     each landing until it has been made inhabitable and joins
+  //     the colony. It stays a hot planet while it is in the hot
+  //     zone; in the hospitable zone it cools to water, then life.
   //   cold, stone, or water planet: ships land, dots multiply on
   //     it, ships start going back and forth in a trail, and it
   //     gradually turns inhabitable — green with white-blue if it
-  //     was cold, green with gray if it was stone.
+  //     was cold, green with gray if it was stone — and joins the
+  //     colony that claimed it.
   //   life planet: under Intelligent Life it becomes inhabitable
-  //     right away. Intelligent Life and the ages after it fight:
-  //     tiny explosions for five seconds, huge ones for ten in the
-  //     Nuclear Age, and huge ones for fifteen against another
-  //     Space Age planet, which then fades to a hot planet with
-  //     its people's dots on its surface, cools back to life, and
-  //     is instantly Space Age again. The explosions are little effects on the
-  //     target planet, much smaller than the planet itself.
+  //     right away and joins the colony. Intelligent Life and the
+  //     ages after it fight: tiny explosions for five seconds, huge
+  //     ones for ten in the Nuclear Age, and huge ones for fifteen
+  //     against another Space Age planet, which then fades to a hot
+  //     planet with its people's dots on its surface, cools back to
+  //     life, and is instantly Space Age again — now in the winner's
+  //     colony color. The higher level always wins a war between
+  //     different colonies, and if they are the same level the
+  //     attacking one wins, so a lower colony that attacks a higher
+  //     one loses its attacking planet to the defender's color.
+  //     Planets of the same colony color never fight;
+  //     they work together, with a path of ships going back and
+  //     forth between them that slowly gets more crowded over time.
   // Once a colonized planet is inhabitable it is in the Space Age
   // itself and starts sending its own ships.
-  var ships = []; // { x, y, mode, from, target } — travel or return
+  var ships = []; // { x, y, mode, from, target } — travel, return, or bond
+  var bonds = []; // { a, b, age, timer, dir } — same-colony ship paths
   var SHIP_RANGE = 560;      // px: how far counts as a nearby planet
   var SHIP_SPEED = 72;       // px per second
   var SHIP_INTERVAL = 2.2;   // seconds between launches
@@ -2718,20 +3282,41 @@
     return planets.indexOf(planet) !== -1;
   }
 
+  // A ship or bond endpoint is alive while its planet is, or while
+  // it is the inhabited black hole capital.
+  function shipEndpointAlive(body) {
+    return !!body && (planets.indexOf(body) !== -1 ||
+                      blackHoles.indexOf(body) !== -1);
+  }
+
+  // A bond between two planets of the same colony: a path of ships
+  // going back and forth that slowly gets more crowded over time,
+  // strengthening the bond between them.
+  function addBond(a, b) {
+    if (!a || !b || a === b) return;
+    for (var i = 0; i < bonds.length; i++) {
+      if ((bonds[i].a === a && bonds[i].b === b) ||
+          (bonds[i].a === b && bonds[i].b === a)) return;
+    }
+    bonds.push({ a: a, b: b, age: 0, timer: 0.8, dir: 1 });
+  }
+
   // A ship lands on a hot planet, like on any other planet: a little
-  // dot appears on its surface, and the dots multiply with each
-  // landing until the planet has been made inhabitable, when they
-  // turn white and it starts sending its own ships. No ships ever
-  // orbit a hot planet.
-  function landOnHotPlanet(planet, origin) {
+  // colony-colored dot appears on its surface, and the dots multiply
+  // with each landing until the planet has been made inhabitable,
+  // joins the colony that claimed it, and starts sending its own
+  // ships. No ships ever orbit a hot planet.
+  function landOnHotPlanet(planet, origin, colonyRef) {
     if (planet.frozen) return; // a frozen planet cannot be colonized
     if (!planet.hotColony) {
       planet.hotColony = {
         inhabitable: false, origin: origin || null,
+        colonyRef: colonyRef || (origin ? origin.colony : null),
         progress: 0, surfaceDots: 0
       };
     }
     if (origin) planet.hotColony.origin = origin;
+    if (colonyRef) planet.hotColony.colonyRef = colonyRef;
     if (planet.hotColony.inhabitable) return;
     planet.hotColony.progress =
       Math.min(1, planet.hotColony.progress + 1 / HOT_LANDINGS);
@@ -2743,30 +3328,43 @@
       planet.lifeAge = 7;
       planet.ageTimer = 0;
       planet.launchTimer = Math.min(planet.launchTimer, 1.5);
+      if (planet.hotColony.colonyRef) {
+        joinColony(planet, planet.hotColony.colonyRef,
+                   planet.hotColony.origin);
+      } else if (!planet.colony) {
+        foundColony(planet);
+      }
     }
   }
 
   // A colonized planet becomes inhabitable: instantly in the Space
-  // Age, with blue dots, sending its own ships from now on.
-  function makeInhabitable(planet, tint) {
+  // Age, joining the colony that claimed it (or founding its own if
+  // the claimants are gone), sending its own ships from now on.
+  function makeInhabitable(planet, tint, colonyRef, bondFrom) {
     if (planet.frozen) return; // a frozen planet cannot change state
     planet.stage = "life";
     planet.lifeAge = 7;
     planet.ageTimer = 0;
-    planet.colony = null;
+    planet.colonyProgress = null;
     planet.war = null;
     if (tint !== undefined) planet.colonizedTint = tint;
     planet.hasBeenHot = true;
     planet.smashHeat = false;
     planet.launchTimer = Math.min(planet.launchTimer, 1.2);
+    if (colonyRef) joinColony(planet, colonyRef, bondFrom);
+    else if (!planet.colony) foundColony(planet);
+    else planet.lifeAge = planet.colony.age;
     startPlanetTransition(planet, "life", 1.2, lifeColors(planet));
   }
 
   function startWar(target, attacker) {
     if (target.frozen || (attacker && attacker.frozen)) return;
+    // Same colony color: they never fight each other.
+    if (attacker && target.colony && attacker.colony === target.colony) return;
     var age = target.lifeAge;
     target.war = {
       attacker: attacker,
+      attackerColony: attacker ? attacker.colony : null,
       // Intelligent Life through the Industrial Age: small
       // explosions for five seconds. Nuclear Age: huge ones for
       // ten. Already Space Age: huge ones for fifteen.
@@ -2778,17 +3376,40 @@
 
   function endWar(target) {
     var wasSpaceAge = target.lifeAge >= 7;
+    var attacker = target.war ? target.war.attacker : null;
+    var attackerColony = target.war ? target.war.attackerColony : null;
     target.war = null;
+    // The higher level always wins, through the life ages, the
+    // Space Age, and the galactic ages; the same level goes to the
+    // attacker. A lower colony attacking a higher one loses: its
+    // attacking planet takes the defender's colony color and fades
+    // to hot and back, exactly as a losing defender would.
+    var attackerAge = attackerColony ? attackerColony.age
+                    : attacker ? attacker.lifeAge : 7;
+    var targetAge = target.colony ? target.colony.age : target.lifeAge;
+    if (attackerAge < targetAge) {
+      target.warCooldown = 25;
+      if (attacker && planetAlive(attacker) && target.colony) {
+        joinColony(attacker, target.colony, target);
+        attacker.stage = "hot";
+        attacker.smashHeat = false;
+        attacker.warRecovery = { phase: "fade" };
+        attacker.evacuated = true;
+        startPlanetTransition(attacker, "hot", 2);
+      }
+      return;
+    }
     if (!wasSpaceAge) {
-      // Upgraded instantly to the Space Age.
-      makeInhabitable(target, null);
+      // Upgraded instantly to the Space Age, in the winner's colony.
+      makeInhabitable(target, null, attackerColony, attacker);
       target.warCooldown = 25;
       return;
     }
-    // A Space Age loser slowly fades to a hot planet with its
-    // people's dots on its surface, then cools back to life (see
-    // warRecovery in updatePlanetTemperature) and is instantly
-    // Space Age again.
+    // A Space Age loser takes the winner's colony color, then slowly
+    // fades to a hot planet with its people's dots on its surface,
+    // cools back to life (see warRecovery in
+    // updatePlanetTemperature), and is instantly Space Age again.
+    if (attackerColony) joinColony(target, attackerColony, attacker);
     target.stage = "hot";
     target.smashHeat = false;
     target.warRecovery = { phase: "fade" };
@@ -2796,11 +3417,16 @@
     startPlanetTransition(target, "hot", 2);
   }
 
-  // A ship reaches its destination planet.
+  // A ship reaches its destination.
   function shipArrives(ship) {
     var target = ship.target;
     if (!target || target.isGasGiant || target.frozen) return;
-    if (ship.mode === "return") return; // home again; nothing changes
+    // Bond and return ships just complete the trip back and forth.
+    if (ship.mode === "return" || ship.mode === "bond") return;
+    // A ship flying into an inhabited black hole is simply taken in.
+    if (target.isBlackHole) return;
+    // Same colony color: friends, never a fight or a takeover.
+    if (ship.colonyRef && target.colony === ship.colonyRef) return;
 
     if (target.stage === "hot" || target.warRecovery) {
       // Ships land on a hot planet like any other: little dots
@@ -2810,7 +3436,7 @@
       // already dotted on it (or recovering from a war) needs no
       // colonists.
       if (!target.warRecovery && !target.evacuated) {
-        landOnHotPlanet(target, ship.from);
+        landOnHotPlanet(target, ship.from, ship.colonyRef);
       }
       return;
     }
@@ -2818,8 +3444,9 @@
     if (target.stage === "life") {
       if (target.war) return; // joins the fight
       if (target.lifeAge <= 2) {
-        // Under Intelligent Life: immediately inhabitable.
-        makeInhabitable(target, null);
+        // Under Intelligent Life: immediately inhabitable, joining
+        // the colony that claimed it.
+        makeInhabitable(target, null, ship.colonyRef, ship.from);
         target.warCooldown = 25;
       } else if (target.warCooldown <= 0) {
         startWar(target, ship.from);
@@ -2831,42 +3458,50 @@
 
     // A cold, stone, or water planet: the ship lands and the colony
     // grows. Dots multiply on the surface and ships start going
-    // back and forth until it turns inhabitable.
+    // back and forth until it turns inhabitable and joins the colony.
     var kind = target.stage === "frozen" ? "cold"
              : target.stage === "moon" ? "stone" : "water";
-    if (!target.colony) {
-      target.colony = {
-        origin: ship.from, kind: kind, progress: 0,
-        surfaceDots: 0, returnTimer: 1.2
+    if (!target.colonyProgress) {
+      target.colonyProgress = {
+        origin: ship.from, colonyRef: ship.colonyRef,
+        kind: kind, progress: 0, surfaceDots: 0, returnTimer: 1.2
       };
     }
-    target.colony.origin = ship.from;
-    target.colony.kind = kind;
-    target.colony.progress += 1 / COLONY_LANDINGS;
-    target.colony.surfaceDots = Math.min(14, target.colony.surfaceDots + 2);
-    if (target.colony.progress >= 1 - 1e-9) {
-      makeInhabitable(target, kind === "water" ? null : kind);
+    target.colonyProgress.origin = ship.from;
+    target.colonyProgress.colonyRef = ship.colonyRef;
+    target.colonyProgress.kind = kind;
+    target.colonyProgress.progress += 1 / COLONY_LANDINGS;
+    target.colonyProgress.surfaceDots =
+      Math.min(14, target.colonyProgress.surfaceDots + 2);
+    if (target.colonyProgress.progress >= 1 - 1e-9) {
+      makeInhabitable(target, kind === "water" ? null : kind,
+                      ship.colonyRef, ship.from);
     }
   }
 
   // Where a Space Age planet sends its next ship: the nearest nearby
-  // planet, finishing a colonization or war it started first, then
-  // uncolonized planets, then another Space Age planet to fight.
-  // Stars, black holes, and gas giants are ignored.
+  // planet, finishing a colonization or war its colony started
+  // first, then uncolonized planets, then a different colony's
+  // planet to fight. Its own colony is never a target: same-color
+  // planets work together instead. Stars, black holes, and gas
+  // giants are ignored.
   function chooseShipTarget(origin) {
     if (origin.frozen) return null; // a frozen planet sends no ships
     var best = null, bestCategory = 99, bestDist = Infinity;
     for (var i = 0; i < planets.length; i++) {
       var other = planets[i];
       if (other === origin || other.isGasGiant || other.frozen) continue;
+      if (origin.colony && other.colony === origin.colony) continue;
       var dx = other.x - origin.x, dy = other.y - origin.y;
       var dist = Math.sqrt(dx * dx + dy * dy);
       if (dist > SHIP_RANGE) continue;
       var category;
-      if (other.colony && other.colony.origin === origin) category = 0;
-      else if (other.war && other.war.attacker === origin) category = 1;
+      if (other.colonyProgress &&
+          other.colonyProgress.colonyRef === origin.colony) category = 0;
+      else if (other.war && other.war.attackerColony === origin.colony) category = 1;
       else if (other.war) continue; // someone else's war
-      else if (other.hotColony && !other.hotColony.inhabitable) category = 2;
+      else if (other.hotColony && !other.hotColony.inhabitable &&
+               other.hotColony.colonyRef === origin.colony) category = 2;
       else if (other.lifeAge < 7 && other.stage !== "hot") category = 3;
       else if (other.stage === "hot" && other.lifeAge < 7) category = 3;
       else if (other.stage === "life" && other.warCooldown <= 0) category = 4;
@@ -2880,26 +3515,288 @@
   }
 
   function launchShip(origin, target, mode) {
-    if (origin.frozen) return; // a frozen planet launches nothing
+    if (origin.frozen) return; // a frozen body launches nothing
     var dx = target.x - origin.x, dy = target.y - origin.y;
     var dist = Math.max(Math.sqrt(dx * dx + dy * dy), 1);
-    var r = planetBodyRadius(origin);
+    var r = origin.isBlackHole ? blackHoleRadius(origin)
+                               : planetBodyRadius(origin);
     ships.push({
       x: origin.x + dx / dist * (r + 2),
       y: origin.y + dy / dist * (r + 2),
       mode: mode || "travel",
-      from: origin, target: target
+      from: origin, target: target,
+      colonyRef: origin.colony || null,
+      color: colonyColorOf(origin)
     });
+  }
+
+  // The capital planet becomes an inhabited black hole: a black
+  // center with the colony's little lights on it, sucking in
+  // everything around it and growing, exactly like a normal black
+  // hole — bumping another black hole still makes a quasar. Its
+  // moons, ships, and bond paths carry over to it.
+  function transformCapital(colony) {
+    var capital = colony.capital;
+    if (!capital || capital.isBlackHole ||
+        planets.indexOf(capital) === -1) return;
+    var hole = makeBlackHole(capital.x, capital.y,
+                             40 + capital.count * 3);
+    hole.vx = capital.vx;
+    hole.vy = capital.vy;
+    hole.colony = colony;
+    hole.inhabited = true;
+    hole.cityDots = capital.cityDots;
+    hole.phase = capital.phase;
+    hole.locked = capital.locked;
+    hole.frozen = capital.frozen;
+    hole.showInfo = capital.showInfo;
+    hole.stateLabel = "Interdimensional Age";
+    hole.stateSince = simTime;
+    // It keeps circling whatever the capital circled, unless that
+    // would close a loop through one of its own moons.
+    if (capital.orbitTarget && !wouldCycle(hole, capital.orbitTarget) &&
+        !chainReaches(capital.orbitTarget, capital)) {
+      hole.orbitTarget = capital.orbitTarget;
+      hole.orbitDist = Math.max(capital.orbitDist,
+                                safeOrbitDist(hole, hole.orbitTarget));
+      hole.orbitAngle = capital.orbitAngle;
+      hole.orbitDir = capital.orbitDir;
+      clearZoneOrbit(hole, hole.orbitTarget);
+    } else if (capital.returnTarget &&
+               !wouldCycle(hole, capital.returnTarget) &&
+               !chainReaches(capital.returnTarget, capital)) {
+      hole.returnTarget = capital.returnTarget;
+      hole.returnDist = capital.returnDist;
+      hole.returnDir = capital.returnDir;
+      hole.returnAge = capital.returnAge;
+    }
+    planets.splice(planets.indexOf(capital), 1);
+    blackHoles.push(hole);
+    colony.capital = hole;
+    transferOrbiters(capital, hole);
+    var i;
+    for (i = 0; i < ships.length; i++) {
+      if (ships[i].from === capital) ships[i].from = hole;
+      if (ships[i].target === capital) ships[i].target = hole;
+    }
+    for (i = 0; i < bonds.length; i++) {
+      if (bonds[i].a === capital) bonds[i].a = hole;
+      if (bonds[i].b === capital) bonds[i].b = hole;
+    }
+    if (cameraTarget === capital) cameraTarget = hole;
+    if (selected === capital) selected = hole;
+    if (orbitPlacementBody === capital) orbitPlacementBody = hole;
+    if (grab && grab.body === capital) grab.body = hole;
+    startBurst(hole.x, hole.y, 54, colony.color);
+  }
+
+  // A gray planet built by a Galactic Industrial empire: gray with
+  // lots of colony-colored dots, orbiting the capital as a moon and
+  // joined to it by a bond path of ships.
+  function buildGrayPlanet(colony) {
+    var capital = colony.capital;
+    if (!capital) return;
+    var planet = makePlanet(capital.x, capital.y, 3, capital.vx, capital.vy);
+    planet.built = true;
+    planet.stage = "life";
+    planet.colonizedTint = "stone"; // stays inhabitable in the cold
+    planet.hasBeenHot = true;
+    planet.displayPrimary = [150, 150, 153];
+    planet.displaySecondary = [92, 92, 96];
+    planet.fadeAge = 0; // fades in beside the capital
+    planet.launchTimer = 2 + Math.random() * 2;
+    planets.push(planet);
+    joinColony(planet, colony, capital);
+    assignEmpireSlot(planet);
+    var angle = Math.random() * Math.PI * 2;
+    var dist = Math.max(empireMoonDist(colony, planet),
+                        safeOrbitDist(planet, capital));
+    planet.x = capital.x + Math.cos(angle) * dist;
+    planet.y = capital.y + Math.sin(angle) * dist;
+    if (setOrbit(planet, capital, dist)) {
+      planet.orbitAngle = angle;
+      planet.x = capital.x + Math.cos(angle) * planet.orbitDist;
+      planet.y = capital.y + Math.sin(angle) * planet.orbitDist;
+    }
+  }
+
+  // Colonies age together and run their empires: a full minute in
+  // the Space Age, then thirty seconds per galactic age. From the
+  // Galactic Empire Age, members are drawn in to orbit the capital
+  // as moons; from Galactic Industrial the empire builds gray
+  // planets; at Interdimensional the capital becomes an inhabited
+  // black hole. A frozen capital pauses its colony's clock.
+  function updateColonies(dt) {
+    var colonies = activeColonies();
+    for (var ci = 0; ci < colonies.length; ci++) {
+      var colony = colonies[ci];
+      var capital = ensureCapital(colony);
+      if (!capital) continue;
+      var members = colonyMembers(colony);
+      var i, member;
+
+      // Every member shares the colony's age and land color.
+      for (i = 0; i < members.length; i++) {
+        members[i].lifeAge = colony.age;
+      }
+
+      // The colony's own sun, for its shield to let through.
+      if (capital.orbitTarget && isStar(capital.orbitTarget)) {
+        colony.hostStar = capital.orbitTarget;
+      } else if (colony.hostStar && stars.indexOf(colony.hostStar) === -1) {
+        colony.hostStar = null;
+      }
+
+      // Age the colony: sixty seconds of Space Age, then thirty
+      // seconds each through the galactic ages. Pauses while the
+      // capital is frozen or at war.
+      var capitalAtWar = !capital.isBlackHole &&
+                         (capital.war || capital.warRecovery);
+      if (colony.age < 11 && !capital.frozen && !capitalAtWar) {
+        colony.ageTimer += dt;
+        var needed = colony.age === 7 ? 60 : 30;
+        while (colony.ageTimer >= needed && colony.age < 11) {
+          colony.ageTimer -= needed;
+          colony.age++;
+          needed = 30;
+          for (i = 0; i < members.length; i++) {
+            members[i].lifeAge = colony.age;
+          }
+          if (colony.age === 8) {
+            // Galactic Empire: every member gets its moon ring and
+            // starts being pulled in toward the capital.
+            for (i = 0; i < members.length; i++) {
+              if (members[i] !== capital) assignEmpireSlot(members[i]);
+            }
+            startBurst(capital.x, capital.y, 44, colony.color);
+          } else if (colony.age === 9) {
+            colony.buildTimer = Math.min(colony.buildTimer, 5);
+          } else if (colony.age === 10) {
+            // Remember its own sun so the shield lets it through.
+            if (!colony.hostStar) {
+              var bestStar = null, bestStarDist = Infinity;
+              for (i = 0; i < stars.length; i++) {
+                var sdx = stars[i].x - capital.x;
+                var sdy = stars[i].y - capital.y;
+                var sdist = Math.sqrt(sdx * sdx + sdy * sdy);
+                if (sdist < bestStarDist) {
+                  bestStarDist = sdist;
+                  bestStar = stars[i];
+                }
+              }
+              if (bestStar && bestStarDist < shieldRadius(colony) + 120) {
+                colony.hostStar = bestStar;
+              }
+            }
+          } else if (colony.age === 11) {
+            transformCapital(colony);
+            capital = colony.capital;
+          }
+        }
+      }
+
+      // Draw members in to orbit the capital as moons. A member the
+      // player placed elsewhere by hand, locked, or froze is left
+      // alone; one already orbiting the capital is home.
+      if (colony.age >= 8 && !capital.frozen) {
+        // The capital is the center: it never circles its own member.
+        if (capital.orbitTarget &&
+            capital.orbitTarget.colony === colony) {
+          capital.orbitTarget = null;
+          capital.zoneOrbit = false;
+          capital.orbitCooldown =
+            Math.max(capital.orbitCooldown || 0, 4);
+        }
+        if (capital.returnTarget &&
+            capital.returnTarget.colony === colony) {
+          capital.returnTarget = null;
+        }
+        for (i = 0; i < members.length; i++) {
+          member = members[i];
+          if (member === capital || member.frozen || member.locked ||
+              member.empireExempt || member.empirePull) continue;
+          if (member.orbitTarget === capital) continue;
+          assignEmpireSlot(member);
+          member.orbitTarget = null;
+          member.returnTarget = null;
+          member.zoneOrbit = false;
+          member.empirePull = true;
+        }
+      }
+
+      // Galactic Industrial and beyond: build gray planets with lots
+      // of dots, orbiting the capital. A gentle cap keeps the screen
+      // from flooding if an empire is left alone for a long time.
+      if (colony.age >= 9 && !capital.frozen) {
+        colony.buildTimer -= dt;
+        if (colony.buildTimer <= 0) {
+          colony.buildTimer = 14;
+          var builtCount = 0;
+          for (i = 0; i < members.length; i++) {
+            if (members[i].built) builtCount++;
+          }
+          if (builtCount < 5 && planets.length < 90) {
+            buildGrayPlanet(colony);
+          }
+        }
+      }
+
+      // Every member keeps a bond path to somewhere in its colony,
+      // so a lost capital or a merged planet never strands one.
+      for (i = 0; i < members.length; i++) {
+        member = members[i];
+        if (member === capital) continue;
+        var bonded = false;
+        for (var bi = 0; bi < bonds.length; bi++) {
+          var bond = bonds[bi];
+          var otherEnd = bond.a === member ? bond.b
+                       : bond.b === member ? bond.a : null;
+          if (otherEnd && otherEnd.colony === colony &&
+              shipEndpointAlive(otherEnd)) {
+            bonded = true;
+            break;
+          }
+        }
+        if (!bonded) addBond(capital, member);
+      }
+    }
+  }
+
+  // Bond paths: ships going back and forth between same-colony
+  // planets, slowly getting more crowded the longer the bond lasts.
+  function updateBonds(dt) {
+    for (var i = bonds.length - 1; i >= 0; i--) {
+      var bond = bonds[i];
+      if (!shipEndpointAlive(bond.a) || !shipEndpointAlive(bond.b) ||
+          !bond.a.colony || bond.a.colony !== bond.b.colony) {
+        bonds.splice(i, 1);
+        continue;
+      }
+      bond.age += dt;
+      bond.timer -= dt;
+      if (bond.timer > 0) continue;
+      // The path crowds over time: a ship every couple of seconds at
+      // first, down to a steady stream as the bond strengthens.
+      bond.timer = clampValue(2.6 * Math.exp(-bond.age / 50), 0.38, 2.6);
+      if (ships.length >= 235) continue;
+      var from = bond.dir > 0 ? bond.a : bond.b;
+      var to = bond.dir > 0 ? bond.b : bond.a;
+      bond.dir = -bond.dir;
+      if (from.frozen || to.frozen) continue;
+      var dx = to.x - from.x, dy = to.y - from.y;
+      if (dx * dx + dy * dy > 1200 * 1200) continue;
+      launchShip(from, to, "bond");
+    }
   }
 
   function updateCivilization(dt) {
     var i, planet;
 
-    // Ships whose planet is gone (merged, swallowed, shredded) go
-    // with it; a ship already on its way keeps flying even if the
+    // Ships whose destination is gone (merged, swallowed, shredded)
+    // go with it; a ship already on its way keeps flying even if the
     // planet that sent it is gone.
     for (i = ships.length - 1; i >= 0; i--) {
-      if (!planetAlive(ships[i].target)) ships.splice(i, 1);
+      if (!shipEndpointAlive(ships[i].target)) ships.splice(i, 1);
     }
 
     for (i = 0; i < planets.length; i++) {
@@ -2912,17 +3809,19 @@
       if (planet.frozen) continue;
       if (planet.warCooldown > 0) planet.warCooldown -= dt;
 
-      // A colony whose planet heats up stays dotted on its surface
-      // as a hot colony; a hot colony whose planet cools down
-      // carries on as a normal colony, dots and progress kept.
-      if (planet.colony && planet.stage === "hot") {
+      // A colonization whose planet heats up stays dotted on its
+      // surface as a hot colony; a hot colony whose planet cools
+      // down carries on as a normal colonization, dots and progress
+      // kept, still claimed by the same colony.
+      if (planet.colonyProgress && planet.stage === "hot") {
         planet.hotColony = {
           inhabitable: false,
-          origin: planet.colony.origin,
-          progress: planet.colony.progress,
-          surfaceDots: Math.max(1, planet.colony.surfaceDots)
+          origin: planet.colonyProgress.origin,
+          colonyRef: planet.colonyProgress.colonyRef,
+          progress: planet.colonyProgress.progress,
+          surfaceDots: Math.max(1, planet.colonyProgress.surfaceDots)
         };
-        planet.colony = null;
+        planet.colonyProgress = null;
       }
       if (planet.hotColony && !planet.warRecovery &&
           (planet.stage === "water" || planet.stage === "moon" ||
@@ -2936,11 +3835,13 @@
             // its people's dots on its surface meanwhile.
             planet.evacuated = true;
           } else {
-            makeInhabitable(planet, planet.colonizedTint);
+            makeInhabitable(planet, planet.colonizedTint,
+                            cooledColony.colonyRef, cooledColony.origin);
           }
         } else {
-          planet.colony = {
+          planet.colonyProgress = {
             origin: cooledColony.origin,
+            colonyRef: cooledColony.colonyRef,
             kind: planet.stage === "frozen" ? "cold"
                 : planet.stage === "moon" ? "stone" : "water",
             progress: Math.min(0.95, cooledColony.progress),
@@ -2949,12 +3850,14 @@
           };
         }
       }
-      // Life forming under a colony is under Intelligent Life, so
-      // the colonists make it inhabitable right away.
-      if (planet.colony && planet.stage === "life" &&
+      // Life forming under a colonization is under Intelligent
+      // Life, so the colonists make it inhabitable right away.
+      if (planet.colonyProgress && planet.stage === "life" &&
           planet.lifeAge <= 2 &&
-          !(planet.colony.origin && planet.colony.origin.frozen)) {
-        makeInhabitable(planet, null);
+          !(planet.colonyProgress.origin &&
+            planet.colonyProgress.origin.frozen)) {
+        makeInhabitable(planet, null, planet.colonyProgress.colonyRef,
+                        planet.colonyProgress.origin);
       }
       // A war ends early if the planet goes hot or freezes and its
       // life dies (Space Age wars play out in full).
@@ -2978,7 +3881,10 @@
       }
 
       // The ages advance every ten seconds, in or out of the sweet
-      // spot, pausing only while at war.
+      // spot, pausing only while at war. Reaching the Space Age on
+      // its own, a planet selects its colony color and founds a
+      // colony; from there the colony ages together (see
+      // updateColonies).
       if (planet.stage === "life" && planet.lifeAge >= 1 &&
           planet.lifeAge < 7 && !planet.war) {
         planet.ageTimer += dt;
@@ -2987,12 +3893,16 @@
           planet.lifeAge++;
           if (planet.lifeAge >= 7) {
             planet.launchTimer = Math.min(planet.launchTimer, 1);
+            if (!planet.colony) foundColony(planet);
           }
         }
       }
+      // Safety net: a Space Age planet always belongs to a colony.
+      if (planet.lifeAge >= 7 && !planet.colony) foundColony(planet);
 
-      // Land colors follow the age: the green darkens, then turns
-      // glowing white in the Space Age.
+      // Land colors follow the age: the green darkens, turns glowing
+      // white in the Space Age, then grayish yellow, orange, red,
+      // and blue through the galactic ages.
       if (planet.stage === "life" && !planet.transition) {
         var colors = lifeColors(planet);
         var blend = 1 - Math.exp(-dt * 2.5);
@@ -3002,21 +3912,24 @@
                                            colors.secondary, blend);
       }
 
-      // A colony in progress: colors gradually turn toward the
-      // inhabitable look, and ships go back and forth in a trail
+      // A colonization in progress: colors gradually turn toward
+      // the inhabitable look, and ships go back and forth in a trail
       // that grows more common as the colony grows.
-      if (planet.colony && !planet.transition &&
-          !(planet.colony.origin && planet.colony.origin.frozen)) {
-        var colony = planet.colony;
+      if (planet.colonyProgress && !planet.transition &&
+          !(planet.colonyProgress.origin &&
+            planet.colonyProgress.origin.frozen)) {
+        var colony = planet.colonyProgress;
         if (!colony.origin || !planetAlive(colony.origin)) {
-          // The settlers carry on by themselves.
+          // The settlers carry on by themselves, still in the color
+          // of the colony that sent them.
           colony.origin = null;
           colony.progress += dt / 25;
           colony.surfaceDots = Math.min(14,
             Math.floor(colony.progress * 14));
           if (colony.progress >= 1) {
             makeInhabitable(planet,
-              colony.kind === "water" ? null : colony.kind);
+              colony.kind === "water" ? null : colony.kind,
+              colony.colonyRef, null);
             colony = null;
           }
         }
@@ -3026,7 +3939,9 @@
             ? { primary: [175, 220, 248], secondary: [64, 176, 64] }
             : colony.kind === "stone"
             ? { primary: [150, 150, 153], secondary: [64, 176, 64] }
-            : lifeColors({ lifeAge: 7, colonizedTint: null });
+            : lifeColors({ lifeAge: colony.colonyRef
+                             ? colony.colonyRef.age : 7,
+                           colonizedTint: null });
           var targetPrimary = mixColor(base.primary, goal.primary,
                                        colony.progress);
           var targetSecondary = mixColor(base.secondary, goal.secondary,
@@ -3097,17 +4012,24 @@
       }
     }
 
+    // Colonies age, draw their moons in, build gray planets, and
+    // keep their bond paths of ships going back and forth.
+    updateColonies(dt);
+    updateBonds(dt);
+
     // Ships fly to their locked destination and land on it.
     for (i = ships.length - 1; i >= 0; i--) {
       var current = ships[i];
       // A ship whose home or destination is frozen hangs where it is
-      // until that planet is unfrozen, then carries on.
+      // until that body is unfrozen, then carries on.
       if (current.target.frozen ||
           (current.from && current.from.frozen)) continue;
       var dx = current.target.x - current.x;
       var dy = current.target.y - current.y;
       var dist = Math.sqrt(dx * dx + dy * dy);
-      var arriveDist = planetBodyRadius(current.target) + 2;
+      var arriveDist = (current.target.isBlackHole
+        ? blackHoleRadius(current.target)
+        : planetBodyRadius(current.target)) + 2;
       if (dist <= arriveDist + SHIP_SPEED * dt) {
         ships.splice(i, 1);
         shipArrives(current);
@@ -3119,11 +4041,13 @@
   }
 
   // ---- Physics -----------------------------------------------------------
-  // Stars slowly age: every thirty seconds each star advances one
-  // color stage, its mass stepping up to the next stage's threshold
-  // and its displayed size and color fading into the new stage the
-  // same way they do after a merge. A red supergiant aging past its
-  // stage goes supernova and leaves a nebula — one time in a hundred with a
+  // Stars slowly age: every thirty seconds each star grows by one
+  // size step, one merged-star worth of mass, its displayed size and
+  // color fading smoothly into the bigger star the same way they do
+  // after a merge — and its zones swelling with it, pushing orbiting
+  // planets outward so they stay in their zone. A red supergiant
+  // aging past its stage goes supernova and leaves a nebula — one
+  // time in a hundred with a
   // black hole born in it, behaving exactly like one from a big merge —
   // with anything orbiting it pulsed away to drift back, exactly as a
   // merge supernova does.
@@ -3132,14 +4056,14 @@
   function ageStars(dt) {
     for (var i = stars.length - 1; i >= 0; i--) {
       var star = stars[i];
-      // A frozen star does not age: it stays in its color stage
+      // A frozen star does not age: it stays exactly as it is
       // forever, its thirty-second clock paused, until unfrozen.
       if (star.frozen) continue;
       if (star.protostarAge !== null) continue;
       star.starAgeTimer = (star.starAgeTimer || 0) + dt;
       while (star.starAgeTimer >= STAR_AGE_TIME) {
         star.starAgeTimer -= STAR_AGE_TIME;
-        star.mass = nextStarStageMass(star.mass);
+        star.mass += 1; // one size step every thirty seconds
         if (star.mass >= SUPERNOVA_MASS) {
           stars.splice(i, 1);
           if (selected === star) closeMenu();
@@ -3303,6 +4227,68 @@
     for (i = 0; i < bodies.length; i++) {
       a = bodies[i];
       if (a.locked || a === held) { a.vx = 0; a.vy = 0; continue; }
+      // A Galactic Empire member being drawn in to its capital: it
+      // physically moves toward the capital as if pulled by gravity,
+      // spiraling in until it reaches its moon ring, then locks
+      // into orbit there. Frozen members and a frozen capital pause
+      // the pull; a member the player placed elsewhere is exempt.
+      if (a.isPlanet && a.empirePull && a.colony && !a.frozen &&
+          !a.empireExempt) {
+        var empireCapital = a.colony.capital;
+        if (!empireCapital || empireCapital === a ||
+            !shipEndpointAlive(empireCapital) ||
+            empireCapital.colony !== a.colony) {
+          a.empirePull = false;
+        } else if (a.orbitTarget === empireCapital) {
+          a.empirePull = false; // already home as a moon
+        } else if (!empireCapital.frozen) {
+          a.orbitTarget = null;
+          a.returnTarget = null;
+          var edx = a.x - empireCapital.x, edy = a.y - empireCapital.y;
+          var edist = Math.max(Math.sqrt(edx * edx + edy * edy), 1);
+          var moonDist = Math.max(empireMoonDist(a.colony, a),
+                                  safeOrbitDist(a, empireCapital));
+          if (Math.abs(edist - moonDist) < 9) {
+            var empireDir = (edx * (a.vy - empireCapital.vy) -
+                             edy * (a.vx - empireCapital.vx)) < 0 ? -1 : 1;
+            if (setOrbit(a, empireCapital, moonDist)) {
+              a.orbitDir = empireDir;
+              a.empirePull = false;
+              continue;
+            }
+            a.empirePull = false;
+            a.empireExempt = true; // could not lock in; leave it be
+          } else {
+            var eOmega = orbitalOmega(a, empireCapital, moonDist);
+            var eDir = (edx * (a.vy - empireCapital.vy) -
+                        edy * (a.vx - empireCapital.vx)) < 0 ? -1 : 1;
+            var radialWant = -clampValue((edist - moonDist) * 0.9, -70, 70);
+            var eWantVx = empireCapital.vx +
+              (-edy / edist) * eDir * eOmega * moonDist +
+              (edx / edist) * radialWant;
+            var eWantVy = empireCapital.vy +
+              (edx / edist) * eDir * eOmega * moonDist +
+              (edy / edist) * radialWant;
+            var eWantSpeed = Math.sqrt(eWantVx * eWantVx +
+                                       eWantVy * eWantVy);
+            if (eWantSpeed > 300) {
+              eWantVx *= 300 / eWantSpeed;
+              eWantVy *= 300 / eWantSpeed;
+            }
+            var eSteerX = eWantVx - a.vx, eSteerY = eWantVy - a.vy;
+            var eSteerLen = Math.sqrt(eSteerX * eSteerX +
+                                      eSteerY * eSteerY);
+            var eMaxSteer = 70 * dt; // a steady pull, never a snap
+            if (eSteerLen > eMaxSteer && eSteerLen > 0) {
+              eSteerX *= eMaxSteer / eSteerLen;
+              eSteerY *= eMaxSteer / eSteerLen;
+            }
+            a.vx += eSteerX;
+            a.vy += eSteerY;
+            continue;
+          }
+        }
+      }
       if (a.orbitTarget) continue;
       // A frozen body drifting back after a supernova is not steered
       // home while frozen; gravity alone moves it, and the trip back
@@ -3362,7 +4348,18 @@
           ? BLACK_HOLE_SOFTENING : SOFTENING;
         distSq = dx * dx + dy * dy + softening;
         dist = Math.sqrt(distSq);
-        force = G * gravityMass(b) / (distSq * dist);
+        // From the Galactic Industrial Age, an empire's negative
+        // gravity pushes other planets and gas giants away to
+        // protect itself — but not stars, not black holes, and not
+        // its own members. The inhabited black hole capital is the
+        // exception: it sucks everything in like a normal black hole.
+        if (a.isPlanet && b.colony && b.colony.age >= 9 &&
+            !b.isBlackHole && a.colony !== b.colony && dist < 340) {
+          var repelMass = 1.7 + (b.count || 1) * 0.12;
+          force = -G * repelMass / (distSq * dist);
+        } else {
+          force = G * gravityMass(b) / (distSq * dist);
+        }
         ax += dx * force;
         ay += dy * force;
       }
@@ -3386,7 +4383,10 @@
     for (i = 0; i < bodies.length; i++) {
       a = bodies[i];
       if (a.locked || a === held || a.orbitTarget) continue;
-      if (a.returnTarget) { capVelocity(a, 300); continue; }
+      if (a.returnTarget || a.empirePull) {
+        capVelocity(a, 300);
+        continue;
+      }
       var driftSpeed = Math.sqrt(a.vx * a.vx + a.vy * a.vy);
       var driftCap = maxDriftSpeed(a);
       if (driftSpeed > driftCap) {
@@ -3426,19 +4426,58 @@
             blackHoles.indexOf(a.orbitTarget.blackHole) !== -1) {
           a.orbitTarget = a.orbitTarget.blackHole;
           a.orbitDist = Math.max(a.orbitDist, safeOrbitDist(a, a.orbitTarget));
+          clearZoneOrbit(a, a.orbitTarget);
         } else {
           a.orbitTarget = null;
           continue;
         }
       }
       if (a === held) {
-        // Dragging an orbiting body re-sets its locked distance.
+        // Dragging an orbiting body re-sets its locked distance. That
+        // is a manual placement, so a planet dragged to a new distance
+        // around its star stays at that distance (still pushed
+        // outward as the star grows) instead of easing back to its
+        // natural ring. An orbit-placement drag decides on release.
         a.orbitDist = Math.max(
           Math.sqrt(Math.pow(a.x - a.orbitTarget.x, 2) +
                     Math.pow(a.y - a.orbitTarget.y, 2)),
           safeOrbitDist(a, a.orbitTarget));
         a.orbitAngle = Math.atan2(a.y - a.orbitTarget.y, a.x - a.orbitTarget.x);
+        if (a !== orbitPlacementBody) clearZoneOrbit(a, a.orbitTarget);
       } else {
+        // A planet orbiting a star eases toward its goal distance: a
+        // naturally settled planet toward its size's ring, and any
+        // planet outward as its star grows, because the goal scales
+        // with the star's swelling zones. That is what pushes hot,
+        // habitable, and cold planets outward together when the sun
+        // grows, each staying in its own zone, and what pushes a
+        // newly combined planet out to its new ring. The easing is
+        // smooth and capped, never a snap.
+        a.orbitRadialSpeed = 0;
+        if (a.isPlanet && isStar(a.orbitTarget)) {
+          var goalDist;
+          if (a.zoneOrbit && !a.isGasGiant) {
+            goalDist = planetRingDist(a, a.orbitTarget);
+            a.orbitDistGoal = goalDist;
+            a.orbitRefBase = starZoneBase(a.orbitTarget);
+          } else if (a.orbitDistGoal && a.orbitRefBase) {
+            goalDist = a.orbitDistGoal *
+              starZoneBase(a.orbitTarget) / a.orbitRefBase;
+          } else {
+            goalDist = a.orbitDist;
+            clearZoneOrbit(a, a.orbitTarget);
+          }
+          goalDist = Math.max(goalDist, safeOrbitDist(a, a.orbitTarget));
+          var radialDiff = goalDist - a.orbitDist;
+          if (Math.abs(radialDiff) > 0.01) {
+            var radialStep = radialDiff * (1 - Math.exp(-dt * 2.6));
+            var maxRadialStep = 48 * dt;
+            radialStep = clampValue(radialStep,
+                                    -maxRadialStep, maxRadialStep);
+            a.orbitDist += radialStep;
+            a.orbitRadialSpeed = dt > 0 ? radialStep / dt : 0;
+          }
+        }
         a.orbitAngle += a.orbitDir *
           orbitalOmega(a, a.orbitTarget, a.orbitDist) * dt;
       }
@@ -3456,8 +4495,11 @@
       a.x = target.x + Math.cos(a.orbitAngle) * a.orbitDist;
       a.y = target.y + Math.sin(a.orbitAngle) * a.orbitDist;
       var omega = orbitalOmega(a, target, a.orbitDist);
-      a.vx = target.vx - Math.sin(a.orbitAngle) * a.orbitDir * omega * a.orbitDist;
-      a.vy = target.vy + Math.cos(a.orbitAngle) * a.orbitDir * omega * a.orbitDist;
+      var radialSpeed = a.orbitRadialSpeed || 0;
+      a.vx = target.vx - Math.sin(a.orbitAngle) * a.orbitDir * omega * a.orbitDist +
+             Math.cos(a.orbitAngle) * radialSpeed;
+      a.vy = target.vy + Math.cos(a.orbitAngle) * a.orbitDir * omega * a.orbitDist +
+             Math.sin(a.orbitAngle) * radialSpeed;
       // A deep hierarchy adds each level's circling speed, but the
       // total is capped, so letting go of a deep moon never launches
       // it at runaway speed. Its position still follows its parent.
@@ -3487,6 +4529,49 @@
       }
     }
 
+    // A Hypergalactic empire's soft glowing shield blocks stars
+    // coming in: a star that reaches the bubble is set back on its
+    // edge and bounced outward, knocked out of any orbit it was in.
+    // The empire's own sun is let through, a held, locked, or frozen
+    // star is left where the player put it, and black holes are not
+    // blocked at all — only stars.
+    var shieldColonies = activeColonies();
+    for (i = 0; i < shieldColonies.length; i++) {
+      var shieldColony = shieldColonies[i];
+      if (shieldColony.age < 10 || !shieldColony.capital ||
+          !shipEndpointAlive(shieldColony.capital)) continue;
+      var shieldCenter = shieldColony.capital;
+      var shieldR = shieldRadius(shieldColony);
+      for (j = 0; j < stars.length; j++) {
+        a = stars[j];
+        if (a === held || a.locked || a.frozen) continue;
+        if (isEmpireHostStar(shieldColony, a)) continue;
+        dx = a.x - shieldCenter.x;
+        dy = a.y - shieldCenter.y;
+        dist = Math.sqrt(dx * dx + dy * dy);
+        var blockDist = shieldR + coreRadius(a.mass);
+        if (dist >= blockDist) continue;
+        var ux = dist > 0.01 ? dx / dist : 1;
+        var uy = dist > 0.01 ? dy / dist : 0;
+        a.x = shieldCenter.x + ux * blockDist;
+        a.y = shieldCenter.y + uy * blockDist;
+        var radialVel = (a.vx - shieldCenter.vx) * ux +
+                        (a.vy - shieldCenter.vy) * uy;
+        if (radialVel < 18) {
+          var bounce = (18 - radialVel) * 1.65;
+          a.vx += ux * bounce;
+          a.vy += uy * bounce;
+        }
+        capVelocity(a, MAX_BODY_SPEED);
+        if (a.orbitTarget || a.returnTarget) {
+          a.orbitTarget = null;
+          a.returnTarget = null;
+          a.zoneOrbit = false;
+          a.orbitCooldown = Math.max(a.orbitCooldown || 0, 4);
+        }
+      }
+    }
+
     // Sometimes an orbit starts on its own: a planet passing a larger
     // mass, or a smaller star passing a black hole, at a suitable
     // distance and moving mostly sideways at about orbital speed, can
@@ -3508,9 +4593,18 @@
     // back in and getting blown up. Only a planet headed almost
     // straight at the star, or blasting past far too fast, still flies
     // in and gets absorbed as before.
+    // A normal planet captured by a star does not stay at whatever
+    // distance it was caught: its size decides its zone, so it
+    // settles into its ring — small in the hot zone, medium in the
+    // habitable zone, large in the cold zone — easing there from
+    // where it was caught. Planets in a ring circle at slightly
+    // different speeds, bump, combine, and the bigger planet is
+    // pushed outward into its new ring, so a ring of small hot
+    // planets slowly merges and migrates outward through the zones.
     for (i = 0; i < bodies.length; i++) {
       a = bodies[i];
       if (a.isBlackHole || a.locked || a === held || a.frozen ||
+          a === orbitPlacementBody || a.empirePull ||
           a.orbitTarget || a.returnTarget || a.orbitCooldown > 0) continue;
       var targets = stars.concat(blackHoles, planets);
       var dominant = null, dominantScore = -1, dominantDist = 0;
@@ -3524,6 +4618,11 @@
         if (starOrbitingStar(a, b)) continue;
         // A planet only naturally captures a smaller planet.
         if (b.isPlanet && !a.isPlanet) continue;
+        // A Galactic Industrial empire's negative gravity pushes
+        // foreign planets away instead of letting them settle into
+        // orbit around one of its own.
+        if (a.isPlanet && b.isPlanet && b.colony && b.colony.age >= 9 &&
+            a.colony !== b.colony) continue;
         // Nothing is captured by a body that already circles it:
         // that loop is what spins up and slingshots the whole chain.
         if (chainReaches(b, a)) continue;
@@ -3536,9 +4635,15 @@
         var planetAroundStar = a.isPlanet && !a.isGasGiant && isStar(b);
         var minDist = safeOrbitDist(a, b) + (planetAroundStar ? 4 : 14);
         // A moon settles in fairly close to its larger planet. Bigger
-        // masses reach a little farther to capture what passes them.
+        // masses reach a little farther to capture what passes them,
+        // and a star reaches at least out to a planet's own size ring
+        // so a large planet passing through the cold zone of a big
+        // star can still be caught and settle there.
         var maxDist = (b.isPlanet ? 150 : (a.isPlanet ? 240 : 260)) +
                       Math.min(70, 10 * Math.sqrt(gravityMass(b)));
+        if (planetAroundStar) {
+          maxDist = Math.max(maxDist, planetRingDist(a, b) * 1.15 + 30);
+        }
         if (dist > maxDist) continue;
         var score = orbitPriority(a, b, dist);
         if (score <= dominantScore) continue;
@@ -3595,7 +4700,12 @@
       // star is the exception above: it captures much more readily.
       if (dominant && dominantQualifies &&
           Math.random() < dt * dominantCaptureRate) {
-        setOrbit(a, dominant, dominantDist);
+        if (setOrbit(a, dominant, dominantDist) &&
+            a.isPlanet && !a.isGasGiant && isStar(dominant)) {
+          // Caught by a star: settle into the ring its size decides,
+          // easing there from the distance it was caught at.
+          markZoneOrbit(a, dominant);
+        }
       }
     }
 
@@ -3659,7 +4769,9 @@
     // A planet that hits a star is swallowed, and the star gains only a
     // small fraction of mass: a tenth of a star per normal planet, half
     // a star per gas giant, accumulating toward its next level. Ten
-    // normal planets equal one full star merge.
+    // normal planets equal one full star merge. The exception is a
+    // Galactic Empire planet, which is immune to stars blowing it up:
+    // a star running into one is absorbed and makes it bigger instead.
     // Frozen stars and frozen planets never merge, and neither does
     // anything being held and dragged.
     starSwallow:
@@ -3682,6 +4794,24 @@
             impactDist > 0.01 ? eater.y + dy / impactDist * impactR : a.y,
             Math.min(30, 9 + planetCollisionRadius(a) * 0.9),
             starProfile(eater.mass).inner);
+          if (!a.isGasGiant && a.colony && a.colony.age >= 8) {
+            // Immune: the star is absorbed and the empire planet
+            // grows instead of being blown up. Anything that was
+            // orbiting the star now circles the planet that took it.
+            a.count += Math.max(1, Math.round(eater.mass * 0.5));
+            a.mergePulseAge = 0;
+            if (a.orbitTarget) {
+              a.orbitDist = Math.max(a.orbitDist,
+                                     safeOrbitDist(a, a.orbitTarget) + 6);
+            }
+            transferOrbiters(eater, a);
+            if (cameraTarget === eater) cameraTarget = a;
+            if (eater.showInfo) a.showInfo = true;
+            if (selected === eater) closeMenu();
+            if (grab && grab.body === eater) grab.body = null;
+            stars.splice(i, 1);
+            continue starSwallow;
+          }
           eater.mass += starMassValue(a);
           eater.mergePulseAge = 0; // slight pulse as it feeds
           transferOrbiters(a, eater);
@@ -3787,12 +4917,24 @@
               combinedPlanet.stateSince = simTime;
               // The smash kills life, unless a parent was in the
               // Space Age: its people stay dotted on the combined
-              // hot planet's surface until it cools.
+              // hot planet's surface until it cools, keeping the
+              // older parent's colony, age, and color. If a parent
+              // was its colony's capital, the combined planet is
+              // the capital now.
               if (a.lifeAge >= 7 || b.lifeAge >= 7) {
-                combinedPlanet.lifeAge = 7;
-                combinedPlanet.colonizedTint =
-                  a.lifeAge >= 7 ? a.colonizedTint : b.colonizedTint;
-                combinedPlanet.stateLabel = "Space Age";
+                var elder = a.lifeAge > b.lifeAge ? a
+                          : b.lifeAge > a.lifeAge ? b : bigger;
+                combinedPlanet.lifeAge = Math.max(a.lifeAge, b.lifeAge);
+                combinedPlanet.colonizedTint = elder.colonizedTint;
+                combinedPlanet.colony = elder.colony;
+                combinedPlanet.built = !!(a.built && b.built);
+                combinedPlanet.stateLabel =
+                  LIFE_AGE_NAMES[combinedPlanet.lifeAge];
+                if (elder.colony &&
+                    (elder.colony.capital === a ||
+                     elder.colony.capital === b)) {
+                  elder.colony.capital = combinedPlanet;
+                }
               }
               combinedPlanet.hasBeenHot = true;
               combinedPlanet.smashHeat = true;
@@ -3806,11 +4948,21 @@
             if (pAnchor) combinedPlanet.locked = true;
             planets.push(combinedPlanet);
             inheritOrbit(combinedPlanet, a, b);
+            if (!combinedPlanet.isGasGiant &&
+                combinedPlanet.orbitTarget &&
+                isStar(combinedPlanet.orbitTarget)) {
+              // Bigger now: pushed outward into the ring its new
+              // size decides, easing there from the parents' ring.
+              markZoneOrbit(combinedPlanet, combinedPlanet.orbitTarget);
+            }
             transferOrbiters(a, combinedPlanet);
             transferOrbiters(b, combinedPlanet);
             combinedPlanet.showInfo = !!(a.showInfo || b.showInfo);
             if (cameraTarget === a || cameraTarget === b) cameraTarget = combinedPlanet;
             if (selected === a || selected === b) selected = combinedPlanet;
+            if (orbitPlacementBody === a || orbitPlacementBody === b) {
+              orbitPlacementBody = combinedPlanet;
+            }
             if (grab && (grab.body === a || grab.body === b)) grab.body = combinedPlanet;
             planetMerged = true;
             break planetOuter;
@@ -3884,6 +5036,9 @@
               combined.showInfo = !!(a.showInfo || b.showInfo);
               if (cameraTarget === a || cameraTarget === b) cameraTarget = combined;
               if (selected === a || selected === b) selected = combined;
+              if (orbitPlacementBody === a || orbitPlacementBody === b) {
+                orbitPlacementBody = combined;
+              }
               if (grab && (grab.body === a || grab.body === b)) grab.body = combined;
               stars.push(combined);
               // Orbiting planets transfer to the resulting star.
@@ -4155,10 +5310,18 @@
     var glowAlpha = glowFor[planet.stage] || 0;
     var glowColor = glowColorFor[planet.stage] || primary;
     if (planet.stage === "life" && planet.lifeAge >= 7 &&
-        !planet.colonizedTint) {
-      // The Space Age land glows white, and so does the halo.
+        !planet.colonizedTint && !planet.built) {
+      // The Space Age land glows white, and so does the halo, tinted
+      // a little with the colony's color.
       glowAlpha = 0.65;
-      glowColor = mixColor(PLANET_COLORS.life.primary, [255, 255, 255], 0.55);
+      glowColor = mixColor(
+        mixColor(PLANET_COLORS.life.primary, [255, 255, 255], 0.55),
+        colonyColorOf(planet), 0.3);
+    }
+    if (planet.built && planet.stage === "life") {
+      // A built gray planet glows faintly in its colony's color.
+      glowAlpha = 0.4;
+      glowColor = colonyColorOf(planet);
     }
     if (planet.transition) {
       var gt = clampValue(planet.transition.elapsed /
@@ -4239,33 +5402,36 @@
       }
     }
 
-    // Glowing dots on the surface: city dots from the Empire Age on
-    // (yellow, then orange, then red, then blue), blue colonist dots
-    // multiplying while a planet is being colonized — on a hot
-    // planet too, turning white once it has been made inhabitable —
-    // and blue dots for Space Age people riding out a hot planet.
-    // A frozen Space Age planet keeps its blue dots.
+    // Glowing dots on the surface: white city dots counted by age —
+    // two, four, eight — then twelve in the colony's color from the
+    // Space Age on, and lots of them on a built gray planet.
+    // Colonist dots in the claiming colony's color multiply while a
+    // planet is being colonized, on a hot planet too, and Space Age
+    // people riding out a hot or frozen planet keep their dots.
     var dotCount = 0, dotColor = null;
     if ((planet.stage === "life" ||
          (planet.stage === "frozen" && planet.lifeAge >= 7)) &&
         LIFE_AGE_DOTS[planet.lifeAge]) {
-      dotCount = LIFE_AGE_DOTS[planet.lifeAge].count;
-      dotColor = LIFE_AGE_DOTS[planet.lifeAge].color;
-    } else if (planet.colony) {
-      dotCount = planet.colony.surfaceDots;
-      dotColor = [96, 190, 255];
+      dotCount = planet.built ? 20 : LIFE_AGE_DOTS[planet.lifeAge].count;
+      dotColor = planet.lifeAge >= 7 ? colonyColorOf(planet)
+                                     : [255, 255, 255];
+    } else if (planet.colonyProgress) {
+      dotCount = planet.colonyProgress.surfaceDots;
+      dotColor = planet.colonyProgress.colonyRef
+        ? planet.colonyProgress.colonyRef.color : [255, 255, 255];
     } else if (planet.hotColony) {
       dotCount = planet.hotColony.surfaceDots;
-      dotColor = planet.hotColony.inhabitable
-        ? [255, 255, 255] : [96, 190, 255];
+      dotColor = planet.hotColony.colonyRef
+        ? planet.hotColony.colonyRef.color : [255, 255, 255];
     } else if (planet.evacuated) {
-      dotCount = 14;
-      dotColor = [96, 190, 255];
+      dotCount = 12;
+      dotColor = colonyColorOf(planet);
     }
     if (dotCount > 0 && planet.cityDots) {
-      // Tiny pinpricks with only a slight glow, so the planet's own
-      // colors and land stay clearly visible underneath them.
-      var dotR = clampValue(r * 0.03, 0.45, 0.95);
+      // Small pinpricks with only a slight glow, big enough that the
+      // count itself reads — two dots, four, eight, twelve — while
+      // the planet's own colors and land stay visible underneath.
+      var dotR = clampValue(r * 0.055, 0.7, 1.6);
       for (var di = 0; di < Math.min(dotCount, planet.cityDots.length); di++) {
         var city = planet.cityDots[di];
         var cityX = x + city.x * r, cityY = y + city.y * r;
@@ -4288,27 +5454,39 @@
     ctx.arc(x, y, r - 0.5, 0, Math.PI * 2);
     ctx.stroke();
 
+    // Marked with its colony color: a thin glowing ring around every
+    // Space Age and galactic planet, so whose it is reads at a glance.
+    if (planet.colony && planet.lifeAge >= 7) {
+      ctx.strokeStyle = rgba(planet.colony.color, 0.55 * fade);
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.arc(x, y, r + 3.5, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+
     drawRingHalf(planet, r, fade, true);
     ctx.restore();
   }
 
-  // Space Age ships: small glowing blue dots flying between planets,
-  // going back and forth in a trail while a colony grows.
+  // Space Age ships: small glowing dots in their colony's color,
+  // flying between planets, going back and forth in a trail while a
+  // colony grows and along the bond paths between same-colony planets.
   function drawShips() {
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
     for (var i = 0; i < ships.length; i++) {
       var ship = ships[i];
+      var shipColor = ship.color || [96, 190, 255];
       var glow = ctx.createRadialGradient(ship.x, ship.y, 0,
                                           ship.x, ship.y, 6);
-      glow.addColorStop(0, "rgba(160,215,255,0.85)");
-      glow.addColorStop(0.35, "rgba(96,190,255,0.4)");
-      glow.addColorStop(1, "rgba(96,190,255,0)");
+      glow.addColorStop(0, rgba(mixColor(shipColor, [255, 255, 255], 0.45), 0.85));
+      glow.addColorStop(0.35, rgba(shipColor, 0.4));
+      glow.addColorStop(1, rgba(shipColor, 0));
       ctx.fillStyle = glow;
       ctx.beginPath();
       ctx.arc(ship.x, ship.y, 6, 0, Math.PI * 2);
       ctx.fill();
-      ctx.fillStyle = "rgba(190,228,255,0.98)";
+      ctx.fillStyle = rgba(mixColor(shipColor, [255, 255, 255], 0.55), 0.98);
       ctx.beginPath();
       ctx.arc(ship.x, ship.y, 1.8, 0, Math.PI * 2);
       ctx.fill();
@@ -4333,13 +5511,17 @@
     ctx.save();
     // The faint halo first, fading out to nothing; the black center is
     // drawn over it, so the middle stays pure black and only a soft
-    // white glow peeks out around the edge.
+    // white glow peeks out around the edge. An inhabited capital's
+    // halo is tinted with its colony color.
+    var haloColor = bh.inhabited
+      ? mixColor([255, 255, 255], colonyColorOf(bh), 0.45)
+      : [255, 255, 255];
     var haloR = r * 2.4;
     var halo = ctx.createRadialGradient(bh.x, bh.y, 0, bh.x, bh.y, haloR);
-    halo.addColorStop(0, "rgba(255,255,255," + (0.12 * spawn) + ")");
-    halo.addColorStop(0.42, "rgba(255,255,255," + (0.10 * spawn) + ")");
-    halo.addColorStop(0.65, "rgba(255,255,255," + (0.04 * spawn) + ")");
-    halo.addColorStop(1, "rgba(255,255,255,0)");
+    halo.addColorStop(0, rgba(haloColor, 0.12 * spawn));
+    halo.addColorStop(0.42, rgba(haloColor, 0.10 * spawn));
+    halo.addColorStop(0.65, rgba(haloColor, 0.04 * spawn));
+    halo.addColorStop(1, rgba(haloColor, 0));
     ctx.fillStyle = halo;
     ctx.beginPath();
     ctx.arc(bh.x, bh.y, haloR, 0, Math.PI * 2);
@@ -4348,7 +5530,72 @@
     ctx.beginPath();
     ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
     ctx.fill();
+    // The little colony lights appearing on the black hole, showing
+    // they have learned how to inhabit it.
+    if (bh.inhabited && bh.cityDots) {
+      var lightColor = colonyColorOf(bh);
+      var lightR = clampValue(r * 0.06, 0.8, 1.8);
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(bh.x, bh.y, r, 0, Math.PI * 2);
+      ctx.clip();
+      for (var li = 0; li < Math.min(18, bh.cityDots.length); li++) {
+        var light = bh.cityDots[li];
+        var lightX = bh.x + light.x * r * 0.92;
+        var lightY = bh.y + light.y * r * 0.92;
+        ctx.fillStyle = rgba(lightColor, 0.22 * spawn);
+        ctx.beginPath();
+        ctx.arc(lightX, lightY, lightR * 2.2, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = rgba(
+          mixColor(lightColor, [255, 255, 255], 0.35), 0.95 * spawn);
+        ctx.beginPath();
+        ctx.arc(lightX, lightY, lightR, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
     ctx.restore();
+  }
+
+  // A Hypergalactic empire's shield: a soft glowing bubble in its
+  // colony color around the capital and its moons, gently pulsing.
+  // It blocks stars coming in, but not black holes.
+  function drawEmpireShields(t) {
+    var colonies = activeColonies();
+    for (var i = 0; i < colonies.length; i++) {
+      var colony = colonies[i];
+      if (colony.age < 10 || !colony.capital ||
+          !shipEndpointAlive(colony.capital)) continue;
+      var center = colony.capital;
+      var shieldR = shieldRadius(colony) *
+                    (1 + 0.012 * Math.sin(t * 1.6 + colony.id));
+      var pulse = 0.75 + 0.25 * Math.sin(t * 1.6 + colony.id);
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      var fill = ctx.createRadialGradient(
+        center.x, center.y, shieldR * 0.55,
+        center.x, center.y, shieldR);
+      fill.addColorStop(0, rgba(colony.color, 0.015));
+      fill.addColorStop(0.82, rgba(colony.color, 0.045));
+      fill.addColorStop(1, rgba(colony.color, 0.10 * pulse));
+      ctx.fillStyle = fill;
+      ctx.beginPath();
+      ctx.arc(center.x, center.y, shieldR, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = rgba(colony.color, 0.10 * pulse);
+      ctx.lineWidth = 9;
+      ctx.beginPath();
+      ctx.arc(center.x, center.y, shieldR, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.strokeStyle = rgba(
+        mixColor(colony.color, [255, 255, 255], 0.35), 0.38 * pulse);
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      ctx.arc(center.x, center.y, shieldR, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
   }
 
   function drawNebula(effect, t) {
@@ -4711,6 +5958,51 @@
     }
   }
 
+  // The orbit-placement ring: while an armed body is being dragged,
+  // a glowing ring around whichever larger body it would orbit if
+  // let go there, at the distance it would orbit, with a bright
+  // point on the ring where it would sit. Moving the drag near a
+  // different body moves the ring to that body; no larger body
+  // nearby means no ring at all. It disappears the moment the body
+  // is let go, whether the orbit locks or the body is left free.
+  function drawOrbitPlacementRing(t) {
+    if (!orbitPlacementBody || !grab || !grab.moved ||
+        grab.body !== orbitPlacementBody) return;
+    var candidate = orbitPlacementCandidate(orbitPlacementBody);
+    if (!candidate) return;
+    var target = candidate.target;
+    var angle = Math.atan2(orbitPlacementBody.y - target.y,
+                           orbitPlacementBody.x - target.x);
+    var pulse = 0.75 + 0.25 * Math.sin(t * 5);
+    ctx.save();
+    ctx.lineCap = "round";
+    // Soft outer glow, then the bright ring itself. Line widths are
+    // divided by the zoom so the ring stays the same weight on
+    // screen however far in or out the view is.
+    ctx.beginPath();
+    ctx.arc(target.x, target.y, candidate.dist, 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(255, 232, 175," + (0.16 * pulse) + ")";
+    ctx.lineWidth = 7 / viewScale;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(target.x, target.y, candidate.dist, 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(255, 244, 214," + (0.85 * pulse) + ")";
+    ctx.lineWidth = 1.8 / viewScale;
+    ctx.shadowColor = "rgba(255, 232, 175, 0.9)";
+    ctx.shadowBlur = 10 / viewScale;
+    ctx.stroke();
+    // The spot on the ring where the body would sit if let go now
+    // (it only differs from the body itself when the drag is closer
+    // in than a safe orbit, and letting go would set it out here).
+    var spotX = target.x + Math.cos(angle) * candidate.dist;
+    var spotY = target.y + Math.sin(angle) * candidate.dist;
+    ctx.beginPath();
+    ctx.arc(spotX, spotY, 4.5 / viewScale, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(255, 250, 230, 0.95)";
+    ctx.fill();
+    ctx.restore();
+  }
+
   // The info details as smaller text over the body: its state or age
   // and how long it has been in it, ticking live. It keeps showing
   // whether or not the menu is open, until ? is tapped again. Drawn
@@ -4797,6 +6089,7 @@
                stars[i].protostarAge, stars[i].protostarTime,
                stars[i].mergePulseAge, stars[i].mergePulseTime);
     }
+    drawEmpireShields(t);
     for (i = 0; i < planets.length; i++) drawPlanet(planets[i], t);
     drawShips();
     // Black holes sit on top, their black centers covering what's behind.
@@ -4807,6 +6100,10 @@
     // The quasar sits on top of everything being sucked into it, and
     // its explosion fills the screen over the blank space it leaves.
     drawQuasar(t);
+    if (orbitPlacementBody && !bodyExists(orbitPlacementBody)) {
+      orbitPlacementBody = null;
+    }
+    drawOrbitPlacementRing(t);
     drawInfoLabels();
 
     // Whatever is being dragged out of the inventory follows the finger,
@@ -4826,7 +6123,16 @@
     }
 
     // The open menu follows its body; the simulation never pauses for it.
-    if (selected) updateMenu();
+    // While an orbit-placement drag is under way the icons step aside
+    // so the glowing ring is clear to see; letting go closes the menu.
+    if (selected) {
+      if (orbitPlacementBody && grab && grab.moved &&
+          grab.body === orbitPlacementBody) {
+        menu.hidden = true;
+      } else {
+        updateMenu();
+      }
+    }
   }
   requestAnimationFrame(frame);
 })();
