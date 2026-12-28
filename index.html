@@ -288,7 +288,7 @@
 <body>
   <h1 class="sr-only">Space Age</h1>
   <p class="sr-only">A space sandbox. Drag a red dwarf star, a gray moon planet, or a banded gas giant from the inventory into the empty space to place it, then watch gravity, orbits, life, and colonies unfold. Move with two fingers and pinch to zoom, or on a computer drag the empty space and use the scroll wheel. Zooming out goes past the normal stop as far as everything has spread, stopping where the whole universe fits on screen at once with buffer room around it.</p>
-  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash; an Interdimensional capital black hole instead locks on to any other Interdimensional black hole and gains speed faster and faster until it smashes into it and ends the universe. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around and use the scroll wheel to zoom. Zooming out goes past the normal stop as far as everything has spread, stopping where the whole universe fits on screen at once with buffer room around it; past the normal stop the smallest things — normal ships, impact bursts, age pulses, and nebula dust — stop showing, though hyperspeed ships stay visible from any distance, and bodies only a few pixels across become simple dots, so it does not get laggy, while every star, planet, gas giant, black hole, and nebula stays visible. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level usually wins, and if they are the same level the attacking one usually wins, but a planet that has made it to the Space Age has a one in three chance to win a war against it and not be taken, so a future galactic or interdimensional empire can survive instead of one super empire taking over the entire universe. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body updates — an age increases, a planet gets hot or gets cold, or any other state change — its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. If that happens while you have panned away, the update waits instead of playing unseen: when you pan back, everything that changed while you were gone fades its current state in over it the same way, then fades out. A planet a war starts on says At War, and a planet taken over in a war says Conquered followed by whatever age it is at, both right away and on the return if it happened while you were away. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes, and its planets send hyperspeed ships — normal-looking dots that fly to any planet anywhere in the universe in one second, slow at first, fast in the middle, and slowing to a stop at the end, visible from any distance — specifically to the highest-ranking, most intelligent planet, to claim it; an empire focuses on one planet at a time and can spam hyperships to that one planet, but once that planet has been claimed and comes back into orbit around the capital, the empire must wait ten seconds before it can collect another planet, so a new hypership claim starts at most once every ten seconds after the last collection. A claimed planet is pulled in to orbit the capital. They cannot claim an Interdimensional planet: sending a hypership to one instead alerts the Interdimensional colony instantly that they exist, making them its target. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, its planets and the black hole itself send the same hyperspeed ships out with the same one-planet focus and ten-second wait between collections, claiming planets and pulling them into its domain, its black hole locks on to any other Interdimensional black hole and gains speed faster and faster until it smashes into it, ending the universe, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Eight spacey background songs with different moods — Nebula Drift, Starlight Waltz, Deep Space Pulse, Crystal Orbit, Solar Wind, Void Hymn, Comet Run, and First Light — rotate throughout the game, each playing for two loops before crossfading into the next. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, and the song rotation starts over from the calm first song on the blank universe. Separate Music and SFX toggles in the top corner mute the music (the song rotation and the rebirth song) or the sound effects independently, so the music can be off while effects still play."></canvas>
+  <canvas id="space" aria-label="Empty space. Drag the red dwarf star, the gray moon planet, or the banded gas giant from the inventory to place them. Drag a placed star, planet, gas giant, or black hole to move it, or tap it for options, including an info label naming its current state and how long it has been in that state that stays over it after the menu closes, and a lock-on that keeps it in the center of the screen and follows it as it moves. Bigger bodies float around more slowly than smaller ones. Bodies prioritize orbiting larger masses over closer ones, though a moon close to a larger planet or gas giant stays with it. A smaller planet can orbit a larger planet or a gas giant. A gas giant itself can only orbit a star — never a planet, another gas giant, a black hole, or an empire capital. Stars never orbit other stars: gravity pulls them together and they merge into a bigger star, though a star can orbit a black hole. Black holes never orbit anything, including other black holes; when there is more than one black hole they slowly float toward each other, even through shields and other effects, until they smash; an Interdimensional capital black hole instead locks on to any other Interdimensional black hole and gains speed faster and faster until it smashes into it and ends the universe. Move around with two fingers: slide both fingers together to move the view, and pinch to zoom in and out. On a computer, drag the black empty space with the mouse to move around and use the scroll wheel to zoom. Zooming out goes past the normal stop as far as everything has spread, stopping where the whole universe fits on screen at once with buffer room around it; past the normal stop the smallest things — normal ships, impact bursts, age pulses, and nebula dust — stop showing, though hyperspeed ships stay visible from any distance, and bodies only a few pixels across become simple dots, so it does not get laggy, while every star, planet, gas giant, black hole, and nebula stays visible. When a star grows, planets orbiting it are pushed outward so they stay in the same temperature zone. A planet that naturally locks into orbit around a star settles by its size: small planets in the hot zone, medium planets in the habitable zone, and large planets in the cold zone, and planets orbit at slightly different speeds so they can bump, combine, and be pushed outward to their new ring. Tapping the orbit icon snaps the body into orbit around the closest celestial body and arms orbit placement so dragging it can move it onto a different body, and tapping orbit while it is orbiting turns its orbit off. Grabbing and holding a body in the same spot for a moment also turns on orbit placement without the menu: drag it and a glowing ring shows around whichever body it would orbit if let go there, and letting go locks that orbit or leaves it free if no valid body is nearby. Tapping or grabbing a body that is locked in orbit shows its orbital ring around the body it is orbiting while it is selected or being dragged, so what it is locked onto is clear. A planet turns hot near a star or when planets smash together, then cools into water and then life in the sweet spot farther out, or back to a gray moon in the cold. Life advances through Life Begins, Complex Life, Intelligent Life, Empire Age with two white city dots, Industrial Age with four, Nuclear Age with eight, and Space Age with twelve dots in its own colony color; Space Age planets send ships in their colony color to nearby planets to colonize them or go to war with life there, planets of the same colony color never fight and instead keep a path of ships going back and forth that slowly gets more crowded, and a planet claimed in colonization or war takes the winner's colony color; when different colonies war the higher level usually wins, and if they are the same level the attacking one usually wins, but a planet that has made it to the Space Age has a one in three chance to win a war against it and not be taken, so a future galactic or interdimensional empire can survive instead of one super empire taking over the entire universe. Each time a planet progresses to a new age, a little pulse ring expands around it. Whenever a planet or other celestial body updates — an age increases, a planet gets hot or gets cold, or any other state change — its details fade in as plain text over it for about two seconds, then fade out, with no timer and no circle around the text. If that happens while you have panned away, the update waits instead of playing unseen: when you pan back, everything that changed while you were gone fades its current state in over it the same way, then fades out. A planet a war starts on says At War, and a planet taken over in a war says Conquered followed by whatever age it is at, both right away and on the return if it happened while you were away. After a full minute in the Space Age a colony enters the Galactic Empire Age, then every thirty seconds the Galactic Industrial Age, the Hypergalactic Age, and the Interdimensional Age, its land turning opaque grayish yellow, then grayish orange, then grayish red, then grayish blue. In the Galactic Empire Age colonized planets are pulled toward the capital and lock into orbit as its moons, and empire planets are immune to stars blowing them up: a star running into one is absorbed and makes it bigger instead. In the Galactic Industrial Age the empire builds gray planets with lots of colony-colored dots that orbit the capital, and negative gravity pushes other planets and gas giants away from the empire, but not stars. In the Hypergalactic Age a soft glowing shield around the empire blocks stars coming in, but not black holes. Aging into the Hypergalactic Age does not by itself unlock hyperspace: to discover and use hyperspace the empire must first claim a nearby gas giant with normal ships — colony-colored dots multiply on it, then it wears a ring in the colony color — and then it consumes that claimed gas giant, which buys exactly twenty seconds of hyperspace, shown by the shield glowing brighter. Only during those twenty seconds do its planets send hyperspeed ships — normal-looking dots that fly to any planet anywhere in the universe in one second, slow at first, fast in the middle, and slowing to a stop at the end, visible from any distance — specifically to the highest-ranking, most intelligent planet, to claim it; an empire focuses on one planet at a time and can spam hyperships to that one planet, but once that planet has been claimed and comes back into orbit around the capital, the empire must wait ten seconds before it can collect another planet, so a new hypership claim starts at most once every ten seconds after the last collection. When the twenty seconds run out the hyperships stop — a claim already in progress waits where it is — until the empire claims and consumes another gas giant for twenty more seconds; an extra gas giant claimed meanwhile is held in reserve and consumed when the current hyperspace runs out. While it has no hyperspace, its planets go back to sending normal ships to nearby planets, and to a nearby gas giant first whenever one is in reach. A claimed planet is pulled in to orbit the capital. They cannot claim an Interdimensional planet: sending a hypership to one instead alerts the Interdimensional colony instantly that they exist, making them its target. In the Interdimensional Age the capital planet becomes an inhabited black hole with little colony lights on it that sucks in everything and grows, its planets and the black hole itself send the same hyperspeed ships out under the same gas-giant fuel rule — twenty seconds of hyperspace per claimed gas giant consumed, and normal ships to claim the next one while unfueled — with the same one-planet focus and ten-second wait between collections, claiming planets and pulling them into its domain, its black hole locks on to any other Interdimensional black hole and gains speed faster and faster until it smashes into it, ending the universe, and bumping another black hole still makes a quasar. A gas giant never gets water or life. A planet smashing into a gas giant shreds into a faint ring around it, brighter with each added planet; a smaller colder planet smashing into a larger warmer planet gives it a ring the same way and turns it temporarily hot. A little explosion shows when a planet bumps into a star or planets collide. Stars slowly age on their own, growing by one size step every thirty seconds from red dwarf through orange, yellow, yellow-white, white, blue-white, blue, and blue giant to red supergiant, then going supernova and leaving a nebula, with a one in a hundred chance a black hole is born in the nebula when a red supergiant ages out that way. Merging stars to twenty-five makes a supernova and a nebula that stays until a black hole vacuums it up; merging to forty or more leaves a black hole. Five nebulas overlapping each other collapse together into a black hole at their center, consuming the five clouds. A nebula spewing out new bodies sometimes spews out a gas giant instead of a star or planet. If two black holes smash into each other they become a quasar: a huge pulsing black hole with nebula clouds flowing around it that sucks in everything everywhere, speeding up faster and faster as it devours, then resumes normal speed as it shrinks into a tiny bright point and explodes in stars and glowing powder that fades away, leaving blank space to start over. A frozen body stays in its frozen state forever until it is unfrozen: it does not age, change state, or act, and it loses its gravitational pull, so nothing else gets pulled toward it or newly captured into orbit around it — but anything already locked in orbit around it stays locked in orbit and keeps circling it. A frozen black hole never merges, so freezing one keeps two black holes apart. Sound effects play when a body is placed, a menu is tapped, an orbit locks, planets bump, stars merge, life begins, and for supernovas and black holes. Eight spacey background songs with different moods — Nebula Drift, Starlight Waltz, Deep Space Pulse, Crystal Orbit, Solar Wind, Void Hymn, Comet Run, and First Light — rotate throughout the game, each playing for two loops before crossfading into the next. During the quasar ending the background music turns completely off and a rebirth song synced to the animation plays instead: a minor tense pulse speeding up as everything spirals in, a rising sweep as it collapses to the tiny point, a deep boom as it explodes into stars and powder, then sparkle arpeggios and peaceful major pads as the stars fade to blank, and the song rotation starts over from the calm first song on the blank universe. Separate Music and SFX toggles in the top corner mute the music (the song rotation and the rebirth song) or the sound effects independently, so the music can be off while effects still play."></canvas>
 
   <div id="star-menu" hidden>
     <div id="selected-ring" aria-hidden="true"></div>
@@ -1798,7 +1798,11 @@
   // minute in the Space Age brings the Galactic Empire Age, then
   // thirty seconds each to Galactic Industrial, Hypergalactic, and
   // Interdimensional, when the capital planet becomes an inhabited
-  // black hole. The founder planet is the capital; if it is lost, the
+  // black hole. Aging into the Hypergalactic Age does not by itself
+  // unlock hyperspace: the empire must claim a gas giant with
+  // normal ships and consume it, and each claimed giant consumed
+  // buys exactly twenty seconds of hyperspace (see landOnGasGiant
+  // and updateHyperFuel). The founder planet is the capital; if it is lost, the
   // biggest remaining member takes its place and the colony carries on.
   var COLONY_COLORS = [
     [255, 80, 180], [0, 220, 255], [120, 255, 80], [255, 170, 0],
@@ -1872,7 +1876,9 @@
       targetColony: null, // a colony that poked it and is now hunted
       hyperTimer: 1,   // seconds toward the capital's next hypership
       hyperTarget: null, // the one planet being claimed by hyperships
-      hyperCooldown: 0   // seconds to wait before claiming another
+      hyperCooldown: 0,  // seconds to wait before claiming another
+      hyperFuel: 0     // seconds of hyperspace left from a consumed
+                       // claimed gas giant (see consumeClaimedGasGiant)
     };
     planet.colony = colony;
     planet.lifeAge = 7;
@@ -1994,12 +2000,28 @@
   // Just the age or state, simple and short.
   function currentStateLabel(body) {
     if (body.isBlackHole) {
-      return body.inhabited ? "Interdimensional Age" : "Black hole";
+      if (!body.inhabited) return "Black hole";
+      // The capital says when its hyperspace is actually running.
+      return body.colony && body.colony.hyperFuel > 0
+        ? "Interdimensional Age \u00b7 Hyperspace"
+        : "Interdimensional Age";
     }
-    if (body.isGasGiant) return "Gas giant";
+    if (body.isGasGiant) {
+      if (body.claimedBy) return "Gas giant \u00b7 Claimed";
+      if (body.gasClaim) return "Gas giant \u00b7 Claiming";
+      return "Gas giant";
+    }
     if (body.isPlanet) {
       if (body.war) return "At War";
-      if (body.lifeAge >= 1) return LIFE_AGE_NAMES[body.lifeAge];
+      if (body.lifeAge >= 1) {
+        // A Hypergalactic capital says when its twenty seconds of
+        // hyperspace from a consumed gas giant are running.
+        if (body.colony && body.colony.capital === body &&
+            body.colony.age >= 10 && body.colony.hyperFuel > 0) {
+          return LIFE_AGE_NAMES[body.lifeAge] + " \u00b7 Hyperspace";
+        }
+        return LIFE_AGE_NAMES[body.lifeAge];
+      }
       if (body.colonyProgress || body.hotColony) return "Colonizing";
       return body.stage.charAt(0).toUpperCase() + body.stage.slice(1);
     }
@@ -2303,6 +2325,10 @@
       empirePull: false,               // being pulled in to orbit the capital
       empireExempt: false,             // the player placed it elsewhere
       colonyProgress: null,            // being colonized by Space Age ships
+      gasClaim: null,                  // gas giant: { colonyRef, progress,
+                                       // surfaceDots } while being claimed
+      claimedBy: null,                 // gas giant: colony that claimed it
+      claimAge: 0,                     // seconds since it was claimed
       hotColony: null,                 // colonists' dots on it while it is hot
       war: null,                       // Space Age ships at war with its life
       warRecovery: null,               // cooling back after a Space Age war
@@ -2330,8 +2356,11 @@
   // The third celestial body: a gas giant, a much larger planet with
   // tan, orange, and white bands like Jupiter. It has no surface, so it
   // never gets a water stage or life; it just stays a gas giant. It
-  // lives in the planets list, so dragging, the tap menu, orbiting, and
-  // being swallowed all work the same as for a normal planet.
+  // lives in the planets list, so dragging, the tap menu, and being
+  // swallowed all work the same as for a normal planet — but it can
+  // only ever orbit a star (see canOrbit), and a Hypergalactic empire
+  // claims it with normal ships and consumes it for twenty seconds
+  // of hyperspace (see landOnGasGiant).
   function makeGasGiant(x, y, count, vx, vy) {
     var giant = makePlanet(x, y, count, vx, vy);
     giant.isGasGiant = true;
@@ -2453,13 +2482,17 @@
   // not another black hole. They are the top of the hierarchy:
   // other bodies orbit them, and when there is more than one they
   // slowly float toward each other instead (see
-  // driftBlackHolesTogether). Every way of attaching a body to an
-  // orbit or a trip back checks this, so no menu tap, hold,
-  // natural capture, merge, swallow, transfer, or transformation
-  // can sneak a black hole into orbit either.
+  // driftBlackHolesTogether). A gas giant only ever orbits a star —
+  // never a planet, another gas giant, a black hole, a nebula, or an
+  // empire capital — though smaller planets can still orbit it.
+  // Every way of attaching a body to an orbit or a trip back checks
+  // this, so no menu tap, hold, natural capture, merge, swallow,
+  // transfer, empire pull, or transformation can sneak a black hole
+  // into orbit, or a gas giant into orbit around anything but a star.
   function canOrbit(body, target) {
     return !!body && !!target && body !== target &&
            !body.isBlackHole && !starOrbitingStar(body, target) &&
+           (!body.isGasGiant || isStar(target)) &&
            !wouldCycle(body, target);
   }
 
@@ -2590,7 +2623,10 @@
                           orbiting || placing ? "true" : "false");
     var orbitLabel = selected.isBlackHole
       ? "Black holes never orbit anything"
-      : orbiting
+      : selected.isGasGiant && !orbiting && !placing &&
+          !closestOrbitTarget(selected)
+        ? "Gas giants only orbit stars"
+        : orbiting
         ? "Turn its orbit off"
         : placing
           ? "Cancel orbit placement"
@@ -2795,7 +2831,8 @@
   // it — the player can put it on whatever they want, larger or
   // smaller. The only refusals are the standing ones: a black
   // hole never orbits anything, a star never orbits another star,
-  // and never a body that already circles this one. Nearby
+  // a gas giant only orbits a star, and never a body that already
+  // circles this one. Nearby
   // reaches farther around a star or black hole than around a
   // planet, and far enough to place a large planet out in a big
   // star's cold ring. No valid body nearby means no ring, and
@@ -4782,7 +4819,9 @@
   // A life planet advances one age every ten seconds, whatever zone
   // it drifts into, until the Space Age, where it selects its colony
   // color. Then small ships in that color leave it for nearby
-  // planets (stars, black holes, and gas giants are ignored),
+  // planets (stars and black holes are ignored, and gas giants too
+  // until the Hypergalactic Age, when claiming one is how the
+  // empire earns hyperspace — see landOnGasGiant),
   // locked onto their destination:
   //   hot planet: ships land on it like any other planet, little
   //     colony-colored dots appear on its surface and multiply with
@@ -4824,6 +4863,9 @@
   var COLONY_LANDINGS = 7;   // landings to make a planet inhabitable
   var HOT_LANDINGS = 10;     // landings to make a hot planet inhabitable
   var HYPER_CLAIM_COOLDOWN = 10; // seconds between hypership collections
+  var HYPER_FUEL_TIME = 20;      // seconds of hyperspace per claimed
+                                 // gas giant consumed
+  var GAS_CLAIM_LANDINGS = 7;    // normal-ship landings to claim one
   var SPACE_AGE_DEFENSE_CHANCE = 1 / 3; // a Space Age defender holds
 
   function planetAlive(planet) {
@@ -4999,10 +5041,62 @@
     showUpdateFlash(target);
   }
 
+  // Is this colony still on the board — a member planet, or its
+  // inhabited black hole capital? A claim left behind by a colony
+  // that is gone no longer holds its gas giant.
+  function colonyAlive(colony) {
+    if (!colony) return false;
+    if (colonyMembers(colony).length > 0) return true;
+    return !!(colony.capital && colony.capital.isBlackHole &&
+              blackHoles.indexOf(colony.capital) !== -1 &&
+              colony.capital.colony === colony);
+  }
+
+  // A normal ship lands on a gas giant. Only a Hypergalactic or
+  // Interdimensional empire claims gas giants, and only with normal
+  // ships: aging into the Hypergalactic Age does not by itself
+  // unlock hyperspace. Colony-colored dots multiply on the giant
+  // with each landing, like a colonization; after enough landings
+  // the giant is claimed — it wears a ring in the colony color —
+  // and the empire consumes it for twenty seconds of hyperspace
+  // (see updateHyperFuel). The first colony to start claiming a
+  // giant holds it: another empire's ships landing there do
+  // nothing, and a claimed giant cannot be stolen. A claim whose
+  // colony has died out lapses and the giant can be claimed anew.
+  function landOnGasGiant(ship) {
+    var giant = ship.target, colony = ship.colonyRef;
+    if (!giant || giant.frozen || !colony || colony.age < 10) return;
+    if (giant.claimedBy && !colonyAlive(giant.claimedBy)) {
+      giant.claimedBy = null;
+      giant.claimAge = 0;
+    }
+    if (giant.claimedBy) return; // claimed already; not stealable
+    if (giant.gasClaim && !colonyAlive(giant.gasClaim.colonyRef)) {
+      giant.gasClaim = null;
+    }
+    if (giant.gasClaim && giant.gasClaim.colonyRef !== colony) return;
+    if (!giant.gasClaim) {
+      giant.gasClaim = { colonyRef: colony, progress: 0, surfaceDots: 0 };
+    }
+    giant.gasClaim.progress = Math.min(1,
+      giant.gasClaim.progress + 1 / GAS_CLAIM_LANDINGS);
+    giant.gasClaim.surfaceDots = Math.min(14, Math.max(1,
+      Math.round(giant.gasClaim.progress * 14)));
+    if (giant.gasClaim.progress >= 1 - 1e-9) {
+      giant.gasClaim = null;
+      giant.claimedBy = colony;
+      giant.claimAge = 0;
+      startBurst(giant.x, giant.y, 46, colony.color);
+      playSound("life");
+      showUpdateFlash(giant); // "Gas giant · Claimed"
+    }
+  }
+
   // A ship reaches its destination.
   function shipArrives(ship) {
     var target = ship.target;
-    if (!target || target.isGasGiant || target.frozen) return;
+    if (!target || target.frozen) return;
+    if (target.isGasGiant) { landOnGasGiant(ship); return; }
     // Bond and return ships just complete the trip back and forth.
     if (ship.mode === "return" || ship.mode === "bond") return;
     // A ship flying into an inhabited black hole is simply taken in.
@@ -5123,6 +5217,45 @@
     return best;
   }
 
+  // Where an unfueled Hypergalactic or Interdimensional empire
+  // sends normal ships to earn hyperspace: the nearest gas giant
+  // in normal ship range of the launching planet (or the inhabited
+  // black hole capital) that nobody has claimed and no other
+  // empire is already claiming, finishing its own claim first.
+  // Gas giants only orbit stars, so the giant it needs is the one
+  // circling a nearby star, swinging in and out of reach. A claim
+  // left by a colony that has died out lapses here too.
+  function chooseGasGiantTarget(origin) {
+    if (!origin || origin.frozen || !origin.colony ||
+        origin.colony.age < 10) return null;
+    var colony = origin.colony;
+    var best = null, bestCategory = 99, bestDist = Infinity;
+    for (var i = 0; i < planets.length; i++) {
+      var other = planets[i];
+      if (!other.isGasGiant || other.frozen) continue;
+      if (other.claimedBy && !colonyAlive(other.claimedBy)) {
+        other.claimedBy = null;
+        other.claimAge = 0;
+      }
+      if (other.claimedBy) continue; // held in reserve, or a rival's
+      if (other.gasClaim && !colonyAlive(other.gasClaim.colonyRef)) {
+        other.gasClaim = null;
+      }
+      if (other.gasClaim && other.gasClaim.colonyRef !== colony) {
+        continue; // another empire got there first
+      }
+      var dx = other.x - origin.x, dy = other.y - origin.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist > SHIP_RANGE) continue;
+      var category = other.gasClaim ? 0 : 1;
+      if (category < bestCategory ||
+          (category === bestCategory && dist < bestDist)) {
+        best = other; bestCategory = category; bestDist = dist;
+      }
+    }
+    return best;
+  }
+
   // A Hypergalactic or Interdimensional empire collects one planet
   // at a time. Once it finds the planet it would like to claim, it
   // can spam hyperships to that one planet — every member planet,
@@ -5135,7 +5268,10 @@
   // claim that ends without a collection — the defender won its
   // one-in-three Space Age defense, the planet is gone or frozen,
   // or the poke only alerted an Interdimensional empire — waits
-  // the same ten seconds before the next planet is chosen.
+  // the same ten seconds before the next planet is chosen. All of
+  // this only runs while the empire has hyperspace: twenty seconds
+  // bought by consuming a claimed gas giant. Unfueled, no
+  // hyperships fly and a claim in progress simply waits.
   function finishHyperClaim(colony) {
     if (!colony) return;
     colony.hyperTarget = null;
@@ -5188,6 +5324,14 @@
   // wait there is no target and no hyperships are sent at all.
   function currentHyperTarget(colony, origin) {
     if (!colony || colony.age < 10) return null;
+    // No hyperspace without fuel: the empire must claim a gas
+    // giant with normal ships and consume it first. The claim in
+    // progress is kept, not dropped, so it resumes on the next
+    // twenty seconds instead of starting over.
+    if (!(colony.hyperFuel > 0)) return null;
+    // A frozen capital pauses the fuel clock (see updateHyperFuel),
+    // so it pauses the hyperships too — no endless hyperspace.
+    if (colony.capital && colony.capital.frozen) return null;
     var target = validateHyperClaim(colony);
     if (!target && !(colony.hyperCooldown > 0)) {
       target = chooseHypershipTarget(colony, origin);
@@ -5199,12 +5343,68 @@
 
   // Tick the ten-second wait between collections and notice a
   // claimed planet arriving back into orbit around the capital.
+  // The wait only counts down while hyperspace is running, so an
+  // empire that runs out of fuel mid-wait does not get the rest of
+  // the wait for free on its next gas giant.
   function updateHyperClaim(colony, dt) {
     if (!colony || colony.age < 10) return;
-    if (colony.hyperCooldown > 0) {
+    if (colony.hyperCooldown > 0 && colony.hyperFuel > 0) {
       colony.hyperCooldown = Math.max(0, colony.hyperCooldown - dt);
     }
     validateHyperClaim(colony);
+  }
+
+  // The empire consumes a gas giant it has claimed: the giant is
+  // gone in a burst of its own tan and the colony color, anything
+  // that was orbiting it transfers to the capital, and the empire
+  // gets exactly twenty seconds of hyperspace. The capital pulses
+  // and its label gains "· Hyperspace" while the fuel lasts, and
+  // the shield glows brighter (see drawEmpireShields).
+  function consumeClaimedGasGiant(colony, giant) {
+    var capital = colony.capital;
+    if (!capital || !shipEndpointAlive(capital)) return false;
+    var index = planets.indexOf(giant);
+    if (index === -1) return false;
+    planets.splice(index, 1);
+    transferOrbiters(giant, capital);
+    if (selected === giant) closeMenu();
+    if (grab && grab.body === giant) grab.body = null;
+    if (orbitPlacementBody === giant) orbitPlacementBody = null;
+    if (cameraTarget === giant) cameraTarget = capital;
+    colony.hyperFuel = HYPER_FUEL_TIME;
+    startBurst(giant.x, giant.y, 64, colony.color);
+    startBurst(giant.x, giant.y, 42, [217, 160, 95]);
+    playSound("merge");
+    startAgePulse(capital); // hyperspace is running, as plain text
+    return true;
+  }
+
+  // The hyperspace clock. Fuel counts down while the capital is
+  // unfrozen; a frozen capital pauses it with the rest of the
+  // colony's clocks. When the fuel is out, a claimed gas giant is
+  // consumed for twenty more seconds — after a brief moment
+  // wearing its claimed ring, so the claim itself is seen first.
+  // An extra giant claimed while fuel was still running is held in
+  // reserve and consumed the moment the current fuel runs out.
+  function updateHyperFuel(colony, dt) {
+    if (!colony || colony.age < 10) return;
+    var capital = colony.capital;
+    if (!capital || capital.frozen) return;
+    if (colony.hyperFuel > 0) {
+      colony.hyperFuel = Math.max(0, colony.hyperFuel - dt);
+    }
+    var ready = null;
+    for (var i = 0; i < planets.length; i++) {
+      var giant = planets[i];
+      if (!giant.isGasGiant || giant.claimedBy !== colony) continue;
+      if (!giant.frozen) giant.claimAge = (giant.claimAge || 0) + dt;
+      if (!ready && !giant.frozen && giant.claimAge >= 1.2) {
+        ready = giant;
+      }
+    }
+    if (ready && !(colony.hyperFuel > 0)) {
+      consumeClaimedGasGiant(colony, ready);
+    }
   }
 
   // Where a Hypergalactic or Interdimensional colony sends its
@@ -5520,17 +5720,24 @@
         }
       }
 
-      // The hypership collection clock: tick the ten-second wait
-      // after the last collected planet, and notice the planet
-      // being claimed coming back into orbit around the capital,
-      // which starts that wait.
+      // The hyperspace clock: count down the twenty seconds a
+      // consumed claimed gas giant bought, and consume the next
+      // claimed giant when they run out. Then the hypership
+      // collection clock: tick the ten-second wait after the last
+      // collected planet, and notice the planet being claimed
+      // coming back into orbit around the capital, which starts
+      // that wait.
+      updateHyperFuel(colony, dt);
       updateHyperClaim(colony, dt);
 
       // The Interdimensional capital black hole sends hyperships
       // of its own, dots streaming out of the hole itself, on top
       // of the ones its member planets send — all of them spammed
       // at the one planet the empire is claiming, and none at all
-      // during the ten-second wait between collections. (A
+      // during the ten-second wait between collections. Like the
+      // member planets it only has hyperspace while a consumed
+      // claimed gas giant's twenty seconds last; unfueled, it sends
+      // normal ships to claim the next gas giant instead. (A
       // Hypergalactic capital is a planet and already launches
       // with the rest of its colony.)
       if (colony.age >= 11 && capital.isBlackHole && !capital.frozen) {
@@ -5539,8 +5746,13 @@
           colony.hyperTimer = SHIP_INTERVAL *
             (0.85 + Math.random() * 0.3);
           if (ships.length < 240) {
-            var hyperTarget = currentHyperTarget(colony, capital);
-            if (hyperTarget) launchShip(capital, hyperTarget, "hyper");
+            if (colony.hyperFuel > 0) {
+              var hyperTarget = currentHyperTarget(colony, capital);
+              if (hyperTarget) launchShip(capital, hyperTarget, "hyper");
+            } else {
+              var gasTarget = chooseGasGiantTarget(capital);
+              if (gasTarget) launchShip(capital, gasTarget);
+            }
           }
         }
       }
@@ -5811,8 +6023,11 @@
                 ships[f].from === planet) inFlight++;
           }
           if (inFlight < 16 && ships.length < 240) {
-            if (planet.colony && planet.colony.age >= 10) {
-              // Hypergalactic and Interdimensional planets send
+            if (planet.colony && planet.colony.age >= 10 &&
+                planet.colony.hyperFuel > 0) {
+              // While its twenty seconds of hyperspace last —
+              // bought by consuming a claimed gas giant — a
+              // Hypergalactic or Interdimensional planet sends
               // hyperspeed ships instead of normal ones. The
               // empire claims one planet at a time — the
               // highest-ranking planet anywhere in the universe —
@@ -5826,6 +6041,21 @@
               var hyperDest = currentHyperTarget(planet.colony,
                                                  planet);
               if (hyperDest) launchShip(planet, hyperDest, "hyper");
+            } else if (planet.colony && planet.colony.age >= 10) {
+              // No hyperspace: aging into the Hypergalactic Age
+              // was not enough on its own. The empire earns it by
+              // claiming a gas giant with normal ships, so a
+              // nearby unclaimed giant comes first; with none in
+              // reach, its planets go back to normal ships to
+              // nearby planets until a giant swings within range
+              // of somebody.
+              var gasDest = chooseGasGiantTarget(planet);
+              if (gasDest) {
+                launchShip(planet, gasDest);
+              } else {
+                var localDest = chooseShipTarget(planet);
+                if (localDest) launchShip(planet, localDest);
+              }
             } else {
               var destination = chooseShipTarget(planet);
               if (destination) launchShip(planet, destination);
@@ -5937,6 +6167,29 @@
   // black hole somehow ends up with an orbit or a trip back, it
   // is let go here before anything moves, keeping half its
   // circling velocity so it floats on instead of lurching.
+  // Safety net for the standing rule: a gas giant only ever orbits
+  // a star. Every attachment path already refuses anything else
+  // (see canOrbit), but if a gas giant somehow ends up circling a
+  // planet, a black hole, a nebula, or an empire capital — or
+  // drifting back toward one — it is let go here before anything
+  // moves, keeping half its circling velocity so it floats on.
+  function releaseGasGiantOrbits() {
+    for (var i = 0; i < planets.length; i++) {
+      var giant = planets[i];
+      if (!giant.isGasGiant) continue;
+      var badOrbit = giant.orbitTarget && !isStar(giant.orbitTarget);
+      var badReturn = giant.returnTarget && !isStar(giant.returnTarget);
+      if (badOrbit || badReturn || giant.empirePull) {
+        giant.orbitTarget = badOrbit ? null : giant.orbitTarget;
+        giant.returnTarget = badReturn ? null : giant.returnTarget;
+        giant.empirePull = false;
+        giant.zoneOrbit = false;
+        giant.orbitCooldown = Math.max(giant.orbitCooldown || 0, 4);
+        dampReleaseVelocity(giant);
+      }
+    }
+  }
+
   function releaseBlackHoleOrbits() {
     for (var i = 0; i < blackHoles.length; i++) {
       var bh = blackHoles[i];
@@ -6079,6 +6332,7 @@
     // then the point explodes and fades back to blank space.
     if (quasar) { updateQuasar(dt); return; }
     releaseBlackHoleOrbits(); // black holes never orbit anything
+    releaseGasGiantOrbits();  // gas giants only ever orbit stars
     ageStars(dt);
 
     // Baby protostars settle into red dwarfs over a couple of seconds,
@@ -6357,8 +6611,14 @@
         // protect itself — but not stars, not black holes, and not
         // its own members. The inhabited black hole capital is the
         // exception: it sucks everything in like a normal black hole.
+        // A gas giant this empire is claiming, or has claimed and
+        // holds in reserve, is not pushed away either: it is the
+        // empire's next twenty seconds of hyperspace.
         if (a.isPlanet && b.colony && b.colony.age >= 9 &&
-            !b.isBlackHole && a.colony !== b.colony && dist < 340) {
+            !b.isBlackHole && a.colony !== b.colony && dist < 340 &&
+            !(a.isGasGiant &&
+              (a.claimedBy === b.colony ||
+               (a.gasClaim && a.gasClaim.colonyRef === b.colony)))) {
           var repelMass = 1.7 + (b.count || 1) * 0.12;
           force = -G * repelMass / (distSq * dist);
         } else {
@@ -6634,6 +6894,11 @@
         // A star is never naturally captured by another star; it falls
         // in and is absorbed instead. A black hole can still capture it.
         if (starOrbitingStar(a, b)) continue;
+        // A gas giant is only ever captured by a star — never a
+        // planet, another gas giant, or a black hole — so those are
+        // not even candidates, and cannot outrank the star that
+        // could capture it.
+        if (a.isGasGiant && !isStar(b)) continue;
         // A planet only naturally captures a smaller planet.
         if (b.isPlanet && !a.isPlanet) continue;
         // A Galactic Industrial empire's negative gravity pushes
@@ -6917,6 +7182,23 @@
             // Rings are permanent: a merged planet or gas giant keeps
             // both parents' ring material.
             combinedPlanet.ringLevel = (a.ringLevel || 0) + (b.ringLevel || 0);
+            if (combinedPlanet.isGasGiant) {
+              // A claim survives the merge: if either giant was
+              // claimed, the bigger one is claimed by the bigger
+              // parent's colony (or the only claim there was); a
+              // claim still in progress carries its progress over.
+              var claimParent = a.claimedBy && b.claimedBy ? bigger
+                              : a.claimedBy ? a : b.claimedBy ? b : null;
+              if (claimParent) {
+                combinedPlanet.claimedBy = claimParent.claimedBy;
+                combinedPlanet.claimAge =
+                  Math.max(a.claimAge || 0, b.claimAge || 0);
+              } else if (a.gasClaim || b.gasClaim) {
+                var progressParent = !b.gasClaim ? a : !a.gasClaim ? b
+                  : a.gasClaim.progress >= b.gasClaim.progress ? a : b;
+                combinedPlanet.gasClaim = progressParent.gasClaim;
+              }
+            }
             // A little explosion where the two planets smashed together,
             // the same very small scale as a planet bumping a star.
             startBurst(px, py,
@@ -7380,6 +7662,39 @@
     ctx.arc(x, y, r - 0.5, 0, Math.PI * 2);
     ctx.stroke();
 
+    // Being claimed by a Hypergalactic empire: colony-colored dots
+    // multiply on it with each normal ship that lands, under a
+    // faint ring in the colony color. Once claimed, the dots are
+    // all there and the ring is solid and bright — this giant is
+    // the empire's next twenty seconds of hyperspace, held until
+    // it is consumed.
+    var claimColony = planet.claimedBy ||
+      (planet.gasClaim ? planet.gasClaim.colonyRef : null);
+    if (claimColony) {
+      var claimDots = planet.claimedBy ? 14
+                    : planet.gasClaim.surfaceDots;
+      var claimDotR = clampValue(r * 0.055, 0.9, 2);
+      for (var ci = 0;
+           ci < Math.min(claimDots, planet.cityDots.length); ci++) {
+        var claimDot = planet.cityDots[ci];
+        var claimX = x + claimDot.x * r, claimY = y + claimDot.y * r;
+        ctx.fillStyle = rgba(claimColony.color, 0.18 * fade);
+        ctx.beginPath();
+        ctx.arc(claimX, claimY, claimDotR * 2.1, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = rgba(claimColony.color, 0.95 * fade);
+        ctx.beginPath();
+        ctx.arc(claimX, claimY, claimDotR, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.strokeStyle = rgba(claimColony.color,
+                             (planet.claimedBy ? 0.85 : 0.4) * fade);
+      ctx.lineWidth = planet.claimedBy ? 2.2 : 1.6;
+      ctx.beginPath();
+      ctx.arc(x, y, r + 3.5, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+
     drawRingHalf(planet, r, fade, true);
     ctx.restore();
   }
@@ -7680,7 +7995,11 @@
 
   // A Hypergalactic empire's shield: a soft glowing bubble in its
   // colony color around the capital and its moons, gently pulsing.
-  // It blocks stars coming in, but not black holes.
+  // It blocks stars coming in, but not black holes. While the
+  // twenty seconds of hyperspace from a consumed claimed gas
+  // giant last, the bubble glows clearly brighter; unfueled, it
+  // settles back to a dim shell while the empire claims the next
+  // giant.
   function drawEmpireShields(t) {
     var colonies = activeColonies();
     for (var i = 0; i < colonies.length; i++) {
@@ -7692,13 +8011,16 @@
                     (1 + 0.012 * Math.sin(t * 1.6 + colony.id));
       if (!onScreen(center.x, center.y, shieldR)) continue;
       var pulse = 0.75 + 0.25 * Math.sin(t * 1.6 + colony.id);
+      pulse *= colony.hyperFuel > 0 ? 1.7 : 0.6;
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
       var fill = ctx.createRadialGradient(
         center.x, center.y, shieldR * 0.55,
         center.x, center.y, shieldR);
-      fill.addColorStop(0, rgba(colony.color, 0.015));
-      fill.addColorStop(0.82, rgba(colony.color, 0.045));
+      fill.addColorStop(0, rgba(colony.color,
+                                colony.hyperFuel > 0 ? 0.03 : 0.01));
+      fill.addColorStop(0.82, rgba(colony.color,
+                                   colony.hyperFuel > 0 ? 0.08 : 0.03));
       fill.addColorStop(1, rgba(colony.color, 0.10 * pulse));
       ctx.fillStyle = fill;
       ctx.beginPath();
